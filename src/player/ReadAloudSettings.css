@@ -1,0 +1,86 @@
+/* 朗讀設定 — one chip in the player's bottom row; its panel opens upward over the picture.
+   Since v6.0.48 the panel holds the speed only: 讀經文出處 lives in 播放方式
+   (PlayOrderModal), where people look for listening options. */
+.ra-settings {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.ra-settings__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-width: 0;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(15, 23, 42, 0.6);
+  color: #fff;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ra-settings__chip b { font-weight: 800; }
+.ra-settings__chip:focus-visible,
+.ra-settings__close:focus-visible,
+.ra-settings__opt:focus-visible { outline: 2px solid #93c5fd; outline-offset: 2px; }
+
+.ra-settings__panel {
+  /* Placed by the component from the chip's rect (left/bottom/width inline).
+     Portaled into the player overlay (z-index 2600); above its action bar (2606). */
+  position: fixed;
+  z-index: 2610;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(15, 23, 42, 0.94);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.ra-settings__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+  font-size: 0.9rem;
+}
+.ra-settings__close {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: transparent;
+  color: #fff;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ra-settings__label { margin: 0.35rem 0 0.3rem; font-size: 0.78rem; color: #cbd5e1; }
+.ra-settings__opts { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+/* Five speeds on one row: equal shares, as narrow as a 320 px phone. */
+.ra-settings__opt {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0.42rem 0.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.ra-settings__opt[aria-pressed="true"] {
+  border-color: #93c5fd;
+  background: #2563eb;
+  color: #fff;
+}

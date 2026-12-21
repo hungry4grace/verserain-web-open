@@ -1,0 +1,117 @@
+/* 「一起玩」頁的全站字卡排行榜（MatchGlobalBoard.jsx）。跟上面的排行榜同一張卡（.leaderboard-card）。 */
+.mgb-title {
+  color: #1e293b;
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.mgb-trophy {
+  color: #10b981;
+}
+
+/* 語言配對切換鈕 */
+.mgb-pairs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+.mgb-chip {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #475569;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.mgb-chip.is-on {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.mgb-head {
+  border-bottom: 2px solid #e2e8f0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+/* 數字的欄位不折行（390 寬手機「累積點數」會斷成兩行） */
+.mgb-head th,
+.mgb-total,
+.mgb-scopes,
+.mgb-rank {
+  white-space: nowrap;
+}
+.mgb-head .leaderboard-num,
+.mgb-total,
+.mgb-scopes {
+  text-align: right;
+}
+.leaderboard-row {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* 名次：前三名金／銀／銅，跟上面的排行榜一樣 */
+.mgb-rank {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #64748b;
+}
+.mgb-rank-0 { color: #d97706; }
+.mgb-rank-1 { color: #94a3b8; }
+.mgb-rank-2 { color: #b45309; }
+
+.mgb-name {
+  font-weight: bold;
+  color: #1e293b;
+}
+.mgb-crown {
+  color: #fbbf24;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+.mgb-total { font-weight: bold; color: #3b82f6; }
+.mgb-scopes { font-weight: bold; color: #059669; }
+
+.mgb-cell {
+  padding: 1rem;
+  text-align: center;
+  color: #94a3b8;
+}
+.mgb-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* 分頁 */
+.mgb-pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1.5rem;
+  gap: 1rem;
+}
+.mgb-page {
+  background: #e2e8f0;
+  color: #475569;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.mgb-page:disabled {
+  background: #f1f5f9;
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+.mgb-pageinfo {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: bold;
+}

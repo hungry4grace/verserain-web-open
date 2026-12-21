@@ -1,0 +1,22 @@
+{
+  "buildCommand": "npm install --include=dev && npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "installCommand": "npm install --include=dev",
+  "rewrites": [
+    { "source": "/fc", "destination": "/api/family-card" },
+    { "source": "/lc", "destination": "/api/listen-card" },
+    { "source": "/wc", "destination": "/api/word-card-link" },
+    { "source": "/vc", "destination": "/api/verse-challenge-link" },
+    { "source": "/cc", "destination": "/api/contest-card" },
+    { "source": "/line-webhook", "destination": "/api/line-webhook" },
+    { "source": "/privacy", "destination": "/index.html" },
+    { "source": "/privacy/:path*", "destination": "/index.html" },
+    { "source": "/delete-account", "destination": "/index.html" },
+    { "source": "/delete-account/:path*", "destination": "/index.html" }
+  ],
+  "redirects": [
+    { "source": "/blind", "destination": "/", "permanent": false },
+    { "source": "/blind/:path*", "destination": "/", "permanent": false }
+  ]
+}

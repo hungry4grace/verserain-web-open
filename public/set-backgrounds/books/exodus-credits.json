@@ -1,0 +1,779 @@
+{
+ "book": "exodus",
+ "generated": "scripts: 出埃及記配圖 tools (T7 經文雨配圖/候選/出埃及記/_tools)",
+ "note": "出埃及記每一章的背景圖：Wikimedia Commons 公共領域／CC0 的名畫與版畫，做成 900×1800 WebP 上傳到各章經文組（和合本 exodus-NNN 與 ESV exodus-NNN-esv 各一份）。書封面 preset:book-exodus 另見 src/setBackgrounds.js。",
+ "cover": {
+  "title": "Moses (the statue by Michelangelo in San Pietro in Vincoli, Rome)",
+  "artist": "Michelangelo Buonarroti (photo: Szilas)",
+  "year": "1513–1515",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Moses_-_San_Pietro_in_Vincoli-11.jpg",
+  "commons": "File:Michelangelo - Moses - San Pietro in Vincoli-11.jpg",
+  "file": "exodus.webp",
+  "thumb": "exodus-thumb.webp",
+  "crop": "792,2091,1932,4039",
+  "thumb_crop": "1236,2832,1647,3246"
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "setId": "exodus-001",
+   "title_zh": "埃及的以色列人",
+   "title": "Israel in Egypt",
+   "artist": "Edward Poynter",
+   "artist_zh": "波因特",
+   "year": "1867",
+   "source_year": "1867",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1867_Edward_Poynter_-_Israel_in_Egypt.jpg",
+   "commons": "File:1867 Edward Poynter - Israel in Egypt.jpg",
+   "crop": "17,116,2750,1027",
+   "note": "",
+   "assetId": {
+    "exodus-001": "a_7xvwmgzq309z",
+    "exodus-001-esv": "a_uggn2674zc8z"
+   }
+  },
+  {
+   "chapter": 2,
+   "setId": "exodus-002",
+   "title_zh": "發現摩西",
+   "title": "The Finding of Moses",
+   "artist": "Lawrence Alma-Tadema",
+   "artist_zh": "阿爾瑪-塔德瑪",
+   "year": "1904",
+   "source_year": "1904",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1904_Lawrence_Alma-Tadema_-_The_Finding_of_Moses.jpg",
+   "commons": "File:1904 Lawrence Alma-Tadema - The Finding of Moses.jpg",
+   "crop": "25,25,2431,1644",
+   "note": "",
+   "assetId": {
+    "exodus-002": "a_1lz9rcncqyky",
+    "exodus-002-esv": "a_jms871fli3uk"
+   }
+  },
+  {
+   "chapter": 3,
+   "setId": "exodus-003",
+   "title_zh": "荊棘火焰的異象",
+   "title": "Moses and the Burning Bush",
+   "artist": "Sébastien Bourdon",
+   "artist_zh": "布爾東",
+   "year": "17th century",
+   "source_year": "17th century",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Bourdon,_S%C3%A9bastien_-_Burning_bush.jpg",
+   "commons": "File:Bourdon, Sébastien - Burning bush.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-003": "a_bzs6q03da1sw",
+    "exodus-003-esv": "a_jt5zw9hofvff"
+   }
+  },
+  {
+   "chapter": 4,
+   "setId": "exodus-004",
+   "title_zh": "摩西亞倫召集長老",
+   "title": "Moses and Aaron Speak to the People (Exodus 4:29)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_111_Moses_and_Aaron_Speak_to_the_People_(Exodus_4_29)_for_Brunoff_105_Mo%C3%AFse_et_Aaron_parlent_au_peuple.jpg",
+   "commons": "File:Tissot Drawing 111 Moses and Aaron Speak to the People (Exodus 4 29) for Brunoff 105 Moïse et Aaron parlent au peuple.jpg",
+   "crop": "215,135,799,637",
+   "note": "",
+   "assetId": {
+    "exodus-004": "a_yhxnx0oz8en3",
+    "exodus-004-esv": "a_mcvq84enrosf"
+   }
+  },
+  {
+   "chapter": 5,
+   "setId": "exodus-005",
+   "title_zh": "摩西亞倫見法老",
+   "title": "Moses and Aaron Appear before Pharaoh (Exodus 5:1)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:032.Moses_and_Aaron_Appear_before_Pharaoh.jpg",
+   "commons": "File:032.Moses and Aaron Appear before Pharaoh.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-005": "a_gn32grwd5gc5",
+    "exodus-005-esv": "a_6sjhq2r7d78f"
+   }
+  },
+  {
+   "chapter": 6,
+   "setId": "exodus-006",
+   "title_zh": "摩西對百姓說話",
+   "title": "Moses Speaks to the People (Exodus 6:9)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_110_Moses_speaks_to_the_people_(Exodus_6_9)_for_Brunoff_108_Mo%C3%AFse_parle_au_peuple.jpg",
+   "commons": "File:Tissot Drawing 110 Moses speaks to the people (Exodus 6 9) for Brunoff 108 Moïse parle au peuple.jpg",
+   "crop": "232,68,856,642",
+   "note": "",
+   "assetId": {
+    "exodus-006": "a_r4t8yaly7ibh",
+    "exodus-006-esv": "a_inax2vlg690v"
+   }
+  },
+  {
+   "chapter": 7,
+   "setId": "exodus-007",
+   "title_zh": "法老面前的摩西與亞倫",
+   "title": "Moses and Aaron before Pharaoh: An Allegory of the Dinteville Family (Exodus 7:10–12)",
+   "artist": "Master of the Dinteville Allegory",
+   "artist_zh": "丹特維爾寓意畫大師",
+   "year": "1537",
+   "source_year": "1537",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moses_and_Aaron_before_Pharaoh-_An_Allegory_of_the_Dinteville_Family_MET_DT1462.jpg",
+   "commons": "File:Moses and Aaron before Pharaoh- An Allegory of the Dinteville Family MET DT1462.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-007": "a_66iyz7nanv8y",
+    "exodus-007-esv": "a_7kf19m9hqcgq"
+   }
+  },
+  {
+   "chapter": 8,
+   "setId": "exodus-008",
+   "title_zh": "蛙災",
+   "title": "The Plague of Frogs (Exodus 8:1–14)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_116_(not_in_Brunoff)_The_plague_of_frogs_(Exodus_8_1-14).jpg",
+   "commons": "File:Tissot Drawing 116 (not in Brunoff) The plague of frogs (Exodus 8 1-14).jpg",
+   "crop": "274,143,770,607",
+   "note": "",
+   "assetId": {
+    "exodus-008": "a_dncp4pgztvs0",
+    "exodus-008-esv": "a_3li4toyjj92g"
+   }
+  },
+  {
+   "chapter": 9,
+   "setId": "exodus-009",
+   "title_zh": "埃及第七災雹災",
+   "title": "The Seventh Plague of Egypt",
+   "artist": "John Martin",
+   "artist_zh": "馬丁",
+   "year": "1823",
+   "source_year": "1823",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martin,_John_-_The_Seventh_Plague_-_1823.jpg",
+   "commons": "File:Martin, John - The Seventh Plague - 1823.jpg",
+   "crop": "19,13,1600,1074",
+   "note": "",
+   "assetId": {
+    "exodus-009": "a_pt08rsyekja3",
+    "exodus-009-esv": "a_tpvqb76f8naf"
+   }
+  },
+  {
+   "chapter": 10,
+   "setId": "exodus-010",
+   "title_zh": "黑暗之災",
+   "title": "The Ninth Plague: Darkness (Exodus 10:21–23)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+   "commons": "File:034.The Ninth Plague. Darkness.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-010": "a_7p7myulgzyng",
+    "exodus-010-esv": "a_c7kdvoc8yn1v"
+   }
+  },
+  {
+   "chapter": 11,
+   "setId": "exodus-011",
+   "title_zh": "殺長子之災的宣告",
+   "title": "The Firstborn of the Egyptians Are Slain (Exodus 11:4–8)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+   "commons": "File:035.The Firstborn of the Egyptians Are Slain.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-011": "a_qdxxkwbir921",
+    "exodus-011-esv": "a_3rttwo4z87v4"
+   }
+  },
+  {
+   "chapter": 12,
+   "setId": "exodus-012",
+   "title_zh": "以色列人離開埃及",
+   "title": "The Israelites Leaving Egypt",
+   "artist": "David Roberts",
+   "artist_zh": "羅伯茨",
+   "year": "1829",
+   "source_year": "1829",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:David_Roberts-IsraelitesLeavingEgypt_1828.jpg",
+   "commons": "File:David Roberts-IsraelitesLeavingEgypt 1828.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-012": "a_slsyytrgf5l2",
+    "exodus-012-esv": "a_7w6ikozrb879"
+   }
+  },
+  {
+   "chapter": 13,
+   "setId": "exodus-013",
+   "title_zh": "火柱引路",
+   "title": "The Israelites Led by the Pillar of Fire by Night",
+   "artist": "William West",
+   "artist_zh": "韋斯特",
+   "year": "1845",
+   "source_year": "1845",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:William_West_(b.c.1793-1861)_-_The_Israelites_Led_by_the_Pillar_of_Fire_by_Night_-_NCM_1952-46_-_Nottingham_Museums.jpg",
+   "commons": "File:William West (b.c.1793-1861) - The Israelites Led by the Pillar of Fire by Night - NCM 1952-46 - Nottingham Museums.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-013": "a_1astd7pgndtr",
+    "exodus-013-esv": "a_v0mgtz32iz88"
+   }
+  },
+  {
+   "chapter": 14,
+   "setId": "exodus-014",
+   "title_zh": "過紅海",
+   "title": "The Crossing of the Red Sea",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "普桑",
+   "year": "1633–1637",
+   "source_year": "1633–1637",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_Le_Passage_de_la_mer_Rouge.jpg",
+   "commons": "File:Nicolas Poussin - Le Passage de la mer Rouge.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-014": "a_d2axex4g1g3o",
+    "exodus-014-esv": "a_quepof0fn4go"
+   }
+  },
+  {
+   "chapter": 15,
+   "setId": "exodus-015",
+   "title_zh": "米利暗與眾女歡唱",
+   "title": "The Songs of Joy (Exodus 15:20)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_134_The_songs_of_joy_(Exodus_15;20)_for_Brunoff_126_Les_chants_d%27all%C3%A9gresse.jpg",
+   "commons": "File:Tissot Drawing 134 The songs of joy (Exodus 15;20) for Brunoff 126 Les chants d'allégresse.jpg",
+   "crop": "664,570,3149,2223",
+   "note": "",
+   "assetId": {
+    "exodus-015": "a_ybm23a4tyqpv",
+    "exodus-015-esv": "a_d3zrxw7kg61r"
+   }
+  },
+  {
+   "chapter": 16,
+   "setId": "exodus-016",
+   "title_zh": "收取嗎哪",
+   "title": "The Israelites Gathering the Manna in the Desert (La Manne)",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "普桑",
+   "year": "1637–1639",
+   "source_year": "1637–1639",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:La_Manne_-_Nicolas_Poussin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_7275.jpg",
+   "commons": "File:La Manne - Nicolas Poussin - Musée du Louvre Peintures INV 7275.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-016": "a_yx0wn57um2ch",
+    "exodus-016-esv": "a_cfjy87o0sgen"
+   }
+  },
+  {
+   "chapter": 17,
+   "setId": "exodus-017",
+   "title_zh": "擊磐出水",
+   "title": "Moses Strikes the Rock at Horeb (Exodus 17:6)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:041.Moses_Strikes_the_Rock_at_Horeb.jpg",
+   "commons": "File:041.Moses Strikes the Rock at Horeb.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-017": "a_bm5yhma9zlsa",
+    "exodus-017-esv": "a_3wukoqdi04fv"
+   }
+  },
+  {
+   "chapter": 18,
+   "setId": "exodus-018",
+   "title_zh": "葉忒羅勸摩西",
+   "title": "Jethro Advising Moses (Exodus 18)",
+   "artist": "Jan van Bronchorst",
+   "artist_zh": "范布朗霍斯特",
+   "year": "1659",
+   "source_year": "1659",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_van_Bronchorst_-_Jethro_advising_Moses_-_Google_Art_Project.jpg",
+   "commons": "File:Jan van Bronchorst - Jethro advising Moses - Google Art Project.jpg",
+   "crop": "77,61,3802,3957",
+   "note": "",
+   "assetId": {
+    "exodus-018": "a_jifakzkzd47n",
+    "exodus-018-esv": "a_zccbkjhe6wyf"
+   }
+  },
+  {
+   "chapter": 19,
+   "setId": "exodus-019",
+   "title_zh": "西乃山下",
+   "title": "The Approach to Mount Sinai",
+   "artist": "David Roberts (lith. Louis Haghe)",
+   "artist_zh": "羅伯茨",
+   "year": "1839",
+   "source_year": "1839",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:David_Roberts_The_approach_to_Mount_Sinai.jpg",
+   "commons": "File:David Roberts The approach to Mount Sinai.jpg",
+   "crop": "116,81,3290,2131",
+   "note": "",
+   "assetId": {
+    "exodus-019": "a_wbpb6n01u1cg",
+    "exodus-019-esv": "a_igir1clcju7l"
+   }
+  },
+  {
+   "chapter": 20,
+   "setId": "exodus-020",
+   "title_zh": "摩西舉法版",
+   "title": "Moses Presenting the Tablets of the Law",
+   "artist": "Philippe de Champaigne",
+   "artist_zh": "香帕涅",
+   "year": "c.1648",
+   "source_year": "c.1648",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Moses_Presenting_the_Tablets_of_the_Law_-_c._1648.jpg",
+   "commons": "File:Philippe de Champaigne - Moses Presenting the Tablets of the Law - c. 1648.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-020": "a_lzckax8ifods",
+    "exodus-020-esv": "a_jxt8on6fy15x"
+   }
+  },
+  {
+   "chapter": 21,
+   "setId": "exodus-021",
+   "title_zh": "尼韋奈的耕作",
+   "title": "Ploughing in the Nivernais (Labourage nivernais)",
+   "artist": "Rosa Bonheur",
+   "artist_zh": "羅莎・博納爾",
+   "year": "1849",
+   "source_year": "1849",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Ploughing_in_Nevers_-_Google_Art_Project.jpg",
+   "commons": "File:Rosa Bonheur - Ploughing in Nevers - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-021": "a_h45mgjho6kci",
+    "exodus-021-esv": "a_chfof5ms9ouq"
+   }
+  },
+  {
+   "chapter": 22,
+   "setId": "exodus-022",
+   "title_zh": "牧羊女與羊群",
+   "title": "A Shepherdess with Her Flock",
+   "artist": "Jean-François Millet",
+   "artist_zh": "米勒",
+   "year": "c.1852",
+   "source_year": "c.1852",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Shepherdess_with_Her_Flock_MET_73915.jpg",
+   "commons": "File:A Shepherdess with Her Flock MET 73915.jpg",
+   "crop": "79,92,1656,1249",
+   "note": "",
+   "assetId": {
+    "exodus-022": "a_y6ofan027o6p",
+    "exodus-022-esv": "a_bznqgvnfbrtw"
+   }
+  },
+  {
+   "chapter": 23,
+   "setId": "exodus-023",
+   "title_zh": "拾穗",
+   "title": "The Gleaners (Des glaneuses)",
+   "artist": "Jean-François Millet",
+   "artist_zh": "米勒",
+   "year": "1857",
+   "source_year": "1857",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+   "commons": "File:Jean-François Millet - Gleaners - Google Art Project 2.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-023": "a_u1ok5kr7vlhf",
+    "exodus-023-esv": "a_5ic4xt00c1xt"
+   }
+  },
+  {
+   "chapter": 24,
+   "setId": "exodus-024",
+   "title_zh": "摩西獨自上山",
+   "title": "Moses Forbids the People to Follow Him (Exodus 24:14)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_141_Moses_forbids_the_people_to_follow_him_(Exodus_24_14)_for_Brunoff_135_Mo%C3%AFse_d%C3%A9fend_que_le_peuple_le_suive.jpg",
+   "commons": "File:Tissot Drawing 141 Moses forbids the people to follow him (Exodus 24 14) for Brunoff 135 Moïse défend que le peuple le suive.jpg",
+   "crop": "233,121,880,628",
+   "note": "",
+   "assetId": {
+    "exodus-024": "a_0brjp6iwk02q",
+    "exodus-024-esv": "a_u12s0qf5n54g"
+   }
+  },
+  {
+   "chapter": 25,
+   "setId": "exodus-025",
+   "title_zh": "金燈臺",
+   "title": "The Menorah (Exodus 25:31–40)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_145_The_Menorah_(Exodus_25_31)_for_Brunoff_140_Le_chandelier.jpg",
+   "commons": "File:Tissot Drawing 145 The Menorah (Exodus 25 31) for Brunoff 140 Le chandelier.jpg",
+   "crop": "326,230,1238,1715",
+   "note": "",
+   "assetId": {
+    "exodus-025": "a_4e709zqwqfx3",
+    "exodus-025-esv": "a_vgk85h6ejqy3"
+   }
+  },
+  {
+   "chapter": 26,
+   "setId": "exodus-026",
+   "title_zh": "會幕聖所與金燈臺",
+   "title": "Building of the Tabernacle / Golden Candlestick / Moses at the Ark / Feast of Tabernacles (four scenes: the sanctuary with the candlestick and the court)",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1708",
+   "source_year": "1708",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bouw_van_de_tabernakel_Gouden_kandelaar_Mozes_bij_de_Ark_des_Verbonds_Loofhuttenfeest_Vier_sc%C3%A8nes_met_o.a._de_Tabernakel_en_de_Ark_des_Verbonds_(titel_op_object),_RP-P-OB-67.882.jpg",
+   "commons": "File:Bouw van de tabernakel Gouden kandelaar Mozes bij de Ark des Verbonds Loofhuttenfeest Vier scènes met o.a. de Tabernakel en de Ark des Verbonds (titel op object), RP-P-OB-67.882.jpg",
+   "crop": "1901,533,2976,2246",
+   "note": "",
+   "assetId": {
+    "exodus-026": "a_e9m1l7u3rxl4",
+    "exodus-026-esv": "a_3kngosvkf1e1"
+   }
+  },
+  {
+   "chapter": 27,
+   "setId": "exodus-027",
+   "title_zh": "燔祭壇",
+   "title": "The Portable Altar (Exodus 27:1–8)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_148_The_portable_altar_(Exodus_27_1)_for_Brunoff_142_L%27autel_portatif.jpg",
+   "commons": "File:Tissot Drawing 148 The portable altar (Exodus 27 1) for Brunoff 142 L'autel portatif.jpg",
+   "crop": "215,111,865,540",
+   "note": "",
+   "assetId": {
+    "exodus-027": "a_17jszlzns6yx",
+    "exodus-027-esv": "a_m3u98hxmhl63"
+   }
+  },
+  {
+   "chapter": 28,
+   "setId": "exodus-028",
+   "title_zh": "大祭司亞倫",
+   "title": "Aaron (The High Priest Aaron at the Altar of Sacrifice; from \"Personages of the Old Testament\")",
+   "artist": "Johann Sadeler I (after Crispijn van den Broeck)",
+   "artist_zh": "薩德勒",
+   "year": "1575",
+   "source_year": "1575",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron,_RP-P-OB-5452.jpg",
+   "commons": "File:Aäron, RP-P-OB-5452.jpg",
+   "crop": "556,127,3623,4947",
+   "note": "",
+   "assetId": {
+    "exodus-028": "a_i8r9vtqd5gib",
+    "exodus-028-esv": "a_52p23k5g630f"
+   }
+  },
+  {
+   "chapter": 29,
+   "setId": "exodus-029",
+   "title_zh": "亞倫和四個兒子受聖職",
+   "title": "Aaron and His Four Sons Consecrated as Priests",
+   "artist": "Jan Luyken (pub. Pieter Mortier I)",
+   "artist_zh": "盧肯",
+   "year": "1703",
+   "source_year": "1703",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron_en_zijn_vier_zonen_als_priester_gewijd,_RP-P-OB-45.054.jpg",
+   "commons": "File:Aäron en zijn vier zonen als priester gewijd, RP-P-OB-45.054.jpg",
+   "crop": "476,142,3840,2685",
+   "note": "",
+   "assetId": {
+    "exodus-029": "a_rohzxlif9uwy",
+    "exodus-029-esv": "a_mqk12v5ixoeq"
+   }
+  },
+  {
+   "chapter": 30,
+   "setId": "exodus-030",
+   "title_zh": "約櫃與香壇",
+   "title": "The Ark of the Covenant and the Altar of Incense (hand-coloured woodcut)",
+   "artist": "Lucas Cranach the Elder",
+   "artist_zh": "克拉納赫",
+   "year": "c.1523–1526",
+   "source_year": "c.1523–1526",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ark_van_het_verbond_en_reukofferaltaar,_RP-P-1915-1464.jpg",
+   "commons": "File:Ark van het verbond en reukofferaltaar, RP-P-1915-1464.jpg",
+   "crop": "530,82,3763,5440",
+   "note": "",
+   "assetId": {
+    "exodus-030": "a_8d1kwbc00jlu",
+    "exodus-030-esv": "a_7u74et760umb"
+   }
+  },
+  {
+   "chapter": 31,
+   "setId": "exodus-031",
+   "title_zh": "神指頭寫上十誡",
+   "title": "God Writes the Ten Commandments on the Two Tablets of Stone for Moses on Mount Sinai",
+   "artist": "Joseph von Führich",
+   "artist_zh": "菲里希",
+   "year": "1835",
+   "source_year": "1835",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Joseph_von_F%C3%BChrich_-_Gott_schreibt_Moses_auf_dem_Berg_Sinai_die_zehn_Gebote_auf_zwei_steinerne_Tafeln_-_2540_-_Kunsthistorisches_Museum.jpg",
+   "commons": "File:Joseph von Führich - Gott schreibt Moses auf dem Berg Sinai die zehn Gebote auf zwei steinerne Tafeln - 2540 - Kunsthistorisches Museum.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-031": "a_8pjh7lx2siee",
+    "exodus-031-esv": "a_dgwsq59utvrg"
+   }
+  },
+  {
+   "chapter": 32,
+   "setId": "exodus-032",
+   "title_zh": "拜金牛犢",
+   "title": "The Adoration of the Golden Calf",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "普桑",
+   "year": "1633–1637",
+   "source_year": "1633–1637",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin_-_L%27Adoration_du_Veau_d%27or.jpg",
+   "commons": "File:Nicolas Poussin - L'Adoration du Veau d'or.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-032": "a_1uaf2cehcewd",
+    "exodus-032-esv": "a_jdqq4qdu5ooy"
+   }
+  },
+  {
+   "chapter": 33,
+   "setId": "exodus-033",
+   "title_zh": "會幕裡的摩西與約書亞",
+   "title": "Moses and Joshua in the Tabernacle",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "c.1896–1902",
+   "source_year": "c.1896–1902",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Moses_and_Joshua_in_the_Tabernacle.jpg",
+   "commons": "File:Tissot Moses and Joshua in the Tabernacle.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-033": "a_xlef2s6f7oa6",
+    "exodus-033-esv": "a_wm2cdaf7y4o7"
+   }
+  },
+  {
+   "chapter": 34,
+   "setId": "exodus-034",
+   "title_zh": "摩西下西乃山",
+   "title": "Moses Comes Down from Mount Sinai",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:039.Moses_Comes_Down_from_Mount_Sinai.jpg",
+   "commons": "File:039.Moses Comes Down from Mount Sinai.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-034": "a_8rxg8c1fwb3c",
+    "exodus-034-esv": "a_v8j0akndrfpf"
+   }
+  },
+  {
+   "chapter": 35,
+   "setId": "exodus-035",
+   "title_zh": "比撒列與亞何利亞伯",
+   "title": "Bezalel and Aholiab Working on the Tabernacle",
+   "artist": "Anonymous (after a print by Hans Sebald Beham; pub. Jean Benoît)",
+   "artist_zh": "佚名版畫",
+   "year": "1522",
+   "source_year": "1522",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bezale%C3%ABl_en_Aholiab_werken_aan_de_tabernakel,_RP-P-OB-21.743.jpg",
+   "commons": "File:Bezaleël en Aholiab werken aan de tabernakel, RP-P-OB-21.743.jpg",
+   "crop": "92,133,1119,809",
+   "note": "",
+   "assetId": {
+    "exodus-035": "a_p50c91mzt2id",
+    "exodus-035-esv": "a_93oys0jvgqg7"
+   }
+  },
+  {
+   "chapter": 36,
+   "setId": "exodus-036",
+   "title_zh": "利未人立起會幕",
+   "title": "The Building of the Tabernacle under Moses (Le Tabernacle dressé dans le Désert par les Lévites)",
+   "artist": "Jan Luyken (pub. Pieter Mortier I)",
+   "artist_zh": "盧肯",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bouw_van_de_tabernakel_onder_leiding_van_Mozes_Le_Tabernacle_dress%C3%A9_dans_le_Desert_par_les_L%C3%A9vites_(titel_op_object),_RP-P-1896-A-19368-2387.jpg",
+   "commons": "File:Bouw van de tabernakel onder leiding van Mozes Le Tabernacle dressé dans le Desert par les Lévites (titel op object), RP-P-1896-A-19368-2387.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-036": "a_5tqqwph00eyc",
+    "exodus-036-esv": "a_ab3muzaudt0e"
+   }
+  },
+  {
+   "chapter": 37,
+   "setId": "exodus-037",
+   "title_zh": "約櫃與會幕器皿",
+   "title": "The Ark of the Covenant and the Vessels of the Tabernacle",
+   "artist": "Hans Holbein the Younger (woodcut cut by Veit Rudolf Specklin)",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ark_van_het_verbond_en_voorwerpen_uit_de_tabernakel,_RP-P-OB-4511H(V).jpg",
+   "commons": "File:Ark van het verbond en voorwerpen uit de tabernakel, RP-P-OB-4511H(V).jpg",
+   "crop": "288,626,3475,2968",
+   "note": "",
+   "assetId": {
+    "exodus-037": "a_ca4oil9k9iad",
+    "exodus-037-esv": "a_h9x5ugc7txc6"
+   }
+  },
+  {
+   "chapter": 38,
+   "setId": "exodus-038",
+   "title_zh": "祭司在燔祭壇獻公牛",
+   "title": "A Priest Offers a Bullock on the Altar of Burnt Offering",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Priester_offert_stier_op_het_brandofferaltaar,_RP-P-OB-45.249.jpg",
+   "commons": "File:Priester offert stier op het brandofferaltaar, RP-P-OB-45.249.jpg",
+   "crop": "577,137,3411,5353",
+   "note": "",
+   "assetId": {
+    "exodus-038": "a_k4ow9u8bu6rl",
+    "exodus-038-esv": "a_pfet7go35w0v"
+   }
+  },
+  {
+   "chapter": 39,
+   "setId": "exodus-039",
+   "title_zh": "會幕器物與大祭司",
+   "title": "Furniture of the Biblical Tabernacle (the high priest among the finished vessels)",
+   "artist": "Illustrators of the 1890 Holman Bible",
+   "artist_zh": "霍爾曼聖經插圖",
+   "year": "1890",
+   "source_year": "1890",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Holman_Furniture_of_the_Tabernacle.jpg",
+   "commons": "File:Holman Furniture of the Tabernacle.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "exodus-039": "a_id8qu4noive3",
+    "exodus-039-esv": "a_2c8lrgt3il3c"
+   }
+  },
+  {
+   "chapter": 40,
+   "setId": "exodus-040",
+   "title_zh": "摩西立起會幕",
+   "title": "Moses Sets Up the Tabernacle (Exodus 40:17–33)",
+   "artist": "Jacob de Later (after Gerard Hoet)",
+   "artist_zh": "德拉特爾",
+   "year": "1696–1709",
+   "source_year": "1696–1709",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_richt_de_tabernakel_op,_RP-P-OB-67.815.jpg",
+   "commons": "File:Mozes richt de tabernakel op, RP-P-OB-67.815.jpg",
+   "crop": "937,652,3014,1840",
+   "note": "",
+   "assetId": {
+    "exodus-040": "a_gkhcwrvxryde",
+    "exodus-040-esv": "a_1vxwjz2lvfap"
+   }
+  }
+ ]
+}

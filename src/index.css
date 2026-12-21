@@ -1,0 +1,2338 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+Myanmar:wght@400;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap');
+
+:root {
+  --primary-glow: #3b82f6;
+  --bg-gradient: linear-gradient(180deg, #0d1321 0%, #1e293b 100%);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --app-font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Noto Sans', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', YuGothic, 'Noto Sans JP', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans Myanmar', 'Noto Sans Hebrew', 'Vazirmatn', 'PingFang SC', 'PingFang TC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans TC', 'Microsoft YaHei', 'Segoe UI', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  --control-font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Noto Sans', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', YuGothic, 'Noto Sans JP', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans Myanmar', 'Noto Sans Hebrew', 'Vazirmatn', 'PingFang SC', 'PingFang TC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans TC', 'Microsoft YaHei', 'Segoe UI', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+  --game-safe-top: max(env(safe-area-inset-top), 44px);
+
+  /* Design tokens (UI/UX 第 1 階段). New UI uses these instead of hex codes;
+     src/ui/ components are built on them. Text on every *-strong / solid
+     role colour below keeps a 4.5:1 contrast with white. */
+  --color-primary: #2563eb;
+  --color-primary-strong: #1d4ed8;
+  --color-primary-soft: #eff6ff;
+  --color-success: #15803d;
+  --color-success-strong: #166534;
+  --color-success-soft: #f0fdf4;
+  --color-danger: #dc2626;
+  --color-danger-strong: #b91c1c;
+  --color-danger-soft: #fef2f2;
+  --color-warning: #b45309;
+  --color-warning-soft: #fffbeb;
+  --color-text: #1e293b;
+  --color-text-2: #475569;
+  --color-border: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-surface-2: #f8fafc;
+  --color-scrim: rgba(15, 23, 42, 0.55);
+  /* Text and controls laid over a picture (今日 → 今天的經文). The veil is
+     72% dark under every line of text: white on it stays above 8:1 even
+     over a pure-white picture. */
+  --color-on-image: #ffffff;
+  --color-on-image-2: rgba(255, 255, 255, 0.86);
+  --color-on-image-accent: #fde68a;
+  /* 小小手: the character / word being read (see .ra-hand) */
+  --color-read-now: rgba(250, 204, 21, 0.5);
+  --color-read-now-on-yellow: rgba(255, 255, 255, 0.32);
+  --color-read-hand-shadow: rgba(0, 0, 0, 0.45);
+  --color-image-veil: rgba(8, 12, 24, 0.72);
+  --color-image-veil-soft: rgba(8, 12, 24, 0.38);
+  --color-image-veil-clear: rgba(8, 12, 24, 0);
+  --color-on-image-glass: rgba(255, 255, 255, 0.16);
+  --color-on-image-line: rgba(255, 255, 255, 0.42);
+  --font-verse: Georgia, 'Noto Serif TC', 'Songti TC', 'Source Han Serif TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
+
+  --fs-display: 1.75rem;  /* 28px */
+  --fs-title: 1.375rem;   /* 22px */
+  --fs-heading: 1.125rem; /* 18px */
+  --fs-body: 1rem;        /* 16px */
+  --fs-small: 0.875rem;   /* 14px */
+  --fs-tiny: 0.75rem;     /* 12px */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  --shadow-raised: 0 10px 30px rgba(15, 23, 42, 0.25);
+  --tap-min: 44px;
+  --bottom-nav-h: 60px;
+
+  /* Three layers only: page content, dialogs, toasts. Above every legacy
+     hand-made overlay (they top out around 10000). */
+  --z-modal: 20000;
+  --z-toast: 30000;
+}
+
+/* 長輩模式 (html.elder-mode, toggled from 設定 or the first-run screen):
+   every rem-based size grows by ~19% (16px → 19px body text), tap targets
+   and the bottom bar get taller, and secondary text gets darker. */
+html.elder-mode {
+  font-size: 118.75%;
+  --tap-min: 52px;
+  --bottom-nav-h: 68px;
+  --color-text: #0f172a;
+  --color-text-2: #334155;
+  --color-border: #cbd5e1;
+}
+html.elder-mode .app-bottom-nav__tab { font-size: var(--fs-small); }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: var(--app-font-family);
+  background: var(--bg-gradient);
+  color: white;
+  overflow: hidden; /* game canvas */
+  height: 100vh;
+  width: 100vw;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--control-font-family);
+}
+
+.hud-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+}
+
+/* Animations */
+@keyframes fall {
+  0% { transform: translateY(-100px); opacity: 0; }
+  5% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(110vh); opacity: 0; }
+}
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.4); }
+  50% { box-shadow: 0 0 35px rgba(59, 130, 246, 0.8); }
+  100% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.4); }
+}
+
+@keyframes shakeError {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+
+.falling-block-inner {
+  position: relative;
+  cursor: pointer;
+  padding: 12px 24px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 20px; /* softer rounded block instead of pill */
+  background: linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0.3) 100%);
+  color: #1e293b;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 6px 0px rgba(0, 0, 0, 0.3), 0 10px 20px rgba(0,0,0,0.2), inset 0 2px 2px rgba(255, 255, 255, 0.8);
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform, opacity;
+  user-select: none;
+}
+
+.falling-block-inner:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 0px rgba(0, 0, 0, 0.3), 0 15px 30px rgba(59, 130, 246, 0.4), inset 0 2px 2px rgba(255, 255, 255, 0.9);
+  background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.5) 100%);
+}
+
+.falling-block-inner:active {
+  transform: translateY(6px) scale(0.98);
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.5), inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.error-shake {
+  animation: shakeError 0.4s ease-in-out !important;
+  background: rgba(239, 68, 68, 0.4) !important;
+  border-color: rgba(239, 68, 68, 0.8) !important;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.6) !important;
+}
+
+/* Background elements */
+.bg-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  background-image: radial-gradient(circle at 50% 120%, #1e3a8a 0%, transparent 60%);
+  transition: all 1s ease-in-out;
+}
+
+.bg-layer.golden-bg {
+  background-image: radial-gradient(circle at 50% 120%, #78350f 0%, #1e3a8a 70%, transparent 100%);
+}
+
+.rain-system.golden-rain {
+  filter: sepia(1) hue-rotate(-30deg) saturate(3) brightness(1.2) drop-shadow(0 0 5px rgba(255, 215, 0, 0.5));
+  transition: filter 1s ease-in-out;
+}
+
+/* Upward floating particles (Seeds of life) */
+.particles-system {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  bottom: -20px;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 240, 180, 0.9);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 0 0 20px rgba(255, 215, 0, 0.4);
+  animation: floatUp var(--duration, 8s) ease-in infinite;
+  opacity: 0;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) translateX(0) scale(0.5); opacity: 0; }
+  20% { opacity: var(--max-opacity, 0.8); transform: translateY(-20vh) translateX(calc(var(--drift, 20px) * 0.2)) scale(1); }
+  80% { opacity: var(--max-opacity, 0.8); }
+  100% { transform: translateY(-120vh) translateX(var(--drift, 20px)) scale(0.8); opacity: 0; }
+}
+
+#root { width: 100vw; height: 100vh; position: relative; overflow: hidden; }
+
+@keyframes flashSuccess {
+  0% { transform: scale(1); background: rgba(34, 197, 94, 0.4); border-color: rgba(34, 197, 94, 0.8); box-shadow: 0 0 20px rgba(34, 197, 94, 0.6); }
+  60% { transform: scale(1.15); background: rgba(34, 197, 94, 0.9); border-color: #fff; box-shadow: 0 0 40px rgba(34, 197, 94, 1); }
+  100% { transform: scale(0.5); opacity: 0; }
+}
+
+.success-flash {
+  animation: flashSuccess 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards !important;
+}
+
+/* 提示 (hint): the next correct block glows gold for a moment. */
+@keyframes hintPulse {
+  0%, 100% { box-shadow: 0 0 0 3px #fbbf24, 0 0 18px rgba(251, 191, 36, 0.85); }
+  50% { box-shadow: 0 0 0 5px #fde68a, 0 0 32px rgba(251, 191, 36, 1); }
+}
+.hint-glow {
+  outline: 3px solid #fbbf24 !important;
+  animation: hintPulse 0.75s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hint-glow { animation: none; box-shadow: 0 0 0 4px #fbbf24, 0 0 24px rgba(251, 191, 36, 0.9); }
+}
+
+/* Parallax Rain Effect with Wind Sway */
+.rain-system {
+  position: absolute;
+  top: -50%; left: -50%; width: 200%; height: 200%;
+  pointer-events: none;
+  z-index: -2;
+  animation: windBreeze 12s cubic-bezier(0.4, 0.0, 0.2, 1) infinite alternate;
+}
+
+@keyframes windBreeze {
+  0%   { transform: rotate(8deg); }
+  35%  { transform: rotate(18deg) scale(1.05); } 
+  70%  { transform: rotate(12deg); }
+  100% { transform: rotate(26deg) scale(1.1); } 
+}
+
+.rain-layer {
+  position: absolute;
+  top: -100%; left: 0; width: 100%; height: 300%;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect x="15" y="5" width="1.5" height="30" fill="rgba(255,255,255,0.4)"/><rect x="65" y="45" width="1" height="20" fill="rgba(255,255,255,0.2)"/></svg>');
+  background-repeat: repeat;
+  will-change: transform;
+}
+
+.rain-layer.front {
+  background-size: 150px 150px;
+  animation: fallFront 0.3s linear infinite;
+  opacity: 0.8;
+}
+.rain-layer.mid {
+  background-size: 100px 100px;
+  animation: fallMid 0.45s linear infinite;
+  opacity: 0.5;
+}
+.rain-layer.back {
+  background-size: 60px 60px;
+  animation: fallBack 0.7s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes fallFront { 0% { transform: translateY(0); } 100% { transform: translateY(150px); } }
+@keyframes fallMid { 0% { transform: scaleX(-1) translateY(0); } 100% { transform: scaleX(-1) translateY(100px); } }
+@keyframes fallBack { 0% { transform: translateY(0); } 100% { transform: translateY(60px); } }
+
+/* Lightning */
+.lightning-flash {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  background: white;
+  pointer-events: none;
+  z-index: 999;
+  opacity: 0;
+}
+
+.lightning-flash.active {
+  animation: lightning 0.5s ease-out forwards;
+}
+
+@keyframes lightning {
+  0% { opacity: 0; }
+  10% { opacity: 0.8; }
+  20% { opacity: 0; }
+  35% { opacity: 0.6; }
+  100% { opacity: 0; }
+}
+
+.lightning-flash.heavy {
+  animation: lightningHeavy 1.2s ease-out forwards;
+}
+
+@keyframes lightningHeavy {
+  0% { opacity: 0; }
+  5% { opacity: 0.9; }
+  10% { opacity: 0; }
+  15% { opacity: 1; }
+  25% { opacity: 0; }
+  30% { opacity: 0.8; }
+  100% { opacity: 0; }
+}
+
+@keyframes fadeInUp {
+  0% { transform: translate(-50%, 20px); opacity: 0; }
+  100% { transform: translate(-50%, 0); opacity: 1; }
+}
+
+@keyframes flyToStack {
+  0% { transform: translate(var(--startX), var(--startY)) scale(1); opacity: 1; }
+  100% { transform: translate(var(--endX), var(--endY)) scale(0.6); opacity: 0; }
+}
+
+.flying-block-anim {
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 1000;
+  animation: flyToStack 0.5s cubic-bezier(0.25, 1, 0.5, 1) forwards !important;
+  pointer-events: none;
+}
+
+/* ReactQuill overrides */
+.ql-editor,
+.ql-editor-content,
+.ql-editor-content * {
+  font-family: var(--app-font-family) !important;
+}
+
+.ql-editor {
+  font-size: 20px !important;
+}
+
+/* Embedded images (via the image-URL toolbar button) must scale down to fit
+   the viewport — without this an author's full-resolution photo overflows
+   narrow phone/tablet screens and only part of it is visible. */
+.ql-editor img,
+.ql-editor-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Fancy Tooltips */
+.fancy-tooltip-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.fancy-tooltip-container .fancy-tooltip-text {
+  visibility: hidden;
+  opacity: 0;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px) scale(0.95);
+  margin-bottom: 8px;
+  padding: 0.6rem 1.2rem;
+  background: #1e293b;
+  color: #f8fafc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  white-space: pre-wrap;
+  min-width: max-content;
+  max-width: 250px;
+  text-align: center;
+  z-index: 9999;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  pointer-events: none;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.fancy-tooltip-container .fancy-tooltip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #1e293b transparent transparent transparent;
+}
+.fancy-tooltip-container:hover .fancy-tooltip-text {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(0) scale(1);
+}
+
+/* Joyful Blocks & Animations */
+.block-tile {
+  box-shadow: 0 4px 0px rgba(0,0,0,0.15);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.block-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 4px rgba(0,0,0,0.15);
+}
+.block-tile:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0px rgba(0,0,0,0);
+}
+
+.lobby-tile:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+.primary-button {
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.primary-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+.primary-button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+/* Behind the opaque menu nobody sees the rain; don't animate it there. */
+.rain-system.rain-idle {
+  display: none;
+}
+
+/* Performance Mode overrides */
+.performance-mode .rain-system {
+  display: none !important;
+}
+
+.performance-mode .bg-layer {
+  animation: none !important;
+  transition: none !important;
+  background-image: radial-gradient(circle at 50% 120%, #1e3a8a 0%, transparent 60%) !important;
+}
+
+.performance-mode .particles-system {
+  display: none !important;
+}
+
+.performance-mode .lightning-flash {
+  display: none !important;
+}
+
+/* Garden UI Enhancements */
+@keyframes gentle-sway {
+  0% { transform: rotateZ(45deg) rotateX(-60deg) rotate(-2deg); }
+  50% { transform: rotateZ(45deg) rotateX(-60deg) rotate(4deg); }
+  100% { transform: rotateZ(45deg) rotateX(-60deg) rotate(-2deg); }
+}
+
+.garden-item {
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+  transform: rotateZ(45deg) rotateX(-60deg);
+  transform-origin: bottom center;
+}
+
+.garden-item:hover {
+  filter: brightness(1.1) drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+  transform: rotateZ(45deg) rotateX(-60deg) translateY(-10px) scale(1.1);
+  z-index: 99;
+}
+
+/* Square Grid Container Responsive Layout */
+.game-hud {
+  --game-hud-height: clamp(4.75rem, 10vh, 7.25rem);
+}
+
+.square-grid-container {
+  position: absolute;
+  /* Never above the HUD's measured bottom (RainPlayScreen sets the variable). */
+  top: max(clamp(4.75rem, 10vh, 7.25rem), calc(var(--game-hud-height-px, 0px) + 0.25rem));
+  left: 0;
+  right: 0;
+  bottom: clamp(4.5rem, 9vh, 6.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(0.45rem, 1.4vmin, 1rem);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.square-grid-inner {
+  margin: 0 auto;
+  min-height: 0;
+  max-width: 100%; /* its 98–99vw width plus the container's padding ran off the right edge */
+}
+
+.square-block-tile {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  line-height: 1.12;
+  letter-spacing: 0;
+  overflow: hidden;
+}
+.square-block-text { display: block; max-width: 100%; }
+/* RainPlayScreen measures the text and shrinks it to fit its tile; animating
+   font-size (transition: all above) would make it measure the old size. */
+.square-block-tile.falling-block-inner {
+  transition-property: transform, box-shadow, background, border-color, opacity;
+}
+
+.game-hud-row,
+.game-hud-chip,
+.game-hud-reference,
+.game-next-bar,
+.game-next-panel,
+.game-next-text {
+  min-width: 0;
+}
+
+.versesets-pagination {
+  background: #ffffff;
+  min-width: 0;
+}
+
+.versesets-page-scroll {
+  min-width: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.versesets-page-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.versesets-page-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.versesets-page-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+/* Default styles for portrait or large screens */
+.landscape-compact-header {
+  padding: calc(env(safe-area-inset-top) + 1rem) max(2rem, env(safe-area-inset-right)) 1rem max(2rem, env(safe-area-inset-left));
+}
+.landscape-compact-nav {
+  padding: 0.8rem 1rem;
+}
+.landscape-compact-content {
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+@media (orientation: landscape) and (max-height: 800px) {
+  .square-grid-container {
+    top: max(64px, calc(var(--game-hud-height-px, 0px) + 0.25rem)) !important;
+    bottom: 72px !important;
+    padding: 8px 10px !important;
+    justify-content: center !important;
+  }
+  .square-grid-inner {
+    margin: 0 auto !important;
+  }
+  .landscape-compact-header {
+    padding: 0.2rem 1rem !important;
+  }
+  .landscape-compact-nav {
+    padding: 0.4rem 1rem !important;
+  }
+  .landscape-compact-content {
+    margin: 0.5rem auto !important;
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell-header {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.45rem 0.55rem !important;
+    align-items: start !important;
+    padding: max(calc(env(safe-area-inset-top) + 0.85rem), 3.35rem) max(0.85rem, env(safe-area-inset-right)) 0.7rem max(0.85rem, env(safe-area-inset-left)) !important;
+    min-height: calc(env(safe-area-inset-top) + 6.25rem);
+  }
+
+  /* Span the full header width so the version + voice controls (which wrap
+     onto their own line below the brand) can use the whole row instead of
+     being squeezed into column 1 by a wide, logged-in account column. The
+     account actions are pinned to the top-right cell and layer on top via
+     z-index, sitting over the empty right side of the brand line. */
+  .app-header-primary {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    min-width: 0;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.55rem !important;
+  }
+
+  .app-brand-lockup {
+    flex: 1 1 100%;
+    min-width: 6.7rem;
+  }
+
+  /* Language picker + voice select share one row below the brand. */
+  .app-lang-control {
+    order: 2;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .app-lang-control .app-language-select {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  select.app-language-select {
+    flex: 1 1 0;
+    width: auto !important;
+    min-width: 0;
+    max-width: none !important;
+  }
+
+  .app-brand-wordmark {
+    font-size: clamp(1.7rem, 9.2vw, 2.25rem) !important;
+    line-height: 0.9 !important;
+  }
+
+  .app-brand-version {
+    font-size: 0.62rem !important;
+    margin-top: 0.3rem !important;
+  }
+
+  .app-language-select {
+    order: 2;
+    width: min(12.6rem, 100%) !important;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.45rem 0.65rem !important;
+    font-size: 0.95rem !important;
+    touch-action: manipulation;
+  }
+
+  .app-auth-actions {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-self: start;
+    flex: 0 0 auto;
+    gap: 0.45rem !important;
+    padding-top: 0.05rem;
+    white-space: nowrap;
+    z-index: 2;
+  }
+
+  .landscape-compact-nav {
+    padding: 0.7rem max(0.85rem, env(safe-area-inset-right)) 0.75rem max(0.85rem, env(safe-area-inset-left)) !important;
+    gap: 0.7rem !important;
+    scroll-padding-inline: max(0.85rem, env(safe-area-inset-left));
+  }
+}
+
+@media (max-width: 380px) {
+  .app-shell-header {
+    grid-template-columns: 1fr;
+  }
+
+  .app-auth-actions {
+    grid-column: 1;
+    justify-self: start;
+    grid-row: 2;
+  }
+
+  .app-language-select {
+    width: min(13.5rem, 100%) !important;
+  }
+}
+
+@media (max-width: 900px), (max-height: 520px) {
+  .versesets-table-card {
+    overflow-x: auto;
+  }
+
+  .versesets-pagination {
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 2rem);
+    max-width: 100%;
+    grid-template-columns: auto minmax(0, 1fr) auto !important;
+    gap: 0.35rem !important;
+    padding: 0.85rem 0.5rem !important;
+  }
+
+  .versesets-page-step {
+    min-width: 42px;
+    padding: 0.55rem 0.65rem !important;
+    font-size: 0.9rem;
+  }
+
+  .versesets-page-step-label {
+    display: none;
+  }
+
+  .versesets-page-button {
+    min-width: 42px !important;
+    padding: 0.55rem 0.75rem !important;
+  }
+
+  .versesets-page-scroll {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-x: visible !important;
+    padding: 0.35rem 0.15rem !important;
+    scroll-snap-type: none !important;
+  }
+
+  .versesets-page-select-wrap {
+    padding-top: 0.15rem;
+  }
+
+  .game-hud {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto !important;
+    gap: 0.2rem !important;
+    align-items: stretch !important;
+    padding: calc(var(--game-safe-top) + 0.35rem) max(0.35rem, env(safe-area-inset-right)) 0 max(0.35rem, env(safe-area-inset-left)) !important;
+  }
+
+  .game-hud-left {
+    order: 1;
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    width: 100%;
+    flex-wrap: nowrap !important;
+    gap: 0.35rem !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0.1rem;
+    scrollbar-width: none;
+  }
+
+  .game-hud-left::-webkit-scrollbar {
+    display: none;
+  }
+
+  .game-hud-right {
+    order: 1;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    align-self: start;
+    margin-left: auto;
+  }
+
+  .game-hud-chip {
+    min-height: 34px !important;
+    flex: 0 0 auto;
+    border-radius: 10px !important;
+    padding: 0.35rem 0.55rem !important;
+  }
+
+  .game-exit-button {
+    min-width: 42px;
+    height: 42px !important;
+    padding: 0 0.55rem !important;
+  }
+
+  .game-demo-button,
+  .game-hint-button {
+    height: 42px !important;
+    padding: 0.35rem 0.6rem !important;
+  }
+
+  .game-status-chip,
+  .game-score-chip,
+  .game-multiplayer-chip {
+    height: 42px !important;
+  }
+
+  .game-score-chip {
+    padding-right: 0.7rem !important;
+  }
+
+  .game-timer-chip {
+    height: 42px !important;
+    min-width: 112px;
+    justify-content: center;
+    margin-left: 0.35rem;
+    background: rgba(15, 23, 42, 0.72);
+  }
+
+  .game-hud-reference {
+    order: 2;
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    justify-self: center !important;
+    align-self: center !important;
+    width: fit-content;
+    max-width: calc(100vw - 1rem);
+    min-height: 40px !important;
+    padding: 0.25rem 0.85rem !important;
+    border-radius: 12px !important;
+  }
+
+  .game-hud-reference span {
+    font-size: clamp(2.1rem, 8.4vw, 3.8rem) !important;
+  }
+
+  .square-grid-container {
+    top: max(calc(var(--game-safe-top) + 6.2rem), calc(var(--game-hud-height-px, 0px) + 0.2rem)) !important;
+    bottom: calc(env(safe-area-inset-bottom) + 4.55rem) !important;
+    padding: 0.3rem !important;
+    justify-content: center !important;
+  }
+
+  .square-grid-inner {
+    width: min(99vw, 1600px) !important;
+    gap: clamp(0.35rem, 1.3vmin, 0.85rem) !important;
+  }
+
+  .square-block-tile {
+    border-radius: clamp(12px, 2vmin, 22px) !important;
+    padding: clamp(0.45rem, 1.7vmin, 1.25rem) !important;
+  }
+
+  .game-next-panel {
+    padding: 0.35rem max(0.6rem, env(safe-area-inset-right)) calc(0.45rem + env(safe-area-inset-bottom)) max(0.6rem, env(safe-area-inset-left)) !important;
+    border-radius: 12px 12px 0 0 !important;
+  }
+
+  .game-next-text {
+    font-size: clamp(0.95rem, 3.6vw, 1.25rem) !important;
+    line-height: 1.35 !important;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  :root {
+    --game-safe-top: max(env(safe-area-inset-top), 12px);
+  }
+
+  .game-hud {
+    padding-top: calc(var(--game-safe-top) + 0.2rem) !important;
+    gap: 0.12rem !important;
+  }
+
+  .game-hud-left {
+    gap: 0.3rem !important;
+  }
+
+  .game-hud-chip {
+    min-height: 30px !important;
+    height: 34px !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+
+  .game-exit-button,
+  .game-demo-button,
+  .game-hint-button {
+    height: 34px !important;
+  }
+
+  .game-exit-button {
+    min-width: 36px;
+  }
+
+  .game-timer-chip {
+    min-width: 104px;
+    margin-left: 0.3rem;
+  }
+
+  .game-hud-reference {
+    min-height: 34px !important;
+    padding: 0.18rem 0.75rem !important;
+  }
+
+  .game-hud-reference span {
+    font-size: clamp(1.85rem, 7vh, 2.8rem) !important;
+  }
+
+  .square-grid-container {
+    top: max(calc(var(--game-safe-top) + 4.85rem), calc(var(--game-hud-height-px, 0px) + 0.2rem)) !important;
+    bottom: calc(env(safe-area-inset-bottom) + 2.75rem) !important;
+    padding: 0.2rem 0.35rem !important;
+  }
+
+  .square-grid-inner {
+    width: min(99vw, 1700px) !important;
+    gap: clamp(0.25rem, 1.1vmin, 0.65rem) !important;
+  }
+
+  .game-next-panel {
+    padding-top: 0.22rem !important;
+    padding-bottom: calc(0.25rem + env(safe-area-inset-bottom)) !important;
+  }
+
+  .game-next-text {
+    font-size: clamp(0.85rem, 3.5vh, 1.05rem) !important;
+    line-height: 1.2 !important;
+  }
+}
+
+.privacy-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.18), transparent 32rem),
+    linear-gradient(180deg, #f8fbff 0%, #eef4fb 48%, #f8fafc 100%);
+  color: #172033;
+  font-family: var(--app-font-family);
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.privacy-hero,
+.privacy-grid,
+.privacy-content {
+  width: min(1060px, 100%);
+  margin: 0 auto;
+}
+
+.privacy-hero {
+  padding: clamp(2rem, 7vw, 5rem) 0 clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.privacy-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  font-weight: 900;
+}
+
+.privacy-kicker {
+  margin: 2.5rem 0 0.75rem;
+  color: #0f766e;
+  font-size: 0.86rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.privacy-hero h1 {
+  max-width: 850px;
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(2.25rem, 7vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: 0;
+}
+
+.privacy-lede {
+  max-width: 760px;
+  margin: 1.4rem 0 0;
+  color: #475569;
+  font-size: clamp(1.05rem, 2.3vw, 1.35rem);
+  line-height: 1.65;
+}
+
+.privacy-updated {
+  margin-top: 1.3rem;
+  color: #64748b;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+  margin-bottom: clamp(1.2rem, 4vw, 2.5rem);
+}
+
+.privacy-grid article,
+.privacy-section,
+.privacy-contact {
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.privacy-grid article {
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.privacy-grid svg {
+  color: #2563eb;
+}
+
+.privacy-grid h2 {
+  margin: 0.75rem 0 0.35rem;
+  color: #0f172a;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.privacy-grid p,
+.privacy-section p,
+.privacy-section li,
+.privacy-contact p {
+  color: #475569;
+  line-height: 1.72;
+}
+
+.privacy-grid p {
+  margin: 0;
+  font-size: 0.93rem;
+}
+
+.privacy-content {
+  display: grid;
+  gap: 0.9rem;
+  padding-bottom: 4rem;
+}
+
+.privacy-section,
+.privacy-contact {
+  border-radius: 8px;
+  padding: clamp(1.15rem, 3vw, 1.8rem);
+}
+
+.privacy-section h2,
+.privacy-contact h2 {
+  margin: 0 0 0.65rem;
+  color: #0f172a;
+  font-size: clamp(1.18rem, 2.5vw, 1.45rem);
+}
+
+.privacy-section p,
+.privacy-contact p {
+  margin: 0.45rem 0 0;
+}
+
+.privacy-section ul {
+  margin: 0.7rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.privacy-section li + li {
+  margin-top: 0.4rem;
+}
+
+.privacy-contact {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  border-color: rgba(37, 99, 235, 0.28);
+}
+
+.privacy-contact svg {
+  flex: 0 0 auto;
+  color: #2563eb;
+  margin-top: 0.15rem;
+}
+
+.privacy-contact a {
+  color: #2563eb;
+  font-weight: 800;
+}
+
+.daily-verse-rain-shell {
+  display: grid;
+  /* Single column that can shrink below its content's max-content width.
+     Without minmax(0, 1fr) the implicit grid column sizes to the widest child
+     (e.g. the 歡迎使用經文雨 setup card / action rows), pushing the shell wider
+     than the phone viewport and spilling off-screen. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+  width: 100%;
+  color: #f8fafc;
+  font-size: 16px;
+}
+
+.daily-verse-rain-shell.rain-font-small { font-size: 13px; }
+.daily-verse-rain-shell.rain-font-normal { font-size: 16px; }
+.daily-verse-rain-shell.rain-font-large { font-size: 20px; }
+.daily-verse-rain-shell.rain-font-xlarge { font-size: 24px; }
+
+/* 播放字體顏色 (.rain-ink-*) — chosen in the 播放方式 dialog. White is the
+   original look; the dark inks swap the black drop shadow for a white halo so
+   they stay readable over dark video, and the heading follows the phrases. */
+.daily-verse-rain-shell.rain-ink-yellow .daily-verse-rain-phrases span,
+.daily-verse-rain-shell.rain-ink-yellow .continuous-rain-heading h2 { color: #fde047; }
+.daily-verse-rain-shell.rain-ink-yellow .daily-verse-rain-phrases > span.is-active { color: #fef9c3; }
+
+.daily-verse-rain-shell.rain-ink-black .daily-verse-rain-phrases span,
+.daily-verse-rain-shell.rain-ink-black .continuous-rain-heading h2,
+.daily-verse-rain-shell.rain-ink-blue .daily-verse-rain-phrases span,
+.daily-verse-rain-shell.rain-ink-blue .continuous-rain-heading h2 {
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.95), 0.06em 0.08em 2px rgba(255, 255, 255, 0.95), 0.14em 0.18em 12px rgba(255, 255, 255, 0.7);
+}
+.daily-verse-rain-shell.rain-ink-black .daily-verse-rain-phrases span,
+.daily-verse-rain-shell.rain-ink-black .continuous-rain-heading h2 { color: #0f172a; }
+.daily-verse-rain-shell.rain-ink-black .daily-verse-rain-phrases > span.is-active { color: #000; text-shadow: 0 0 2px rgba(255, 255, 255, 0.95), 0.06em 0.08em 2px rgba(255, 255, 255, 0.95), 0.14em 0.18em 12px rgba(255, 255, 255, 0.7), 0 0 26px rgba(250, 204, 21, 0.85); }
+.daily-verse-rain-shell.rain-ink-blue .daily-verse-rain-phrases span,
+.daily-verse-rain-shell.rain-ink-blue .continuous-rain-heading h2 { color: #1e3a8a; }
+.daily-verse-rain-shell.rain-ink-blue .daily-verse-rain-phrases > span.is-active { color: #172554; text-shadow: 0 0 2px rgba(255, 255, 255, 0.95), 0.06em 0.08em 2px rgba(255, 255, 255, 0.95), 0.14em 0.18em 12px rgba(255, 255, 255, 0.7), 0 0 26px rgba(250, 204, 21, 0.85); }
+/* The second-language line keeps its own tint on the dark inks, but needs the white halo too. */
+.daily-verse-rain-shell.rain-ink-black .continuous-rain-phrases.has-secondary span small,
+.daily-verse-rain-shell.rain-ink-blue .continuous-rain-phrases.has-secondary > span small { color: #334155; text-shadow: 0 0 2px rgba(255, 255, 255, 0.95), 0.06em 0.08em 2px rgba(255, 255, 255, 0.9); }
+
+.daily-verse-rain-empty {
+  min-height: 280px;
+  place-items: center;
+  border-radius: 8px;
+  background: #0f172a;
+}
+
+.daily-verse-rain-scene {
+  position: relative;
+  min-height: min(72vh, 680px);
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(226, 232, 240, 0.2);
+  background:
+    radial-gradient(circle at 50% 12%, rgba(191, 219, 254, 0.55), transparent 38%),
+    linear-gradient(135deg, #8fb3b2 0%, #475569 48%, #111827 100%);
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.24);
+  isolation: isolate;
+}
+
+.daily-verse-rain-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+  filter: saturate(1.08) contrast(1.04) brightness(0.92);
+}
+
+.daily-verse-rain-sky,
+.daily-verse-rain-glow,
+.daily-verse-rain-drops {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.daily-verse-rain-sky {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.22), rgba(15, 23, 42, 0.52)),
+    radial-gradient(circle at 50% 8%, rgba(255, 255, 255, 0.28), transparent 28%),
+    linear-gradient(90deg, rgba(14, 165, 233, 0.16), transparent 34%, rgba(16, 185, 129, 0.12));
+  z-index: 1;
+}
+
+.daily-verse-rain-sky.has-ai-image {
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.04), rgba(15, 23, 42, 0.28)),
+    radial-gradient(circle at 50% 8%, rgba(255, 255, 255, 0.12), transparent 30%);
+}
+
+.daily-verse-rain-glow {
+  background: linear-gradient(0deg, rgba(15, 23, 42, 0.42), transparent 42%);
+  z-index: 2;
+}
+
+.daily-verse-rain-drops {
+  z-index: 3;
+  overflow: hidden;
+}
+
+.daily-verse-rain-drops span {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--drop-width);
+  height: var(--drop-length);
+  border-radius: 999px;
+  opacity: var(--drop-opacity);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(224, 242, 254, 0.92));
+  box-shadow: 0 0 8px rgba(191, 219, 254, 0.18);
+  animation: dailyVerseRainFall var(--drop-duration) linear infinite;
+  animation-delay: var(--drop-delay);
+}
+
+.daily-verse-rain-drops span.depth-1 {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(191, 219, 254, 0.52));
+}
+
+.daily-verse-rain-drops span.depth-3 {
+  box-shadow: 0 0 12px rgba(219, 234, 254, 0.28);
+}
+
+@keyframes dailyVerseRainFall {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--drop-drift), 126vh, 0); }
+}
+
+/* 省電模式 / reduced motion: the players keep their still sky, no falling drops. */
+.performance-mode .daily-verse-rain-drops { display: none; }
+@media (prefers-reduced-motion: reduce) { .daily-verse-rain-drops { display: none; } }
+
+.daily-verse-rain-content {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  min-height: min(72vh, 680px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  padding: clamp(1.2rem, 5vw, 4rem) clamp(1rem, 4vw, 3rem) 7rem;
+  text-align: center;
+}
+
+.daily-verse-rain-topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.daily-verse-rain-topbar > div {
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+}
+
+.daily-verse-rain-topbar button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.46);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  backdrop-filter: blur(12px);
+}
+
+.daily-verse-rain-topbar button:disabled {
+  cursor: not-allowed;
+  opacity: 0.38;
+}
+
+.daily-verse-rain-date {
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  background: rgba(15, 23, 42, 0.38);
+  color: #dbeafe;
+  font-size: 0.84em;
+  font-weight: 900;
+  backdrop-filter: blur(12px);
+}
+
+.daily-verse-rain-content h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.35em, 4vw, 2.5em);
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.9),
+    0 4px 16px rgba(0, 0, 0, 0.75),
+    0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.daily-verse-rain-phrases {
+  display: flex;
+  max-width: 820px;
+  min-height: 210px;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 0.6rem 0.72rem;
+}
+
+/* Boxless phrases: white type with a lower-right black drop shadow (a crisp
+   offset plus a soft spread so it stays readable on bright backgrounds). */
+.daily-verse-rain-phrases > span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.45rem;
+  padding: 0.45rem 0.7rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: clamp(1em, 2.8vw, 1.45em);
+  font-weight: 800;
+  line-height: 1.45;
+  text-shadow: 0.06em 0.08em 2px rgba(0, 0, 0, 0.9), 0.14em 0.18em 12px rgba(0, 0, 0, 0.55);
+  transform: translate3d(var(--drift), -52vh, 0);
+  opacity: 0;
+  transition: transform 1.65s cubic-bezier(.22, .82, .24, 1), opacity 0.55s ease, color 0.24s ease, text-shadow 0.24s ease;
+}
+
+.daily-verse-rain-phrases > span.is-active {
+  color: #ffffff;
+  /* Same lower-right shadow + a warm glow so the phrase being read stands out. */
+  text-shadow: 0.06em 0.08em 2px rgba(0, 0, 0, 0.9), 0.14em 0.18em 12px rgba(0, 0, 0, 0.55), 0 0 26px rgba(250, 204, 21, 0.65);
+}
+
+.daily-verse-rain-phrases > span.has-landed,
+.daily-verse-rain-phrases > span.is-active,
+.daily-verse-rain-phrases.is-settled > span {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+.continuous-rain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2600;
+  display: grid;
+  /* Full bleed: the picture runs under the notch and the home indicator (no
+     black bars on a landscape iPhone); the safe-area insets go on the content
+     and the fixed buttons instead. */
+  padding: 0;
+  background: #020617;
+}
+
+.continuous-rain-shell {
+  height: 100%;
+}
+
+.continuous-rain-scene,
+.continuous-rain-content {
+  min-height: 100dvh;
+}
+
+.continuous-rain-scene {
+  border: 0;
+  border-radius: 0;
+}
+
+.continuous-rain-content {
+  box-sizing: border-box;
+  height: 100%;
+  justify-content: flex-start;
+  gap: clamp(0.65rem, 1.55vh, 1.1rem);
+  /* 下方留白縮到很小:句子容器(flex:1)才會延伸到動作列之下,分頁能填到動作列上方、
+     不浪費空間。動作列/字級鈕是絕對定位浮在底部,不需靠此 padding 讓位。 */
+  padding:
+    calc(clamp(2rem, 5.6vh, 4.2rem) + env(safe-area-inset-top))
+    calc(clamp(1rem, 4vw, 3rem) + env(safe-area-inset-right))
+    calc(clamp(1.5rem, 3vh, 2.5rem) + env(safe-area-inset-bottom))
+    calc(clamp(1rem, 4vw, 3rem) + env(safe-area-inset-left));
+  overflow: hidden;
+}
+
+.continuous-rain-topbar {
+  max-width: min(92vw, 980px);
+}
+
+/* 窄螢幕：頂列往右縮，讓出左上角給獨立的 ✕ 關閉鈕。 */
+@media (max-width: 560px) {
+  .continuous-rain-topbar {
+    max-width: calc(100vw - 128px);
+    margin-left: 64px;
+  }
+
+}
+
+.continuous-rain-set-title {
+  max-width: min(72vw, 720px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(1.43em, 3.6vw, 2.03em);
+}
+
+.continuous-rain-phrases {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+  max-height: none;
+  overflow: hidden;
+  align-content: flex-start;
+  /* 只需一點下方留白避開動作列(原 6.5–9.2rem 太多,吃掉可用高度、句數變少)。 */
+  padding-bottom: clamp(2rem, 5vh, 3.5rem);
+  /* Tighter than the daily-verse base 0.6rem so more phrases fit per page and
+     it flips less often (the block's own vertical padding is halved below to
+     match). */
+  row-gap: 0.3rem;
+}
+
+/* One row: 提多書 1:1–16 · 多 1:1–16 · 🎙️ 朗讀者：… — wrapping only when a
+   narrow screen genuinely can't fit them. */
+.continuous-rain-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.15rem 0.6rem;
+  margin: 0 0 0.35rem;
+  /* Sized here, matched to .continuous-rain-phrases span, so the reference no
+     longer towers over the verse it labels. The children below are fractions
+     of THIS — they used to be nested inside the h2 and sized off it, so the
+     scale has to live on the row now that they are siblings. */
+  /* vmin (not vw) so the size keys off the phone's SHORT side — landscape then
+     matches portrait instead of ballooning with the wider viewport and fitting
+     fewer phrases per page. Heading + phrase share this so they stay matched. */
+  font-size: clamp(1.5em, 4.2vmin, 2.18em);
+}
+
+.continuous-rain-content h2 {
+  font-size: 1em;
+  margin: 0;
+}
+
+.continuous-rain-secondary-reference {
+  color: rgba(219, 234, 254, 0.82);
+  font-size: 0.62em;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: none;
+  /* Match the drop shadow the primary reference (h2) and the verse phrases
+     carry, so the second-language reference stays readable over bright water. */
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.9),
+    0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+.continuous-rain-reader {
+  color: #000;
+  font-size: 0.5em;
+  font-weight: 600;
+  white-space: nowrap;
+  text-shadow: 0.06em 0.08em 2px rgba(255, 255, 255, 0.95), 0.12em 0.16em 8px rgba(255, 255, 255, 0.65);
+}
+
+.continuous-rain-phrases > span {
+  min-height: 1.7em;
+  /* Vertical padding halved (0.31em → 0.15em) to bring phrases closer together
+     — the padding is invisible whitespace (boxless type), so this only tightens
+     the gap between blocks, fitting more per page. */
+  padding: 0.15em 0.48em;
+  /* vmin (not vw) so the size keys off the phone's SHORT side — landscape then
+     matches portrait instead of ballooning with the wider viewport and fitting
+     fewer phrases per page. Heading + phrase share this so they stay matched. */
+  font-size: clamp(1.5em, 4.2vmin, 2.18em);
+  /* 「就地淡入」:整頁一次擺好,取消掉落(-52vh)與 drop 動畫,只在「已讀到」時
+     以 opacity 淡入,鄰句不位移(消除掉落 / 右擠 / 跳頁的視覺抖動)。 */
+  transform: none;
+  opacity: 0;
+  transition: opacity 0.45s ease, color 0.24s ease, text-shadow 0.24s ease;
+  animation: none;
+}
+
+.continuous-rain-phrases > span.is-revealed {
+  opacity: 1;
+}
+
+.continuous-rain-phrases > span b,
+.continuous-rain-phrases > span small {
+  display: block;
+  font: inherit;
+}
+
+.continuous-rain-phrases.has-secondary > span {
+  flex-direction: column;
+  align-items: center;
+  gap: 0.18em;
+  /* Trimmed (2.85em → 2.4em) so a short bilingual block no longer reserves
+     empty space above/below its text — pairs sit closer, more per page. The
+     0.18em internal gap between the primary line and its translation is kept
+     so the two stay visually associated. */
+  min-height: 2.5em;
+  max-width: min(92vw, 860px);
+  text-align: center;
+}
+
+.continuous-rain-phrases.has-secondary > span b {
+  line-height: 1.28;
+}
+
+.continuous-rain-phrases.has-secondary > span small {
+  color: rgba(219, 234, 254, 0.86);
+  font-size: 0.75em;
+  font-weight: 800;
+  line-height: 1.18;
+  text-shadow: 0.06em 0.08em 2px rgba(0, 0, 0, 0.85), 0.14em 0.18em 10px rgba(0, 0, 0, 0.5);
+}
+
+.continuous-rain-phrases > span.is-active {
+  /* 目前朗讀中的句子:不再掉落,只保留 opacity 淡入 + 基底的暖光(text-shadow)。 */
+  animation: none;
+  opacity: 1;
+}
+
+@keyframes continuousVersePhraseDrop {
+  from {
+    transform: translate3d(var(--drift), -52vh, 0);
+    opacity: 0;
+  }
+
+  68% {
+    transform: translate3d(0, 6px, 0);
+    opacity: 1;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* Page flip:舊頁「瞬間」清掉(不漸變 → 不會看到新舊頁交疊的花花感),再進新頁。 */
+.continuous-rain-phrases.is-page-fading > span {
+  animation: none !important;
+  opacity: 0 !important;
+  transition: none;
+}
+
+.continuous-rain-phrases > span.is-page-head.is-active {
+  animation: continuousVersePhraseFadeIn 0.55s ease both;
+}
+
+@keyframes continuousVersePhraseFadeIn {
+  from { opacity: 0; transform: none; }
+  to   { opacity: 1; transform: none; }
+}
+
+/* 小小手 — the character (Chinese) or word (English, Hebrew) being read is
+   marked and a pointing hand sits under it (lib/readAlongDom.js sets data-ra).
+   The mark changes colour ONLY — never weight or size — so the page layout
+   measured by the hidden mirror stays valid. */
+.continuous-rain-phrases[data-hand="on"] { position: relative; }
+.continuous-rain-phrases [data-ci][data-ra="now"] {
+  background: var(--color-read-now);
+  box-shadow: 0 0 0 0.06em var(--color-read-now);
+  border-radius: 0.18em;
+}
+/* Yellow ink on a yellow mark would vanish. */
+.rain-ink-yellow .continuous-rain-phrases [data-ci][data-ra="now"] {
+  background: var(--color-read-now-on-yellow);
+  box-shadow: 0 0 0 0.06em var(--color-read-now-on-yellow);
+}
+.continuous-rain-phrases .ra-hand {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  font-style: normal;
+  line-height: 1;
+  transition: transform 90ms ease-out, opacity 160ms ease;
+  will-change: transform;
+}
+.continuous-rain-phrases .ra-hand > i {
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  transform: translateX(-50%);
+  font-style: normal;
+  filter: drop-shadow(0 2px 3px var(--color-read-hand-shadow));
+  animation: ra-hand-bob 0.9s ease-in-out infinite;
+}
+.continuous-rain-phrases.is-page-fading .ra-hand { opacity: 0 !important; }
+@keyframes ra-hand-bob {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(0.12em); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .continuous-rain-phrases .ra-hand { transition: opacity 160ms ease; }
+  .continuous-rain-phrases .ra-hand > i { animation: none; }
+}
+
+/* Phone landscape: the screen is short, but the bottom paddings + top chrome
+   were tuned for portrait and left room for only ONE phrase before a flip.
+   Reclaim vertical space top and bottom so at least two bilingual phrases fit
+   per page. Font size is untouched (kept equal to portrait). */
+@media (orientation: landscape) and (max-height: 540px) {
+  .continuous-rain-content {
+    padding-top: calc(clamp(0.55rem, 2.4vh, 1.3rem) + env(safe-area-inset-top));
+    padding-bottom: calc(3.1rem + env(safe-area-inset-bottom));
+    gap: clamp(0.3rem, 1vh, 0.6rem);
+  }
+
+  .continuous-rain-heading {
+    margin-bottom: 0.12rem;
+  }
+
+  .continuous-rain-phrases {
+    padding-bottom: 0.9rem;
+  }
+}
+
+.continuous-rain-topbar button {
+  width: 66px;
+  height: 66px;
+  font-size: 3rem;
+}
+
+.continuous-rain-font-controls {
+  position: fixed;
+  right: max(0.9rem, env(safe-area-inset-right));
+  bottom: max(0.9rem, env(safe-area-inset-bottom));
+  z-index: 2606;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
+}
+
+.continuous-rain-secondary-picker {
+  position: fixed;
+  right: max(0.9rem, env(safe-area-inset-right));
+  bottom: calc(max(0.9rem, env(safe-area-inset-bottom)) + 58px);
+  z-index: 2606;
+  display: grid;
+  gap: 0.32rem;
+  min-width: min(260px, calc(100vw - 1.8rem));
+  border: 1px solid rgba(226, 232, 240, 0.72);
+  border-radius: 14px;
+  padding: 0.55rem 0.65rem;
+  background: rgba(248, 250, 252, 0.94);
+  color: #334155;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(14px);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.continuous-rain-secondary-picker select {
+  width: 100%;
+  min-height: 34px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.continuous-rain-action-controls {
+  position: fixed;
+  left: 50%;
+  bottom: max(0.9rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 2606;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: min(94vw, 620px);
+  max-width: calc(100vw - max(1.8rem, env(safe-area-inset-left) + env(safe-area-inset-right)));
+}
+
+.continuous-rain-primary-actions,
+.continuous-rain-language-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 100%;
+}
+
+.continuous-rain-primary-actions {
+  flex-wrap: wrap;
+}
+
+.continuous-rain-language-actions {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.continuous-rain-action-controls button.is-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 50%;
+  padding: 0;
+  border: 1.5px solid rgba(226, 232, 240, 0.7);
+  background: rgba(248, 250, 252, 0.9);
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(14px);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.continuous-rain-action-controls button.is-icon.is-play-pause {
+  background: rgba(248, 250, 252, 0.95);
+  color: #1e40af;
+  border-color: rgba(147, 197, 253, 0.8);
+}
+
+.continuous-rain-action-controls button.is-icon.is-stop {
+  border-color: rgba(248, 113, 113, 0.6);
+  background: rgba(15, 23, 42, 0.74);
+  color: #fecaca;
+}
+
+.continuous-rain-action-controls button.is-icon.is-primary {
+  border-color: rgba(147, 197, 253, 0.9);
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+}
+
+.continuous-rain-action-controls button.is-icon:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+}
+
+/* 關閉鈕獨立停在左上角，較好找。雙 class 提高優先權——
+   否則手機版 media query 的 bottom 會把容器上下撐開、鈕跑到半腰。 */
+.continuous-rain-action-controls.continuous-rain-close-topleft {
+  top: max(0.9rem, env(safe-area-inset-top));
+  left: max(0.9rem, env(safe-area-inset-left));
+  bottom: auto;
+  transform: none;
+  width: auto;
+  max-width: none;
+}
+
+/* 按鈕解說浮標 — hover / 鍵盤 focus 時顯示 data-tip 內容。 */
+.continuous-rain-action-controls [data-tip] {
+  position: relative;
+}
+
+.continuous-rain-action-controls [data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 12;
+}
+
+.continuous-rain-action-controls [data-tip]:hover::after,
+.continuous-rain-action-controls [data-tip]:focus-visible::after {
+  opacity: 1;
+}
+
+/* 左上角關閉鈕的浮標往下開，避免超出畫面頂端。 */
+.continuous-rain-close-topleft [data-tip]::after {
+  bottom: auto;
+  top: calc(100% + 10px);
+  left: 0;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .daily-verse-rain-drops span {
+    animation: none;
+  }
+
+  .daily-verse-rain-phrases > span {
+    transform: none;
+    opacity: 1;
+  }
+
+  .continuous-rain-phrases > span.is-active {
+    animation: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .daily-verse-rain-scene,
+  .daily-verse-rain-content {
+    min-height: 620px;
+  }
+
+  .daily-verse-rain-phrases {
+    min-height: 270px;
+  }
+
+  .continuous-rain-overlay {
+    padding: 0;
+  }
+
+  .continuous-rain-scene,
+  .continuous-rain-content {
+    min-height: 100dvh;
+  }
+
+  /* The overlay's own padding is zeroed just above, which is what threw away
+     env(safe-area-inset-top) and left the topic-set row at a flat 1.2rem —
+     underneath the iPhone notch / Dynamic Island. Re-apply the inset HERE.
+     No notch-sized floor: the inset is the whole signal. Full-screen contexts
+     (installed app, standalone PWA) report ~59px and the row clears the island;
+     an in-app browser (LINE, WhatsApp) renders below its OWN header and
+     correctly reports 0, where a floor would stack dead space on top of that
+     header. 1.2rem stays as the ordinary minimum gap. */
+  .continuous-rain-content {
+    /* 下方留白縮到最小(只留安全區),句子容器延伸到動作列之下,分頁填到動作列上方、
+       不再提早跳頁。動作列/字級鈕絕對定位浮在底部,不需此 padding 讓位。 */
+    padding: max(env(safe-area-inset-top), 1.2rem) 0.85rem calc(max(0.75rem, env(safe-area-inset-bottom)) + 0.75rem);
+  }
+
+  .continuous-rain-action-controls {
+    left: 50%;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    gap: 0.36rem;
+    /* Cap width so the row never overlaps .continuous-rain-font-controls (A-/A/A+)
+       on the right. Without this, the action-controls box covered the font-size
+       buttons even though they were visually separate, making A-/A/A+ unclickable. */
+    width: min(96vw, 620px);
+    max-width: calc(100vw - max(0.75rem, env(safe-area-inset-left)) - max(0.75rem, env(safe-area-inset-right)));
+  }
+
+  .continuous-rain-primary-actions,
+  .continuous-rain-language-actions {
+    gap: 0.36rem;
+  }
+
+  .continuous-rain-phrases {
+    padding-bottom: clamp(1.5rem, 5vh, 3rem);
+  }
+
+  .continuous-rain-action-controls button.is-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .continuous-rain-font-controls {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  .continuous-rain-secondary-picker {
+    right: max(0.75rem, env(safe-area-inset-right));
+    bottom: calc(max(0.75rem, env(safe-area-inset-bottom)) + 56px);
+    min-width: min(220px, calc(100vw - 1.5rem));
+    padding: 0.48rem 0.55rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .privacy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .privacy-page {
+    padding: 1rem;
+  }
+
+  .privacy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-hero h1 {
+    font-size: clamp(2.1rem, 14vw, 3.7rem);
+  }
+}
+
+/* ── Garden (GardenView.jsx) ───────────────────────────────────────────── */
+/* Flash the cell a search / a just-played verse jumped to. The cell's React
+   key includes the jump nonce, so a new jump remounts it and replays this. */
+@keyframes gardenCellFlash {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0); transform: scale(1); }
+  50% { box-shadow: 0 0 0 6px rgba(250, 204, 21, 0.9); transform: scale(1.12); }
+}
+.garden-cell--flash {
+  animation: gardenCellFlash 0.7s ease-in-out 3;
+  position: relative;
+  z-index: 2;
+}
+/* Hover lift only on devices that actually hover — the old inline
+   onMouseOver handler left a stuck scale(1.08) after a tap on phones. */
+@media (hover: hover) {
+  .garden-cell--planted:hover {
+    filter: brightness(1.15);
+    transform: scale(1.08);
+    z-index: 1;
+  }
+}
+@keyframes gardenFieldEnter {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.garden-field-enter { animation: gardenFieldEnter 0.18s ease-out; }
+
+/* Garden list mode: a box about ten rows tall with an always-visible scrollbar
+   (iOS hides overlay scrollbars unless ::-webkit-scrollbar is styled). */
+.garden-list-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
+  scrollbar-gutter: stable;
+}
+.garden-list-scroll::-webkit-scrollbar { -webkit-appearance: none; width: 8px; }
+.garden-list-scroll::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+.garden-list-scroll::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 4px; }
+
+/* 愛心折抵池 halo on a church / org marker (WorldMap2D / WorldMap3D) */
+@keyframes vr-pool-pulse {
+  0% { transform: scale(0.9); opacity: 0.9; }
+  70% { transform: scale(1.35); opacity: 0; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+.vr-pool-halo { animation: vr-pool-pulse 2.2s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .vr-pool-halo { animation: none; opacity: 0.6; } }
+
+
+/* Guest nickname next to 登入: no room for it beside the wordmark on phones. */
+@media (max-width: 520px) {
+  .app-guest-name { display: none; }
+}
+
+/* 長輩模式: the set table's cell padding shrinks so the bigger text still fits
+   a phone width without scrolling sideways. */
+html.elder-mode .versesets-table-card th,
+html.elder-mode .versesets-table-card td { padding-left: 0.35rem !important; padding-right: 0.35rem !important; }
+
+/* User guide search (ManualSearch): hidden sections and highlighted matches */
+.manual-hide { display: none !important; }
+::highlight(manual-search) { background-color: #fde68a; color: inherit; }
+.manual-search-input::-webkit-search-cancel-button { display: none; }
+.manual-search-clear {
+  position: absolute; inset-inline-end: 4px; top: 50%; transform: translateY(-50%);
+  width: 40px; height: 40px; border: none; background: transparent; color: var(--color-text-2);
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+.manual-toc-link {
+  width: 100%; min-height: 40px; text-align: start; background: transparent; border: none;
+  padding: 0 var(--space-1); color: var(--color-primary-strong); font-weight: 600;
+  font-size: var(--fs-body); cursor: pointer; font-family: inherit;
+}
+
+/* ── 今日 → 今天的經文 (src/TodayPage.jsx): the day's illustration with rain ── */
+.today-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  border-radius: var(--radius-md); color: var(--color-on-image);
+  background-color: var(--color-text); background-size: cover; background-position: center;
+  box-shadow: var(--shadow-raised);
+}
+.today-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(180deg, var(--color-image-veil-clear) 0%, var(--color-image-veil-soft) 14%, var(--color-image-veil) 34%, var(--color-image-veil) 100%);
+}
+.today-hero__body { padding: 104px var(--space-5) var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+.today-hero__label { margin: 0; font-size: var(--fs-small); font-weight: 700; letter-spacing: 0.04em; color: var(--color-on-image-2); }
+.today-hero__verse { margin: 0; font-family: var(--font-verse); font-size: var(--fs-title); font-weight: 700; line-height: 1.6; overflow-wrap: anywhere; }
+.today-hero__ref { font-weight: 700; color: var(--color-on-image-accent); }
+.today-hero .ui-btn--primary { background: var(--color-on-image); color: var(--color-primary-strong); }
+.today-hero .ui-btn--primary:hover:not(:disabled) { background: var(--color-primary-soft); }
+.today-hero .ui-btn--secondary { background: var(--color-on-image-glass); color: var(--color-on-image); border-color: var(--color-on-image-line); }
+.today-hero .ui-btn--secondary:hover:not(:disabled) { background: var(--color-on-image-line); border-color: var(--color-on-image); }
+.today-hero__rain { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.today-hero__rain span {
+  position: absolute; border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-image-veil-clear), var(--color-on-image-2));
+  animation: today-hero-rain linear infinite;
+}
+@keyframes today-hero-rain { to { transform: translate3d(var(--drift, 0), 720px, 0); } }
+.performance-mode .today-hero__rain { display: none; }
+@media (prefers-reduced-motion: reduce) { .today-hero__rain { display: none; } }
+
+/* 經文組頁每節經文的「操作」按鈕（聆聽、我的錄音、挑戰、分享）排成一行；
+   手機直放太窄時才換行，免得經文出處那欄被擠扁。 */
+.verse-row-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.4rem;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 640px) {
+  .verse-row-actions { flex-wrap: wrap; }
+}
+
+/* ?voiceDebug=1 in the listen player: how a recording lines up with the phrases */
+.voice-debug-panel {
+  position: fixed;
+  top: var(--space-2);
+  right: var(--space-2);
+  z-index: 50;
+  max-width: 280px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  font-size: var(--fs-tiny);
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.voice-debug-actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+/* Listening link: the "tap to start" screen */
+.continuous-rain-overlay.listen-gate {
+  background: rgba(15, 23, 42, 0.97);
+  z-index: 999;
+}
+/* Also the daily player's language / loading screens, whose stop button
+   otherwise fell back to the browser's default grey button. */
+.listen-gate .continuous-rain-stop,
+.continuous-rain-overlay > .continuous-rain-stop {
+  position: absolute;
+  top: max(0.9rem, env(safe-area-inset-top));
+  left: max(0.9rem, env(safe-area-inset-left));
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-on-image-line);
+  background: var(--color-on-image-glass);
+  color: var(--color-on-image);
+  font: inherit;
+  font-size: var(--fs-small);
+  cursor: pointer;
+}
+.listen-gate-wrap {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: var(--space-5, 24px);
+}
+.listen-gate-card {
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  padding: 2rem 1.8rem;
+}
+.listen-gate-icon { font-size: 2.4rem; margin-bottom: var(--space-2); }
+.listen-gate-sharer {
+  margin: 0 0 var(--space-2);
+  color: var(--color-on-image-accent);
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+.listen-gate-title {
+  margin: 0;
+  font-size: var(--fs-title);
+  font-weight: 700;
+  color: var(--color-on-image);
+  line-height: 1.3;
+}
+.listen-gate-hint {
+  margin: var(--space-2) 0 var(--space-5, 24px);
+  color: var(--color-on-image);
+  opacity: 0.7;
+  font-size: var(--fs-small);
+}
+.listen-gate-join {
+  margin: var(--space-4) 0 0;
+  color: var(--color-on-image);
+  opacity: 0.85;
+  font-size: var(--fs-tiny);
+  line-height: 1.5;
+}
+.listen-gate-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--color-on-image-accent);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Listening as a guest: the small "sign in" card over the player */
+.guest-nudge {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(max(0.9rem, env(safe-area-inset-bottom)) + 140px);
+  z-index: 2700;
+  width: min(92vw, 420px);
+  padding: var(--space-3) var(--space-4);
+  padding-right: 48px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+.guest-nudge-close { position: absolute; top: 2px; right: 2px; }
+.guest-nudge-text { margin: 0 0 var(--space-2); font-size: var(--fs-small); line-height: 1.5; }
+.guest-nudge-actions { display: flex; gap: var(--space-2); align-items: center; }
+
+/* Why join (after listening through a friend's link) */
+.why-join-lead { margin: 0 0 var(--space-3); font-weight: 700; }
+.why-join-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+  font-size: var(--fs-small);
+  line-height: 1.5;
+}
+.why-join-list li { display: flex; gap: var(--space-3); align-items: flex-start; }
+.why-join-icon { font-size: 1.4rem; line-height: 1.2; }
+.why-join-note { margin: var(--space-3) 0 0; font-size: var(--fs-small); color: var(--color-primary-strong); }
+
+/* Reading-contest invitation (/cc?id=… or 「查看詳情」) */
+.contest-invite { display: grid; gap: var(--space-3); font-size: var(--fs-small); line-height: 1.6; color: var(--color-text); }
+.contest-invite p { margin: 0; }
+.contest-invite section { display: grid; gap: var(--space-1); padding-top: var(--space-3); border-top: 1px solid var(--color-border); }
+.contest-invite section h4 { margin: 0; font-size: var(--fs-body); color: var(--color-text); }
+.contest-invite-sharer { font-weight: 700; color: var(--color-primary-strong); }
+.contest-invite-org { color: var(--color-text-2); }
+.contest-invite-status {
+  justify-self: start;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+}
+.contest-invite-status.is-upcoming { background: var(--color-warning-soft); color: var(--color-warning); }
+.contest-invite-status.is-ended { background: var(--color-surface-2); color: var(--color-text-2); }
+.contest-invite-desc { white-space: pre-wrap; color: var(--color-text-2); }
+.contest-invite-link {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-primary-strong);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.contest-invite-verses {
+  margin: 0;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-6);
+  max-height: 200px;
+  overflow-y: auto;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+}
+.contest-invite-steps { margin: 0; padding-left: var(--space-5); display: grid; gap: var(--space-1); }
+.contest-invite-note { color: var(--color-text-2); font-size: var(--fs-tiny); }
+.contest-invite-board { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.contest-invite-board li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+}
+.contest-invite-actions { display: grid; gap: var(--space-2); width: 100%; }
+.contest-invite-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); }
+
+/* Reading-contest poster preview */
+.contest-poster-hint { margin-top: 0; }
+.contest-poster-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1240 / 1754;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+.why-join-actions { display: grid; gap: var(--space-2); width: 100%; }
+
+/* ─── 注音 / 拼音 annotation (Annotated.jsx) — ported from 創意華文 ─────────── */
+/* Pinyin: ruby above the character, in a Latin face so tone marks stay crisp. */
+.ls-ruby { ruby-align: center; }
+.ls-ruby rt {
+  font-size: 0.42em;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 500;
+  font-family: 'IBM Plex Sans', 'Noto Sans', -apple-system, 'Segoe UI', Arial, sans-serif;
+  color: #fbbf24;
+  padding-bottom: 0.15em;
+}
+/* Bopomofo: schoolbook style — symbols run vertically down the right side of
+   the character; the tone mark (ˊˇˋ) sits BESIDE the column, to the right of
+   its last symbol, not underneath it. The neutral tone ˙ stays in the vertical
+   run because it belongs on top of the column. */
+.ls-bpmf {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: baseline;
+  margin-right: 0.08em;
+}
+.ls-bpmf-zy {
+  display: inline-flex;
+  align-items: flex-end;
+  font-size: 0.4em;
+  line-height: 1;
+  font-weight: 600;
+  color: #fbbf24;
+  margin-left: 0.12em;
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'BpmfGenSenRounded', sans-serif;
+  white-space: nowrap;
+  max-height: 3.2em;
+}
+/* One span per symbol, stacked. (A writing-mode:vertical run nested inside the
+   horizontal flex box above mis-sizes in Chrome — the glyphs pile onto each
+   other — so the column is a plain flex column instead.) */
+.ls-bpmf-syms {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.05em;
+}
+.ls-bpmf-syms > span { display: block; line-height: 1; }
+/* Beside the last symbol: the mark's glyph sits in the top of its own line
+   box, so lifting that box by ~a third of a symbol lands it mid-symbol. */
+.ls-bpmf-tone {
+  align-self: flex-end;
+  margin-left: 0.05em;
+  margin-bottom: 0.3em;
+}
+/* On light backgrounds (set detail, modals) use a warm brown instead of amber. */
+.ls-on-light .ls-ruby rt, .ls-on-light .ls-bpmf-zy { color: #b45309; }
+/* Recorder: the student reads from this box while recording, so the ruby is
+   half the character instead of 0.4 and the zhuyin column may run taller. */
+.ls-rec-text .ls-ruby rt { font-size: 0.5em; padding-bottom: 0.2em; }
+.ls-rec-text .ls-bpmf-zy { font-size: 0.5em; max-height: 3.6em; }
+.ls-rec-text .ls-bpmf { margin-right: 0.14em; }
+/* Dark verse text on a light ink colour: keep the annotation readable. */
+.daily-verse-rain-shell.rain-ink-black .daily-verse-rain-phrases span .ls-bpmf-zy,
+.daily-verse-rain-shell.rain-ink-blue .daily-verse-rain-phrases span .ls-bpmf-zy { color: #b45309; text-shadow: 0 0 2px rgba(255, 255, 255, 0.95); }
+
+/* Student tablet (joined a class by QR): no header, no tabs — only the
+   name picker and the child's own page until the teacher's 下課. */
+[data-student-device] .app-shell-header,
+[data-student-device] .app-bottom-nav { display: none !important; }
+
+
+/* ───────────── 排行榜 (leaderboard) ───────────── */
+/* A player's name opens their garden: plain text that is tappable. */
+.leaderboard-name {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.leaderboard-name:hover { color: var(--color-primary-strong); text-decoration: underline; }
+/* Long names wrap instead of widening the table. */
+.leaderboard-name { overflow-wrap: anywhere; }
+
+/* The three leaderboard cards. A table that is still too wide scrolls inside
+   its card instead of making the whole page pan sideways on a phone. */
+.leaderboard-card {
+  min-width: 0;
+  overflow-x: auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: var(--space-6);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.leaderboard-table th,
+.leaderboard-table td { padding: 0.8rem 1rem; }
+.leaderboard-num { white-space: nowrap; }
+@media (max-width: 640px) {
+  .leaderboard-card { padding: var(--space-4); }
+  .leaderboard-card h2 { font-size: 1.25rem; }
+  .leaderboard-table th,
+  .leaderboard-table td { padding: 0.6rem 0.4rem; }
+}
+
+/* 經文書 Bible Books (src/pages/VerseBooksPage.jsx) */
+.verse-books { padding: var(--space-4); color: var(--color-text); }
+.verse-books__head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); margin-bottom: var(--space-4); }
+.verse-books__title { display: flex; align-items: center; gap: var(--space-2); margin: var(--space-2) 0 0; font-size: var(--fs-title); color: var(--color-text); }
+.verse-books__title svg { color: var(--color-primary); }
+.verse-books__lead { margin: 0; color: var(--color-text-2); }
+.verse-books__note { margin: 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); background: var(--color-primary-soft); color: var(--color-primary-strong); font-size: var(--fs-small); }
+.verse-books__shelf { display: flex; gap: var(--space-3); overflow-x: auto; padding-bottom: var(--space-2); margin-bottom: var(--space-3); }
+.verse-books__book {
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-1);
+  /* Three books share a phone's width; more scroll sideways. */
+  flex: 1 0 96px; min-width: 96px; padding: var(--space-3) var(--space-2); border-radius: var(--radius-md);
+  border: 2px solid var(--color-border); background: var(--color-surface); color: var(--color-text);
+  font: inherit; cursor: pointer;
+}
+.verse-books__book.is-active { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.verse-books__book-name { font-weight: 700; }
+.verse-books__book-count { font-size: var(--fs-small); color: var(--color-text-2); }
+.verse-books__section { margin-bottom: var(--space-5); }
+.verse-books__section-title { display: flex; align-items: baseline; gap: var(--space-2); margin: 0 0 var(--space-3); padding-bottom: var(--space-2); border-bottom: 2px solid var(--color-border); font-size: var(--fs-heading); color: var(--color-text); }
+.verse-books__section-range { font-size: var(--fs-small); font-weight: 400; color: var(--color-text-2); }
+.verse-books__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: var(--space-2); }
+.verse-books__chapter {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  min-height: 56px; padding: var(--space-1) 0; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text);
+  font: inherit; cursor: pointer;
+}
+.verse-books__chapter:hover { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.verse-books__chapter:disabled { opacity: 0.6; cursor: progress; }
+.verse-books__chapter-num { font-weight: 700; font-size: var(--fs-heading); }
+.verse-books__chapter.has-picture .verse-books__chapter-num { font-size: var(--fs-body); }

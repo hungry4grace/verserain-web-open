@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>經文雨 聲音測試</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font-family: -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; background: #f5f8ff; color: #1e293b; }
+  main { max-width: 520px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.3rem; margin: 8px 0 4px; }
+  p { line-height: 1.6; margin: 6px 0; }
+  .test { background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 12px 14px; margin: 12px 0; }
+  .test h2 { font-size: 1.05rem; margin: 0 0 4px; }
+  .test p { font-size: 0.9rem; color: #475569; }
+  button { font: inherit; font-weight: 700; border: 0; border-radius: 10px; padding: 12px 16px; margin-top: 8px; min-height: 48px; width: 100%; cursor: pointer; }
+  .go { background: #2563eb; color: #fff; }
+  .stop { background: #fee2e2; color: #b91c1c; position: sticky; bottom: 12px; }
+  #status { background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 10px 12px; font: 13px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; min-height: 90px; }
+  .small { font-size: 0.8rem; color: #64748b; word-break: break-all; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🎧 經文雨 聲音測試</h1>
+  <p>請先<b>關掉靜音</b>，再一個一個按下面的測試，每個聽大約 30 秒。聽聽看「電腦語音」和「背景音樂」能不能<b>同時</b>都聽得到。</p>
+  <p>測完請告訴我：哪幾個測試兩個聲音都有、哪幾個會互相打斷。</p>
+
+  <div class="test">
+    <h2>測試 A：目前的做法</h2>
+    <p>背景音樂經過「音訊引擎」（可以調小聲），電腦語音一節一節念。</p>
+    <button class="go" data-test="A">開始測試 A</button>
+  </div>
+  <div class="test">
+    <h2>測試 B：音樂直接播放</h2>
+    <p>背景音樂不經過音訊引擎，直接播放（比較大聲），電腦語音一節一節念。</p>
+    <button class="go" data-test="B">開始測試 B</button>
+  </div>
+  <div class="test">
+    <h2>測試 C：念的時候音樂先停</h2>
+    <p>跟 B 一樣，但電腦語音念的時候音樂暫停，念完再繼續。</p>
+    <button class="go" data-test="C">開始測試 C</button>
+  </div>
+
+  <div id="status">按一個測試開始…</div>
+  <p class="small" id="ua"></p>
+  <button class="stop" id="stop">■ 停止</button>
+</main>
+<script>
+(() => {
+  const BGM = '/bgm/rest.mp3';
+  const VERSES = [
+    '耶和華是我的牧者，我必不致缺乏。',
+    '他使我躺臥在青草地上，領我在可安歇的水邊。',
+    '他使我的靈魂甦醒，為自己的名引導我走義路。',
+  ];
+  const statusEl = document.getElementById('status');
+  document.getElementById('ua').textContent = navigator.userAgent;
+  let ctx = null;
+  let audio = null;
+  let run = 0;
+  let lines = [];
+  let ticker = null;
+  const log = (msg) => { lines.push(new Date().toLocaleTimeString() + ' ' + msg); lines = lines.slice(-8); render(); };
+  const render = () => {
+    const st = [
+      '音訊引擎：' + (ctx ? ctx.state : '（沒用到）'),
+      '背景音樂：' + (audio ? (audio.paused ? '暫停' : '播放中') : '—'),
+      '電腦語音：' + (window.speechSynthesis && speechSynthesis.speaking ? '念中' : '—'),
+    ].join('　');
+    statusEl.textContent = st + '\n' + lines.join('\n');
+  };
+
+  function stopAll() {
+    run += 1;
+    try { speechSynthesis.cancel(); } catch (e) { /* ignore */ }
+    if (audio) { try { audio.pause(); } catch (e) { /* ignore */ } audio = null; }
+    if (ctx) { try { ctx.close(); } catch (e) { /* ignore */ } ctx = null; }
+    clearInterval(ticker); ticker = null;
+  }
+
+  function speak(text) {
+    return new Promise((resolve) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'zh-TW';
+      let done = false;
+      const finish = () => { if (!done) { done = true; resolve(); } };
+      u.onend = finish; u.onerror = finish;
+      setTimeout(finish, 15000);
+      speechSynthesis.speak(u);
+    });
+  }
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+  async function start(kind) {
+    stopAll();
+    lines = [];
+    const my = run;
+    log('開始測試 ' + kind);
+    // Everything that needs the tap happens right here, synchronously.
+    const a = new Audio(BGM);
+    audio = a;
+    a.loop = true;
+    if (kind === 'A') {
+      const c = new (window.AudioContext || window.webkitAudioContext)();
+      ctx = c;
+      const src = c.createMediaElementSource(a);
+      const gain = c.createGain();
+      gain.gain.value = 0.18;
+      src.connect(gain).connect(c.destination);
+      c.onstatechange = () => { if (ctx === c) log('音訊引擎變成 ' + c.state); };
+      c.resume();
+    } else {
+      a.volume = 0.18; // ignored on iPhone — it plays at full volume
+    }
+    a.addEventListener('pause', () => { if (audio === a) log('背景音樂暫停了'); });
+    a.addEventListener('play', () => { if (audio === a) log('背景音樂播放'); });
+    a.play().catch((e) => log('背景音樂無法播放：' + e.name));
+    const warm = new SpeechSynthesisUtterance(' ');
+    warm.volume = 0;
+    speechSynthesis.speak(warm);
+    ticker = setInterval(render, 500);
+
+    await wait(1500);
+    for (let round = 0; round < 3 && my === run; round++) {
+      for (const v of VERSES) {
+        if (my !== run) return;
+        if (kind === 'C' && audio) audio.pause();
+        log('念：' + v.slice(0, 8) + '…');
+        await speak(v);
+        if (my !== run) return;
+        if (kind === 'C' && audio) audio.play().catch(() => {});
+        await wait(2000);
+      }
+    }
+    if (my === run) { log('測試結束'); stopAll(); render(); }
+  }
+
+  document.querySelectorAll('[data-test]').forEach((b) => b.addEventListener('click', () => start(b.dataset.test)));
+  document.getElementById('stop').addEventListener('click', () => { stopAll(); log('已停止'); });
+})();
+</script>
+</body>
+</html>

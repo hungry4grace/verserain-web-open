@@ -1,0 +1,703 @@
+{
+ "book": "numbers",
+ "generated": "scripts: 民數記配圖 tools (T7 經文雨配圖/候選/民數記/_tools)",
+ "note": "民數記每一章的背景圖：Wikimedia Commons 公共領域／CC0 的名畫與版畫，做成 900×1800 WebP 上傳到各章經文組（和合本 numbers-NNN 與 ESV numbers-NNN-esv 各一份）。書封面 preset:book-numbers 另見 src/setBackgrounds.js。",
+ "cover": {
+  "title": "The Spies Return from the Promised Land (Numbers 13:23–27)",
+  "artist": "Gustave Doré",
+  "year": "1866",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:041B.The_Spies_Return_from_the_Promised_Land.jpg",
+  "commons": "File:041B.The Spies Return from the Promised Land.jpg",
+  "file": "numbers.webp",
+  "thumb": "numbers-thumb.webp",
+  "crop": "",
+  "thumb_crop": "645,519,1567,1385"
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "setId": "numbers-001",
+   "title_zh": "西奈山前的以色列營地",
+   "title": "Aaron and Nadab Taking Leave of Elisheba (?), with the Israelites Camped before Mount Sinai and Moses Ascending the Mountain",
+   "artist": "Adam van Noort",
+   "artist_zh": "范諾爾特",
+   "year": "c.1600",
+   "source_year": "c.1600",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aaron_and_Nadab_Taking_Leave_of_Elisheba_(%3F),_with_the_Israelites_Camped_before_Mount_Sinai_and_Moses_Ascending_the_Mountain._MET_DP801461.jpg",
+   "commons": "File:Aaron and Nadab Taking Leave of Elisheba (?), with the Israelites Camped before Mount Sinai and Moses Ascending the Mountain. MET DP801461.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-001": "a_8yiplww9mz50",
+    "numbers-001-esv": "a_zbnbrbn5c4wj"
+   }
+  },
+  {
+   "chapter": 2,
+   "setId": "numbers-002",
+   "title_zh": "十二支派的營地（民數記 II）",
+   "title": "Tent Camp of the Tribes of Israel (Numeri II) (woodcut cut by Veit Rudolf Specklin)",
+   "artist": "Hans Holbein the Younger",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tentenkamp_van_de_stammen_van_Isra%C3%ABl,_RP-P-OB-4511K(V).jpg",
+   "commons": "File:Tentenkamp van de stammen van Israël, RP-P-OB-4511K(V).jpg",
+   "crop": "230,982,3686,3323",
+   "note": "",
+   "assetId": {
+    "numbers-002": "a_jha0upkoxf6h",
+    "numbers-002-esv": "a_vfuj8fvtu102"
+   }
+  },
+  {
+   "chapter": 3,
+   "setId": "numbers-003",
+   "title_zh": "利未人在約櫃前奏樂",
+   "title": "The Levites Make Music before the Ark of the Covenant (1 Chronicles 16) (woodcut cut by Veit Rudolf Specklin)",
+   "artist": "Hans Holbein the Younger",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Levieten_musiceren_voor_ark_van_het_verbond,_RP-P-OB-4511Z(V).jpg",
+   "commons": "File:Levieten musiceren voor ark van het verbond, RP-P-OB-4511Z(V).jpg",
+   "crop": "538,861,3456,2882",
+   "note": "",
+   "assetId": {
+    "numbers-003": "a_5gn7zy6so7gw",
+    "numbers-003-esv": "a_7bkr81vlano0"
+   }
+  },
+  {
+   "chapter": 4,
+   "setId": "numbers-004",
+   "title_zh": "利未人扛抬會幕",
+   "title": "The Levites Carrying the Tabernacle (wood engraving)",
+   "artist": "Unknown (The Story of the Bible from Genesis to Revelation, 1873)",
+   "artist_zh": "聖經木刻（不詳）",
+   "year": "1873",
+   "source_year": "1873",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Levites_carrying_the_tabernacle.jpg",
+   "commons": "File:The Levites carrying the tabernacle.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-004": "a_3e2rsllv4ii7",
+    "numbers-004-esv": "a_bcozhplmsmwv"
+   }
+  },
+  {
+   "chapter": 5,
+   "setId": "numbers-005",
+   "title_zh": "疑恨的試驗（苦水之禮）",
+   "title": "The Ceremony Testing a Wife's Faithfulness (Numbers 5:11–31)",
+   "artist": "Jan Luyken (pub. Pieter Mortier I)",
+   "artist_zh": "盧肯",
+   "year": "1700",
+   "source_year": "1700",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ceremonie_die_vrouwelijke_ontrouw_test_en_de_offerande_van_de_Joodse_stammen_tijdens_de_inwijding_van_het_tabernakel,_RP-P-1896-A-19368-1891.jpg",
+   "commons": "File:Ceremonie die vrouwelijke ontrouw test en de offerande van de Joodse stammen tijdens de inwijding van het tabernakel, RP-P-1896-A-19368-1891.jpg",
+   "crop": "499,603,3590,2727",
+   "note": "",
+   "assetId": {
+    "numbers-005": "a_f9s615e7u991",
+    "numbers-005-esv": "a_lqja10zzfsgq"
+   }
+  },
+  {
+   "chapter": 6,
+   "setId": "numbers-006",
+   "title_zh": "參孫與大利拉（拿細耳人）",
+   "title": "Samson and Delilah (Judges 16)",
+   "artist": "Andrea Mantegna",
+   "artist_zh": "曼特尼亞",
+   "year": "c.1495",
+   "source_year": "c.1495",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_042.jpg",
+   "commons": "File:Andrea Mantegna 042.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-006": "a_cwjbhwx33mcv",
+    "numbers-006-esv": "a_5fdsofwzk01m"
+   }
+  },
+  {
+   "chapter": 7,
+   "setId": "numbers-007",
+   "title_zh": "眾首領在會幕獻禮",
+   "title": "Offerings of the Jewish Tribes at the Dedication of the Tabernacle (Numbers 7)",
+   "artist": "Jan Luyken (pub. Pieter Mortier I)",
+   "artist_zh": "盧肯",
+   "year": "1700",
+   "source_year": "1700",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Offerande_van_de_Joodse_stammen_tijdens_de_inwijding_van_het_tabernakel,_RP-P-OB-44.903.jpg",
+   "commons": "File:Offerande van de Joodse stammen tijdens de inwijding van het tabernakel, RP-P-OB-44.903.jpg",
+   "crop": "115,129,3802,2553",
+   "note": "",
+   "assetId": {
+    "numbers-007": "a_hvpb828g6whv",
+    "numbers-007-esv": "a_eivq3zeaut2i"
+   }
+  },
+  {
+   "chapter": 8,
+   "setId": "numbers-008",
+   "title_zh": "金燈臺與點燈的祭司",
+   "title": "The Golden Seven-Branched Candlestick (Numbers 8:1–4)",
+   "artist": "Anonymous, after Jan Luyken",
+   "artist_zh": "仿盧肯",
+   "year": "1683",
+   "source_year": "1683",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gouden_zevenarmige_kandelaar_of_menora,_RP-P-OB-44.152.jpg",
+   "commons": "File:Gouden zevenarmige kandelaar of menora, RP-P-OB-44.152.jpg",
+   "crop": "484,384,3350,5270",
+   "note": "",
+   "assetId": {
+    "numbers-008": "a_6t1h4gudoxm5",
+    "numbers-008-esv": "a_jn3lrmdwnjvy"
+   }
+  },
+  {
+   "chapter": 9,
+   "setId": "numbers-009",
+   "title_zh": "祭司與利未人守逾越節",
+   "title": "Priests and Levites Celebrate the Passover (Numbers 9) (woodcut cut by Veit Rudolf Specklin)",
+   "artist": "Hans Holbein the Younger",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Priesters_en_Levieten_vieren_Pascha_(Pesach),_RP-P-OB-4511DD(R).jpg",
+   "commons": "File:Priesters en Levieten vieren Pascha (Pesach), RP-P-OB-4511DD(R).jpg",
+   "crop": "422,266,3686,2526",
+   "note": "",
+   "assetId": {
+    "numbers-009": "a_p45qxavlsgle",
+    "numbers-009-esv": "a_hfli74s56y13"
+   }
+  },
+  {
+   "chapter": 10,
+   "setId": "numbers-010",
+   "title_zh": "十二支派起行、扛抬會幕",
+   "title": "March of the Twelve Tribes of Israel with the Tabernacle (Numbers 10)",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Legertocht_van_de_twaalf_stammen_van_Isra%C3%ABl_met_het_tabernakel,_RP-P-OB-45.251.jpg",
+   "commons": "File:Legertocht van de twaalf stammen van Israël met het tabernakel, RP-P-OB-45.251.jpg",
+   "crop": "154,139,3802,1702",
+   "note": "",
+   "assetId": {
+    "numbers-010": "a_dz3h3tbtwu98",
+    "numbers-010-esv": "a_s41ax63qw2zp"
+   }
+  },
+  {
+   "chapter": 11,
+   "setId": "numbers-011",
+   "title_zh": "摩西指示鵪鶉",
+   "title": "Moses Showing the Quails to the Israelites (Numbers 11:31)",
+   "artist": "Andrea Schiavone",
+   "artist_zh": "斯基亞沃內",
+   "year": "c.1545",
+   "source_year": "c.1545",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moses_Showing_the_Quails_to_the_Israelites_MET_DP269451.jpg",
+   "commons": "File:Moses Showing the Quails to the Israelites MET DP269451.jpg",
+   "crop": "650,1964,1790,3697",
+   "note": "",
+   "assetId": {
+    "numbers-011": "a_zfwuzk4y9yrf",
+    "numbers-011-esv": "a_xaw6r6xdp3xt"
+   }
+  },
+  {
+   "chapter": 12,
+   "setId": "numbers-012",
+   "title_zh": "米利暗長痲瘋（彩繪玻璃）",
+   "title": "Miriam Is Cursed with Leprosy (Numbers 12:10), stained glass roundel, Museum Schnütgen, Cologne",
+   "artist": "Unknown (Netherlandish, mid 16th century; photo Daderot)",
+   "artist_zh": "科隆",
+   "year": "mid 16th century",
+   "source_year": "mid 16th century",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Miriam_is_cursed_with_Leprosy,_Netherlands,_mid_1500s,_stained_glass_-_Museum_Schn%C3%BCtgen_-_Cologne,_Germany_-_DSC09840.jpg",
+   "commons": "File:Miriam is cursed with Leprosy, Netherlands, mid 1500s, stained glass - Museum Schnütgen - Cologne, Germany - DSC09840.jpg",
+   "crop": "162,96,3134,3093",
+   "note": "",
+   "assetId": {
+    "numbers-012": "a_gp6h5ybk4b19",
+    "numbers-012-esv": "a_hjyymj4aj5be"
+   }
+  },
+  {
+   "chapter": 13,
+   "setId": "numbers-013",
+   "title_zh": "探子從應許之地返回",
+   "title": "The Spies Return from the Promised Land (Numbers 13:23–27)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:041B.The_Spies_Return_from_the_Promised_Land.jpg",
+   "commons": "File:041B.The Spies Return from the Promised Land.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-013": "a_ynxkg4rp4g3m",
+    "numbers-013-esv": "a_xae0917g3gma"
+   }
+  },
+  {
+   "chapter": 14,
+   "setId": "numbers-014",
+   "title_zh": "會眾威脅拿石頭打死摩西、亞倫、約書亞、迦勒",
+   "title": "The People of Israel Threaten to Stone Moses, Aaron, Joshua and Caleb (Numbers 14:5–10)",
+   "artist": "Crispijn van de Passe (I)",
+   "artist_zh": "范德帕斯",
+   "year": "1591",
+   "source_year": "1591",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Het_volk_van_Isra%C3%ABl_dreigt_Mozes,_A%C3%A4ron,_Jozua_en_Kaleb_te_stenigen_Triomf_van_het_martelaarschap_(serietitel)_Triumphus_Martyrum_(serietitel),_RP-P-1966-114.jpg",
+   "commons": "File:Het volk van Israël dreigt Mozes, Aäron, Jozua en Kaleb te stenigen Triomf van het martelaarschap (serietitel) Triumphus Martyrum (serietitel), RP-P-1966-114.jpg",
+   "crop": "860,1160,3160,4060",
+   "note": "",
+   "assetId": {
+    "numbers-014": "a_1o6mamte50y5",
+    "numbers-014-esv": "a_ifqjculm7uer"
+   }
+  },
+  {
+   "chapter": 15,
+   "setId": "numbers-015",
+   "title_zh": "司提反被石頭打死",
+   "title": "The Stoning of Saint Stephen (Acts 7:58–60)",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1625",
+   "source_year": "1625",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_150.jpg",
+   "commons": "File:Rembrandt Harmensz. van Rijn 150.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-015": "a_prw5d37576by",
+    "numbers-015-esv": "a_4jgh4z3h2vlq"
+   }
+  },
+  {
+   "chapter": 16,
+   "setId": "numbers-016",
+   "title_zh": "可拉黨被地吞滅",
+   "title": "The Death of Korah, Dathan and Abiram (Numbers 16)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:040.The_Death_of_Korah,_Dathan,_and_Abiram.jpg",
+   "commons": "File:040.The Death of Korah, Dathan, and Abiram.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-016": "a_bebw56oe4div",
+    "numbers-016-esv": "a_oxxttkt0avff"
+   }
+  },
+  {
+   "chapter": 17,
+   "setId": "numbers-017",
+   "title_zh": "亞倫的杖開花",
+   "title": "The Blossoming of Aaron's Rod (Numbers 17)",
+   "artist": "Augustin Hirschvogel",
+   "artist_zh": "希爾施福格爾",
+   "year": "c.1550",
+   "source_year": "c.1550",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Augustin_Hirschvogel,_The_Blossoming_of_Aaron%27s_Rod,_NGA_39346.jpg",
+   "commons": "File:Augustin Hirschvogel, The Blossoming of Aaron's Rod, NGA 39346.jpg",
+   "crop": "138,104,3410,2747",
+   "note": "",
+   "assetId": {
+    "numbers-017": "a_w722q960jbdv",
+    "numbers-017-esv": "a_w74rsjtry2h2"
+   }
+  },
+  {
+   "chapter": 18,
+   "setId": "numbers-018",
+   "title_zh": "亞倫與祭司在會幕前",
+   "title": "Aaron and a Priest before the Tabernacle (Exodus 28)",
+   "artist": "Jan Luyken (pub. Christoph Weigel)",
+   "artist_zh": "盧肯",
+   "year": "1708",
+   "source_year": "1708",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron_en_priester_voor_het_Tabernakel,_RP-P-OB-45.309.jpg",
+   "commons": "File:Aäron en priester voor het Tabernakel, RP-P-OB-45.309.jpg",
+   "crop": "230,191,3763,4303",
+   "note": "",
+   "assetId": {
+    "numbers-018": "a_0jxr9fl8y7ya",
+    "numbers-018-esv": "a_yhimii95p4v8"
+   }
+  },
+  {
+   "chapter": 19,
+   "setId": "numbers-019",
+   "title_zh": "紅牛",
+   "title": "The Red Cow (La vache rouge)",
+   "artist": "Paul Gauguin",
+   "artist_zh": "高更",
+   "year": "1889",
+   "source_year": "1889",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Red_Cow_LACMA_M.48.17.2.jpg",
+   "commons": "File:The Red Cow LACMA M.48.17.2.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-019": "a_w4cjuqsn1onk",
+    "numbers-019-esv": "a_ilcvozmhr2mn"
+   }
+  },
+  {
+   "chapter": 20,
+   "setId": "numbers-020",
+   "title_zh": "摩西擊打磐石",
+   "title": "Moses Striking the Rock (Numbers 20:11)",
+   "artist": "Jacopo Tintoretto",
+   "artist_zh": "丁托列托",
+   "year": "1563",
+   "source_year": "1563",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1563_Tintoretto_Moses_Striking_the_Rock_anagoria.JPG",
+   "commons": "File:1563 Tintoretto Moses Striking the Rock anagoria.JPG",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-020": "a_w8b9klw6vjdd",
+    "numbers-020-esv": "a_vzcvi0be3q01"
+   }
+  },
+  {
+   "chapter": 21,
+   "setId": "numbers-021",
+   "title_zh": "銅蛇",
+   "title": "The Bronze Serpent (Numbers 21:8–9)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:042.The_Bronze_Serpent.jpg",
+   "commons": "File:042.The Bronze Serpent.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-021": "a_l5kmb1e5tfq3",
+    "numbers-021-esv": "a_q600bymmk67s"
+   }
+  },
+  {
+   "chapter": 22,
+   "setId": "numbers-022",
+   "title_zh": "巴蘭的驢",
+   "title": "Balaam's Ass (Numbers 22:21–35)",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1626",
+   "source_year": "1626",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Balaam_Rembrandt_01.JPG",
+   "commons": "File:Balaam Rembrandt 01.JPG",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-022": "a_bnimvbuyw9td",
+    "numbers-022-esv": "a_icfqbkruhlb8"
+   }
+  },
+  {
+   "chapter": 23,
+   "setId": "numbers-023",
+   "title_zh": "巴蘭指著以色列營預言",
+   "title": "Balaam and King Balak (Numbers 23), Thesaurus sacrarum historiarum veteris testamenti",
+   "artist": "Anonymous, after Maerten de Vos (pub. Gerard de Jode)",
+   "artist_zh": "德約德聖經版畫",
+   "year": "1585",
+   "source_year": "1585",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bileam_en_koning_Balak_Geschiedenis_van_Bileam_(serietitel)_Thesaurus_sacrarum_historiarum_veteris_testamenti_(..)_(serietitel),_RP-P-1904-3488.jpg",
+   "commons": "File:Bileam en koning Balak Geschiedenis van Bileam (serietitel) Thesaurus sacrarum historiarum veteris testamenti (..) (serietitel), RP-P-1904-3488.jpg",
+   "crop": "614,591,3418,2581",
+   "note": "",
+   "assetId": {
+    "numbers-023": "a_nilcsj6be4fd",
+    "numbers-023-esv": "a_gsdgjgi5ip6z"
+   }
+  },
+  {
+   "chapter": 24,
+   "setId": "numbers-024",
+   "title_zh": "星夜",
+   "title": "The Starry Night",
+   "artist": "Vincent van Gogh",
+   "artist_zh": "梵谷",
+   "year": "1889",
+   "source_year": "1889",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "commons": "File:Vincent van Gogh - Starry Night - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-024": "a_a0ecep0wbrzj",
+    "numbers-024-esv": "a_5febur64u9zl"
+   }
+  },
+  {
+   "chapter": 25,
+   "setId": "numbers-025",
+   "title_zh": "非尼哈殺死心利與哥斯比",
+   "title": "Phinehas Slaying Zimri and Kozbi (Numbers 25:7–8)",
+   "artist": "Jeremias van Winghe",
+   "artist_zh": "范溫",
+   "year": "c.1600",
+   "source_year": "c.1600",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jeremias_van_Winghe_-_Phinehas_slaying_Zimri_and_Kozbi_the_Midianite.jpg",
+   "commons": "File:Jeremias van Winghe - Phinehas slaying Zimri and Kozbi the Midianite.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-025": "a_ez1csihq1b9x",
+    "numbers-025-esv": "a_0lyg3ikv2aku"
+   }
+  },
+  {
+   "chapter": 26,
+   "setId": "numbers-026",
+   "title_zh": "摩西向百姓訓話",
+   "title": "Moses' Address to the People of Israel (Deuteronomy 1) (woodcut cut by Veit Rudolf Specklin)",
+   "artist": "Hans Holbein the Younger",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_toespraak_tot_het_volk_van_Isra%C3%ABl,_RP-P-OB-4511M(R).jpg",
+   "commons": "File:Mozes toespraak tot het volk van Israël, RP-P-OB-4511M(R).jpg",
+   "crop": "307,378,3610,2580",
+   "note": "",
+   "assetId": {
+    "numbers-026": "a_mib228iidi3y",
+    "numbers-026-esv": "a_gnbo9t16xz7o"
+   }
+  },
+  {
+   "chapter": 27,
+   "setId": "numbers-027",
+   "title_zh": "按立約書亞為繼承人",
+   "title": "Joshua Inaugurated as Moses' Successor (Numbers 27:18–23)",
+   "artist": "Jan van Vianen, after Gerard Hoet",
+   "artist_zh": "范維亞嫩（仿胡特）",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inhuldiging_van_Jozua_als_Mozes%27_opvolger,_RP-P-OB-103.368.jpg",
+   "commons": "File:Inhuldiging van Jozua als Mozes' opvolger, RP-P-OB-103.368.jpg",
+   "crop": "806,797,3110,4303",
+   "note": "",
+   "assetId": {
+    "numbers-027": "a_rpf90t3oiq1v",
+    "numbers-027-esv": "a_xshcar61gcrk"
+   }
+  },
+  {
+   "chapter": 28,
+   "setId": "numbers-028",
+   "title_zh": "燔祭壇與洗濯盆",
+   "title": "Altar of Burnt Offering and Laver in the Tabernacle (hand-coloured woodcut)",
+   "artist": "Lucas Cranach the Elder",
+   "artist_zh": "克拉納赫",
+   "year": "c.1523–1526",
+   "source_year": "c.1523–1526",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Brandofferaltaar_en_wasvat_in_tabernakel,_RP-P-1915-1469.jpg",
+   "commons": "File:Brandofferaltaar en wasvat in tabernakel, RP-P-1915-1469.jpg",
+   "crop": "382,374,3709,6115",
+   "note": "",
+   "assetId": {
+    "numbers-028": "a_z7a3vf9d367f",
+    "numbers-028-esv": "a_9a05fuxqednw"
+   }
+  },
+  {
+   "chapter": 29,
+   "setId": "numbers-029",
+   "title_zh": "吹角節",
+   "title": "Feast of Trumpets I (Święto Trąbek I) (Numbers 29:1)",
+   "artist": "Aleksander Gierymski",
+   "artist_zh": "吉雷姆斯基",
+   "year": "1884",
+   "source_year": "1884",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski,_%C5%9Awi%C4%99to_Tr%C4%85bek_I.jpg",
+   "commons": "File:Aleksander Gierymski, Święto Trąbek I.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-029": "a_pkpfkuzl24gs",
+    "numbers-029-esv": "a_r8uyvfkl7kcq"
+   }
+  },
+  {
+   "chapter": 30,
+   "setId": "numbers-030",
+   "title_zh": "里恩齊起誓",
+   "title": "Rienzi Vowing to Obtain Justice for the Death of His Young Brother",
+   "artist": "William Holman Hunt",
+   "artist_zh": "霍爾曼・亨特",
+   "year": "1848–1849",
+   "source_year": "1848–1849",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_Rienzi_vowing_to_obtain_justice.jpg",
+   "commons": "File:William Holman Hunt - Rienzi vowing to obtain justice.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-030": "a_ner8ic4e79jq",
+    "numbers-030-esv": "a_xtuezuuvpvez"
+   }
+  },
+  {
+   "chapter": 31,
+   "setId": "numbers-031",
+   "title_zh": "米甸五王被殺",
+   "title": "Five Kings of Midian Slain by Israel (Numbers 31:8)",
+   "artist": "Gerard Hoet",
+   "artist_zh": "胡特",
+   "year": "1728",
+   "source_year": "1728",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Five_Kings_of_Midian_Slain_by_Israel_(5753171).jpg",
+   "commons": "File:Five Kings of Midian Slain by Israel (5753171).jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-031": "a_dxo918nupcr2",
+    "numbers-031-esv": "a_x5jax692yk18"
+   }
+  },
+  {
+   "chapter": 32,
+   "setId": "numbers-032",
+   "title_zh": "海邊的羊群",
+   "title": "Sheep by the Sea (Moutons au bord de la mer)",
+   "artist": "Rosa Bonheur",
+   "artist_zh": "羅莎・博納爾",
+   "year": "1865",
+   "source_year": "1865",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur_-_Sheep_by_the_Sea_(1865).jpg",
+   "commons": "File:Rosa Bonheur - Sheep by the Sea (1865).jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-032": "a_nc3wpizhjyd5",
+    "numbers-032-esv": "a_qhycol5z4gsd"
+   }
+  },
+  {
+   "chapter": 33,
+   "setId": "numbers-033",
+   "title_zh": "以色列人曠野路線圖",
+   "title": "Route des Israélites dans le désert (steel-engraved map)",
+   "artist": "Achille Meissas & Auguste Michelot (engr. Dumortier)",
+   "artist_zh": "法文鋼版地圖",
+   "year": "1841",
+   "source_year": "1841",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Route_des_Israelites_dans_desert_-_Par_MM._Achille_Meissas_et_Auguste_Michelot._1841._A_la_Librairie_de_L._Hachette._Grave_(IA_dr_route-des-israelites-dans-desert-par-mm-achille-meissas-et-auguste-miche-11740032).jpg",
+   "commons": "File:Route des Israelites dans desert - Par MM. Achille Meissas et Auguste Michelot. 1841. A la Librairie de L. Hachette. Grave (IA dr route-des-israelites-dans-desert-par-mm-achille-meissas-et-auguste-miche-11740032).jpg",
+   "crop": "653,358,3494,2503",
+   "note": "",
+   "assetId": {
+    "numbers-033": "a_sznlb74l9pyc",
+    "numbers-033-esv": "a_ym7gm1dz3abq"
+   }
+  },
+  {
+   "chapter": 34,
+   "setId": "numbers-034",
+   "title_zh": "迦南地十二支派分地圖",
+   "title": "A Map of the Land of Canaan or Holy Land, as Divided among the Twelve Tribes",
+   "artist": "John Bowles",
+   "artist_zh": "鮑爾斯",
+   "year": "1760",
+   "source_year": "1760",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_map_of_the_Land_of_Canaan_or_Holy_Land,_as_divided_among_the_twelve_tribes_which_God_promised_to_Abraham_and_his_seed_LOC_2016586537.jpg",
+   "commons": "File:A map of the Land of Canaan or Holy Land, as divided among the twelve tribes which God promised to Abraham and his seed LOC 2016586537.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-034": "a_on44gp39uea6",
+    "numbers-034-esv": "a_6zlbj7vgdulq"
+   }
+  },
+  {
+   "chapter": 35,
+   "setId": "numbers-035",
+   "title_zh": "從橄欖山望耶路撒冷",
+   "title": "Jerusalem from the Mount of Olives",
+   "artist": "Frederic Edwin Church",
+   "artist_zh": "丘奇",
+   "year": "1870",
+   "source_year": "1870",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+   "commons": "File:Frederic Edwin Church - Jerusalem from the Mount of Olives - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-035": "a_jwgpwb0opad8",
+    "numbers-035-esv": "a_a9ddc4dfnhvd"
+   }
+  },
+  {
+   "chapter": 36,
+   "setId": "numbers-036",
+   "title_zh": "摩洛哥猶太婚禮",
+   "title": "Jewish Wedding in Morocco (Noce juive au Maroc)",
+   "artist": "Eugène Delacroix",
+   "artist_zh": "德拉克洛瓦",
+   "year": "1839",
+   "source_year": "1839",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Ferdinand_Victor_Delacroix_020.jpg",
+   "commons": "File:Eugène Ferdinand Victor Delacroix 020.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "numbers-036": "a_p3a0eeciurmq",
+    "numbers-036-esv": "a_5b5hj73q9aoy"
+   }
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+/* 字卡配對（翻牌）—— src/game/FlashcardMatchGame.jsx 專用。手機直拿為主。
+   port 自創意華文 matchGame.css（瑞爸認可的樣式），加語言選單與希伯來文牌。 */
+
+.mg-overlay {
+  position: fixed; inset: 0; z-index: 1900;
+  /* 慶祝綵紙的顏色（過關歡呼火花／破紀錄煙火）：與 App.jsx 九宮格過關煙火同一組色系。
+     色碼只放 CSS（CLEAN_FILES 規定），JS 在事件裡讀出來傳給 canvas-confetti。 */
+  --fc-spark-1: #3b82f6;
+  --fc-spark-2: #fbbf24;
+  --fc-spark-3: #f87171;
+  --fc-spark-4: #34d399;
+  background: linear-gradient(180deg, #1e3a8a 0%, #312e81 55%, #1e1b4b 100%);
+  color: #f8fafc;
+  display: flex; flex-direction: column;
+  padding: max(10px, env(safe-area-inset-top)) 12px max(10px, env(safe-area-inset-bottom));
+  overflow-y: auto;
+}
+.mg-overlay * { box-sizing: border-box; }
+
+.mg-header {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 2px 10px;
+}
+.mg-title { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+/* 緬甸、俄文…的「字卡遊戲」很長：標題最多兩行，再長就用 … 收尾，不要把頁首撐成三行。 */
+.mg-title b {
+  font-size: 1.15rem; line-height: 1.15; overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.mg-title small {
+  color: #c7d2fe; font-size: 0.72rem;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.mg-timer {
+  display: flex; flex-direction: column; align-items: flex-end; line-height: 1.15;
+  background: rgba(255, 255, 255, 0.12); border-radius: 10px; padding: 4px 10px;
+}
+.mg-timer b { font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.mg-timer small { color: #c7d2fe; font-size: 0.68rem; }
+.mg-icon-btn {
+  background: rgba(255, 255, 255, 0.14); color: #f8fafc; border: none;
+  border-radius: 999px; width: 36px; height: 36px; flex: 0 0 auto;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+
+.mg-card-panel {
+  margin: auto; max-width: 430px; width: 100%;
+  background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 18px;
+  padding: 18px 16px; text-align: center;
+  display: flex; flex-direction: column; gap: 14px; align-items: center;
+}
+.mg-hint { margin: 0; color: #e0e7ff; }
+.mg-note { margin: 0; color: #a5b4fc; font-size: 0.8rem; }
+.mg-party { font-size: 2.6rem; line-height: 1; }
+.mg-card-panel h3 { margin: 0; font-size: 1.3rem; }
+.mg-record {
+  color: #fde68a; font-weight: 800; display: flex; align-items: center; gap: 6px;
+  background: rgba(253, 230, 138, 0.12); padding: 4px 12px; border-radius: 999px;
+}
+.mg-score { margin: 0; color: #e0e7ff; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.mg-score b { color: #fff; font-variant-numeric: tabular-nums; }
+.mg-dot { opacity: 0.6; }
+.mg-best { margin: 0; color: #a5b4fc; font-size: 0.85rem; }
+
+/* 完成畫面的本局詞對總複習：一列一對，多就內部捲動 */
+.mg-pairs {
+  width: 100%; display: flex; flex-direction: column; gap: 6px;
+  max-height: 32dvh; overflow-y: auto; padding: 2px 4px;
+}
+.mg-pairs-title { color: #a5b4fc; font-size: 0.8rem; font-weight: 700; }
+.mg-pair { display: flex; align-items: center; gap: 8px; justify-content: center; flex-wrap: wrap; font-size: 0.95rem; line-height: 1.35; }
+.mg-pair-zh { font-weight: 800; color: #fff; }
+.mg-pair-sep { opacity: 0.5; }
+.mg-pair-other { color: #c7d2fe; }
+.mg-pair-other.he { font-family: "Noto Sans Hebrew", "Times New Roman", serif; }
+
+/* 配對語言選單（中文 ↔ 英文 / 中文 ↔ 希伯來文） */
+.mg-langs { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.mg-lang {
+  background: rgba(255, 255, 255, 0.1); color: #f8fafc;
+  border: 2px solid rgba(255, 255, 255, 0.22); border-radius: 999px;
+  padding: 8px 16px; font-size: 0.95rem; font-weight: 700; cursor: pointer;
+}
+.mg-lang.on { background: #f59e0b; border-color: #fbbf24; color: #1e293b; }
+
+.mg-levels { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.mg-level {
+  flex: 1 1 28%; min-width: 84px;
+  background: rgba(255, 255, 255, 0.1); color: #f8fafc;
+  border: 2px solid rgba(255, 255, 255, 0.22); border-radius: 14px;
+  padding: 10px 6px; cursor: pointer;
+  display: flex; flex-direction: column; gap: 2px; align-items: center;
+}
+.mg-level small { color: #c7d2fe; font-size: 0.7rem; }
+.mg-level.on { background: #f59e0b; border-color: #fbbf24; color: #1e293b; }
+.mg-level.on small { color: #451a03; }
+
+.mg-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.mg-btn {
+  background: #f59e0b; color: #1e293b; border: none; border-radius: 12px;
+  padding: 10px 18px; font-size: 1rem; font-weight: 800; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.mg-btn.big { font-size: 1.15rem; padding: 12px 34px; }
+.mg-btn.ghost { background: rgba(255, 255, 255, 0.14); color: #f8fafc; }
+
+/* 回味時刻（瑞爸 2026-11-24 裁示）：全部配對完成後畫面停在彩色字卡，
+   這顆提示輕輕脈動，玩家觸碰螢幕（或點它）才進結果畫面。 */
+.mg-tap-hint {
+  /* 貼底但留在版面裡（sticky）：畫面夠高時接在牌桌下方、不壓到牌；牌桌比畫面高時
+     （12 組＋螢幕較短的手機）提示仍貼在畫面最下面看得到（瑞爸實機踩到：
+     點了六七下沒反應——點到的都是牌）。回味時刻：點牌＝這一對再聽一次（配對的牌跳一下），
+     點其他地方才進結果。 */
+  position: sticky; bottom: max(10px, env(safe-area-inset-bottom)); z-index: 10;
+  display: block; margin: 0 auto 10px;
+  background: rgba(30, 41, 82, 0.92); color: #e0e7ff;
+  border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px;
+  padding: 10px 20px; font-size: 0.9rem; font-weight: 700; cursor: pointer;
+  animation: mg-pulse 1.6s ease-in-out infinite;
+}
+@keyframes mg-pulse {
+  0%, 100% { opacity: 0.65; }
+  50% { opacity: 1; }
+}
+
+/* 回味時刻的複習（瑞爸 2026-12-13）：配完以後點一張牌，點的這張彈一下（mg-press），
+   配對的那張在換它唸的時候跳一下（mg-hop）。
+   動的是牌「外層」的 translate／scale（單人版的 .sq-cell、對戰版的 .mg-card）——不碰
+   .mg-inner 的 3D 翻面（opacity／filter 會把 iPhone Safari 的翻牌壓平）。
+   同一張連點時 class 名稱 a／b 交替，動畫才會重新播放（兩段 keyframes 故意差一點點，
+   打包時才不會被合併成同一段）。跳起來時疊在鄰排上面。 */
+.mg-hop-a { z-index: 3; animation: mg-hop-a 0.7s cubic-bezier(0.3, 1.3, 0.5, 1); }
+.mg-hop-b { z-index: 3; animation: mg-hop-b 0.7s cubic-bezier(0.3, 1.3, 0.5, 1); }
+@keyframes mg-hop-a {
+  0%, 100% { translate: 0 0; }
+  28% { translate: 0 -16px; }
+  52% { translate: 0 0; }
+  70% { translate: 0 -8px; }
+  86% { translate: 0 0; }
+}
+@keyframes mg-hop-b {
+  0%, 100% { translate: 0 0; }
+  29% { translate: 0 -16px; }
+  52% { translate: 0 0; }
+  71% { translate: 0 -8px; }
+  86% { translate: 0 0; }
+}
+.mg-press-a { z-index: 3; animation: mg-press-a 0.35s ease; }
+.mg-press-b { z-index: 3; animation: mg-press-b 0.35s ease; }
+@keyframes mg-press-a {
+  0%, 100% { scale: 1; }
+  40% { scale: 1.07; }
+}
+@keyframes mg-press-b {
+  0%, 100% { scale: 1; }
+  41% { scale: 1.07; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mg-hop-a, .mg-hop-b, .mg-press-a, .mg-press-b { animation: none; }
+}
+
+/* 即時分數條（配對跳分＋連擊火焰）與結算分數（瑞爸 2026-11-24 裁示） */
+.mg-scorebar {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 0 0 6px; color: #c7d2fe; font-size: 0.85rem;
+}
+.mg-scoreval b {
+  color: #fde68a; font-size: 1.3rem; font-weight: 800;
+  font-variant-numeric: tabular-nums; letter-spacing: 1px;
+}
+.mg-streakchip {
+  background: rgba(251, 191, 36, 0.18); color: #fbbf24;
+  border-radius: 999px; padding: 2px 10px; font-weight: 800; font-size: 0.8rem;
+}
+.mg-finalscore {
+  font-size: 2.3rem; font-weight: 800; color: #fde68a;
+  font-variant-numeric: tabular-nums; letter-spacing: 2px; line-height: 1.1;
+}
+/* 結算明細卡（瑞爸 2026-11-24 裁示）：收據式計算方式，不顯示配對的詞 */
+.mg-receipt {
+  width: 100%; max-width: 340px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 12px;
+  padding: 10px 14px; display: flex; flex-direction: column; gap: 7px;
+  text-align: left;
+}
+.mg-r-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.mg-r-row span { color: #c7d2fe; font-size: 0.85rem; font-weight: 700; }
+.mg-r-row b { margin-left: auto; color: #fff; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.mg-r-row small { width: 100%; color: #94a3b8; font-size: 0.72rem; }
+
+.mg-grid {
+  display: grid; gap: 8px;
+  width: 100%; max-width: 560px; margin: 0 auto; padding-bottom: 12px;
+  align-content: center; flex: 1;
+}
+/* 瑞爸指定的排法：3組=3排×2欄、6組=4排×3欄、9組=6排×3欄、12組=6排×4欄。
+   牌的長寬比按欄數調，6 排的版面也要一屏放得下。 */
+.mg-grid.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mg-grid.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mg-grid.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mg-grid.c2 .mg-card { aspect-ratio: 1 / 1.15; }
+.mg-grid.c3 .mg-card { aspect-ratio: 1 / 1; }
+.mg-grid.c4 .mg-card { aspect-ratio: 3 / 3.4; }
+/* 背面寫語言名（瑞爸 2026-12-02）：不再是「?」，字級改成一段文字的大小——2 欄大牌 1.4rem、
+   3 欄 1.1rem、4 欄窄牌 0.9rem；兩個字的（Bahasa Indonesia）折成兩行置中。 */
+.mg-grid.c2 .mg-back { font-size: 1.4rem; }
+.mg-grid.c3 .mg-back { font-size: 1.1rem; }
+.mg-grid.c4 .mg-back { font-size: 0.9rem; }
+.mg-card {
+  position: relative; aspect-ratio: 3 / 4; min-width: 0;
+  background: transparent; border: none; padding: 0; cursor: pointer;
+  perspective: 500px; -webkit-tap-highlight-color: transparent;
+}
+.mg-inner {
+  position: absolute; inset: 0;
+  transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.3, 1.2), opacity 0.3s, scale 0.3s;
+  transform-style: preserve-3d;
+  display: block;
+}
+.mg-card.flipped .mg-inner { transform: rotateY(180deg); }
+/* 每對一色（瑞爸 2026-11-24 裁示，第二版）：背景回到白色，改用**深色粗
+   邊框**標記配對——比淡色背景更明顯。24 色（循環用；一局最多 12 對，
+   實際只會用到前 12 色）。
+   排法（瑞爸 2026-11-24：「只有三組時都是紅色系，對比不夠」）：不按色相
+   由紅到紫排，改用「最遠點取樣」——第 1 色紅，之後每次挑色相離已選顏色
+   最遠的。這樣不管幾組，前 k 色都盡量分散：3 組＝紅/薄荷/紫（兩兩至少
+   差 87°，舊排法只有 12°）、6 組兩兩至少差 40°。前 14 色是亮色，後 10
+   色是深色變化（同一色相的深版），12 組以內用不到。
+   React 按配對完成的順序在牌上加 mg-p0…mg-p23 class。不能用 opacity
+   （會壓平 preserve-3d）。 */
+.mg-p0  { --pair-border: #dc2626; } /* 紅 */
+.mg-p1  { --pair-border: #0d9488; } /* 薄荷 */
+.mg-p2  { --pair-border: #7c3aed; } /* 紫 */
+.mg-p3  { --pair-border: #65a30d; } /* 黃綠 */
+.mg-p4  { --pair-border: #2563eb; } /* 藍 */
+.mg-p5  { --pair-border: #ca8a04; } /* 金 */
+.mg-p6  { --pair-border: #16a34a; } /* 綠 */
+.mg-p7  { --pair-border: #c026d3; } /* 玫 */
+.mg-p8  { --pair-border: #db2777; } /* 洋紅 */
+.mg-p9  { --pair-border: #0284c7; } /* 天藍 */
+.mg-p10 { --pair-border: #ea580c; } /* 橘 */
+.mg-p11 { --pair-border: #4f46e5; } /* 靛 */
+.mg-p12 { --pair-border: #0891b2; } /* 青 */
+.mg-p13 { --pair-border: #d97706; } /* 琥珀 */
+.mg-p14 { --pair-border: #b91c1c; } /* 深紅 */
+.mg-p15 { --pair-border: #0f766e; } /* 石板 */
+.mg-p16 { --pair-border: #9333ea; } /* 深紫 */
+.mg-p17 { --pair-border: #4d7c0f; } /* 橄欖 */
+.mg-p18 { --pair-border: #1d4ed8; } /* 深藍 */
+.mg-p19 { --pair-border: #15803d; } /* 深綠 */
+.mg-p20 { --pair-border: #92400e; } /* 棕 */
+.mg-p21 { --pair-border: #881337; } /* 酒紅 */
+.mg-p22 { --pair-border: #475569; } /* 灰藍 */
+.mg-p23 { --pair-border: #e11d48; } /* 玫瑰 */
+.mg-card.gone .mg-inner { scale: 0.94; }
+/* 10x 粗邊框（瑞爸 2026-11-24 裁示）：3px→按欄數放大——2欄大牌30px、
+   3欄18px、4欄窄牌9px（全 30px 會把窄牌的字吃掉）。 */
+/* 5x 粗框（瑞爸 2026-11-24 裁示）：框改用 inset box-shadow 畫環——
+   inset 影畫在字的下一層，字在框的上一層，框再粗也不會把字吃掉
+   （border 會佔內容空間擠字，inset shadow 不會）。環粗：2欄15px、
+   3欄9px、4欄5px；外層再加黑影。 */
+.mg-card.gone .mg-front { background: #fefefe; border: none; color: var(--pair-border, #334155); text-shadow: 1px 1px 0 #000; /* 硬邊黑影 1px（瑞爸 2026-11-24 定案）：彩字往左上移，黑字從右下露出 */ box-shadow: inset 0 0 0 15px var(--pair-border, #34d399), 0 4px 10px rgba(0, 0, 0, 0.7), 0 14px 34px rgba(0, 0, 0, 0.65); }
+.mg-grid.c3 .mg-card.gone .mg-front { box-shadow: inset 0 0 0 9px var(--pair-border, #34d399), 0 4px 10px rgba(0, 0, 0, 0.7), 0 14px 34px rgba(0, 0, 0, 0.65); }
+.mg-grid.c4 .mg-card.gone .mg-front { box-shadow: inset 0 0 0 5px var(--pair-border, #34d399), 0 3px 8px rgba(0, 0, 0, 0.7), 0 10px 24px rgba(0, 0, 0, 0.65); }
+.mg-card.gone .mg-back {
+  background: linear-gradient(145deg, #312e81, #4c1d95);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.3);
+}
+.mg-card.wrong .mg-inner { animation: mg-shake 0.4s ease; }
+@keyframes mg-shake {
+  0%, 100% { translate: 0 0; }
+  25% { translate: -3px 0; }
+  75% { translate: 3px 0; }
+}
+
+.mg-face {
+  position: absolute; inset: 0;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 4px; text-align: center;
+  word-break: break-word; overflow: hidden;
+}
+.mg-back {
+  background: linear-gradient(145deg, #4f46e5, #7c3aed);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.92); font-size: 1.1rem; font-weight: 800; line-height: 1.2;
+  padding: 6px; text-wrap: balance;
+  /* 語言名整個字放得進一行就不拆：.mg-face 的 break-word 會把 Português 從中間切開。 */
+  word-break: normal; overflow-wrap: break-word;
+}
+.mg-front {
+  transform: rotateY(180deg);
+  background: #fefefe; border: 2px solid #fbbf24; color: #1e293b;
+  font-weight: 800; line-height: 1.15;
+}
+.mg-front.en,
+.mg-front.latin {
+  color: #334155;
+  /* 左右多留一點：像 steadfast love 這種兩個字的，在大螢幕上會折成兩行，不會貼著邊框擠成一行。
+     不用 hyphens：字級已經讓最長的單字放得進一行，斷字反而會變成 stead-fast。 */
+  padding-inline: 10%;
+  text-wrap: balance;
+}
+.mg-front.he, .mg-back.he {
+  direction: rtl;
+  font-family: "Noto Sans Hebrew", "Times New Roman", serif;
+  line-height: 1.4;
+}
+/* 注音：每個字右邊多一欄直式注音，比純中文寬約一半。量過（390px 手機、4–5 字長詞如無花果樹、尼布甲尼撒）：
+   2 欄、3 欄幾乎不用縮；4 欄要縮一點，才能一行放兩個字、不衝出牌外。留一點餘裕給 iPhone 的字型。 */
+.mg-grid.c2 .mg-front .ls-chars .ls-bpmf { font-size: 1em; }
+.mg-grid.c3 .mg-front .ls-chars .ls-bpmf { font-size: 0.95em; }
+.mg-grid.c4 .mg-front .ls-chars .ls-bpmf { font-size: 0.85em; }
+
+/* 字級隨欄數（格子越胖字越大）：2 欄最胖、4 欄最窄 */
+.mg-grid.c2 .mg-front { font-size: 2.6rem; }
+.mg-grid.c2 .mg-front .ls-chars { font-size: 2.35rem; }
+.mg-grid.c2 .mg-front.latin,
+.mg-grid.c2 .mg-front.en { font-size: 2rem; }
+.mg-grid.c2 .mg-front.he { font-size: 2.2rem; }
+.mg-grid.c3 .mg-front { font-size: 2rem; }
+.mg-grid.c3 .mg-front .ls-chars { font-size: 1.8rem; }
+.mg-grid.c3 .mg-front.latin,
+.mg-grid.c3 .mg-front.en { font-size: 1.5rem; }
+.mg-grid.c3 .mg-front.he { font-size: 1.7rem; }
+.mg-grid.c4 .mg-front { font-size: 1.45rem; }
+.mg-grid.c4 .mg-front .ls-chars { font-size: 1.3rem; }
+.mg-grid.c4 .mg-front.latin,
+.mg-grid.c4 .mg-front.en { font-size: 1.15rem; }
+.mg-grid.c4 .mg-front.he { font-size: 1.25rem; }
+/* 日文、韓文：一張牌常是 3–5 個字（祈る、사랑하다），比中文小一級 */
+.mg-grid.c2 .mg-front.ja, .mg-grid.c2 .mg-front.ko { font-size: 2rem; }
+.mg-grid.c3 .mg-front.ja, .mg-grid.c3 .mg-front.ko { font-size: 1.55rem; }
+.mg-grid.c4 .mg-front.ja, .mg-grid.c4 .mg-front.ko { font-size: 1.15rem; }
+/* 阿拉伯、波斯、印地、緬甸文：指定有這些字的字型（不然會變方塊字），行距加大（上下有母音符號）。
+   字級：阿拉伯／波斯／印地文走 .latin（依最長的單字縮），緬甸文字間沒有空白，依整個詞縮（--fit）。 */
+.mg-front.fa, .mg-front.ar, .mg-back.fa, .mg-back.ar {
+  font-family: "Vazirmatn", "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+.mg-front.hi, .mg-back.hi {
+  font-family: "Noto Sans Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI", sans-serif;
+  line-height: 1.5;
+}
+.mg-front.my, .mg-back.my {
+  font-family: "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", "Padauk", sans-serif;
+  line-height: 1.6;
+  padding-inline: 8%;
+  overflow-wrap: anywhere;
+}
+.mg-grid.c2 .mg-front.my { font-size: 1.8rem; }
+.mg-grid.c3 .mg-front.my { font-size: 1.35rem; }
+.mg-grid.c4 .mg-front.my { font-size: 1.05rem; }
+/* 英文牌：最長的單字要放得進一行（--fit 由 FlashcardMatchGame 的 fitEnStyle 算，以牌寬 cqi 表示） */
+@supports (font-size: 1cqi) {
+  .mg-card { container-type: inline-size; }
+  .mg-grid.c2 .mg-front.latin,
+  .mg-grid.c2 .mg-front.en { font-size: max(0.8rem, min(2rem, var(--fit, 2rem))); }
+  .mg-grid.c3 .mg-front.latin,
+  .mg-grid.c3 .mg-front.en { font-size: max(0.8rem, min(1.5rem, var(--fit, 1.5rem))); }
+  .mg-grid.c4 .mg-front.latin,
+  .mg-grid.c4 .mg-front.en { font-size: max(0.8rem, min(1.15rem, var(--fit, 1.15rem))); }
+  .mg-grid.c2 .mg-front.my { font-size: max(0.8rem, min(1.8rem, var(--fit, 1.8rem))); }
+  .mg-grid.c3 .mg-front.my { font-size: max(0.75rem, min(1.35rem, var(--fit, 1.35rem))); }
+  .mg-grid.c4 .mg-front.my { font-size: max(0.7rem, min(1.05rem, var(--fit, 1.05rem))); }
+}
+
+@media (min-width: 480px) {
+  .mg-grid.c2 .mg-front { font-size: 3rem; }
+  .mg-grid.c3 .mg-front { font-size: 2.3rem; }
+  .mg-grid.c4 .mg-front { font-size: 1.65rem; }
+}
+
+/* 對戰即時比分板（src/game/MatchDuelScoreboard.jsx）：放在跳分列下面，窄長一條不佔牌桌空間。
+   這裡不用 opacity／filter——iPhone Safari 會把 3D 翻牌壓平。淡色一律用實色。 */
+.mg-duel {
+  display: flex; flex-direction: column; gap: 4px;
+  margin: 0 auto 8px; width: 100%; max-width: 430px;
+}
+.mg-duel-row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 4px 10px; border-radius: 10px;
+  background: #2e2a6b; color: #e0e7ff; font-size: 0.8rem;
+}
+.mg-duel-row.me { background: #4c1d95; }
+.mg-duel-name { flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mg-duel-you, .mg-duel-off { font-style: normal; font-size: 0.68rem; border-radius: 999px; padding: 1px 6px; }
+.mg-duel-you { background: #fbbf24; color: #422006; font-weight: 700; }
+.mg-duel-off { background: #7f1d1d; color: #fecaca; }
+.mg-duel-state { flex: 0 0 auto; font-size: 0.72rem; color: #c7d2fe; font-variant-numeric: tabular-nums; }
+.mg-duel-score { flex: 0 0 auto; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+
+/* 字卡遊戲（重做版）：頭部右側在選語言／結算畫面留同寬的空位，選語言鈕上的最高分 */
+.mg-timer-spacer { width: 44px; }
+.mg-lang small { font-weight: 600; opacity: 0.85; }
+
+/* 「新紀錄」「最高分」可以按：打開字卡排行榜（瑞爸 2026-11-27 裁示） */
+.mg-record-btn, .mg-best-btn {
+  border: 0; font: inherit; cursor: pointer;
+}
+.mg-record-btn { border: 1px solid rgba(253, 230, 138, 0.45); }
+.mg-record-btn:hover, .mg-record-btn:focus-visible { background: rgba(253, 230, 138, 0.24); }
+.mg-best-btn {
+  background: transparent; display: inline-flex; align-items: center; gap: 4px;
+  text-decoration: underline; text-underline-offset: 3px; padding: 4px 8px;
+}
+
+/* 提示按鈕（瑞爸 2026-11-27）：有翻開的牌時綠色可按，沒有時灰色。 */
+.mg-hint-btn {
+  display: inline-flex; align-items: center; gap: 4px; flex: 0 0 auto;
+  height: 36px; padding: 0 12px; border: none; border-radius: 999px;
+  font: inherit; font-weight: 800; font-size: 0.85rem; white-space: nowrap;
+  background: rgba(255, 255, 255, 0.1); color: rgba(226, 232, 240, 0.45);
+  cursor: default;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+.mg-hint-btn.on {
+  background: #16a34a; color: #fff; cursor: pointer;
+  box-shadow: 0 0 0 2px rgba(134, 239, 172, 0.45);
+}
+.mg-hint-btn.on:active { transform: scale(0.95); }
+.mg-timer { position: relative; }
+.mg-penalty {
+  position: absolute; inset-inline-end: 6px; top: 100%;
+  color: #fca5a5; font-weight: 800; font-size: 0.8rem; white-space: nowrap;
+  pointer-events: none; animation: mg-penalty 1.2s ease-out forwards;
+}
+@keyframes mg-penalty {
+  0% { opacity: 0; transform: translateY(-6px); }
+  15% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(8px); }
+}
+@media (max-width: 380px) {
+  .mg-hint-btn { padding: 0 9px; }
+  .mg-header { gap: 6px; }
+}

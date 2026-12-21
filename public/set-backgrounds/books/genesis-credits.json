@@ -1,0 +1,969 @@
+{
+ "book": "genesis",
+ "generated": "scripts: 創世記配圖 tools (T7 經文雨配圖/候選/創世記/_tools)",
+ "note": "創世記每一章的背景圖：Wikimedia Commons 公共領域／CC0 的名畫與版畫，做成 900×1800 WebP 上傳到各章經文組（和合本 genesis-NNN 與 ESV genesis-NNN-esv 各一份）。書封面 preset:book-genesis 另見 src/setBackgrounds.js。",
+ "cover": {
+  "title": "The Creation of Adam",
+  "artist": "Michelangelo",
+  "year": "c.1511",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Creation_of_Adam_Michelangelo.jpg",
+  "commons": "File:Creation of Adam Michelangelo.jpg",
+  "file": "genesis.webp",
+  "thumb": "genesis-thumb.webp",
+  "crop": "0,267,1600,814",
+  "thumb_crop": "465,325,795,655"
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "setId": "genesis-001",
+   "title_zh": "創造光",
+   "title": "The Creation of Light",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:001.The_Creation_of_Light.jpg",
+   "commons": "File:001.The Creation of Light.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-001": "a_y1fw1yu19ts3",
+    "genesis-001-esv": "a_5pxk1smveep3"
+   }
+  },
+  {
+   "chapter": 2,
+   "setId": "genesis-002",
+   "title_zh": "創造夏娃",
+   "title": "The Creation of Eve",
+   "artist": "Michelangelo",
+   "artist_zh": "米開朗基羅",
+   "year": "1511",
+   "source_year": "1511",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:CreacionEva.jpg",
+   "commons": "File:CreacionEva.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-002": "a_620rj56txqw9",
+    "genesis-002-esv": "a_ikue3xix0ad0"
+   }
+  },
+  {
+   "chapter": 3,
+   "setId": "genesis-003",
+   "title_zh": "被逐出伊甸園",
+   "title": "Adam and Eve expelled from Paradise",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1865",
+   "source_year": "1865",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Adam_and_Eve_expelled_from_Paradise.png",
+   "commons": "File:Adam and Eve expelled from Paradise.png",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-003": "a_sctv44j8zyq9",
+    "genesis-003-esv": "a_zm8oyar4wy14"
+   }
+  },
+  {
+   "chapter": 4,
+   "setId": "genesis-004",
+   "title_zh": "該隱與亞伯",
+   "title": "Cain and Abel",
+   "artist": "Titian",
+   "artist_zh": "提香",
+   "year": "1542–44",
+   "source_year": "1542",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Titian_-_Cain_and_Abel_-_WGA22778.jpg",
+   "commons": "File:Titian - Cain and Abel - WGA22778.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-004": "a_tqnssehvkjjv",
+    "genesis-004-esv": "a_ppc1dw9glei2"
+   }
+  },
+  {
+   "chapter": 5,
+   "setId": "genesis-005",
+   "title_zh": "雲海上的旅人",
+   "title": "Wanderer above the Sea of Fog (Der Wanderer über dem Nebelmeer)",
+   "artist": "Caspar David Friedrich",
+   "artist_zh": "弗里德里希",
+   "year": "1817",
+   "source_year": "1817",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+   "commons": "File:Caspar David Friedrich - Wanderer above the sea of fog.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-005": "a_kq7t5x9n5ywz",
+    "genesis-005-esv": "a_ctt4egqmgcel"
+   }
+  },
+  {
+   "chapter": 6,
+   "setId": "genesis-006",
+   "title_zh": "挪亞造方舟",
+   "title": "Noah Building the Ark",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "c.1896–1902",
+   "source_year": "c.1896–1902",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Building_the_Ark.jpg",
+   "commons": "File:Tissot Building the Ark.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-006": "a_79khk54fbruq",
+    "genesis-006-esv": "a_8binule4yb8q"
+   }
+  },
+  {
+   "chapter": 7,
+   "setId": "genesis-007",
+   "title_zh": "大洪水",
+   "title": "The Great Flood (Genesis 7:11–24)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:007.The_Great_Flood.jpg",
+   "commons": "File:007.The Great Flood.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-007": "a_bsnov2kfaj99",
+    "genesis-007-esv": "a_6ipwvfy5vxsp"
+   }
+  },
+  {
+   "chapter": 8,
+   "setId": "genesis-008",
+   "title_zh": "放出鴿子",
+   "title": "A Dove Is Sent Forth from the Ark",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:008.A_Dove_Is_Sent_Forth_from_the_Ark.jpg",
+   "commons": "File:008.A Dove Is Sent Forth from the Ark.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-008": "a_vt1puiadx8o3",
+    "genesis-008-esv": "a_rzjmq47yvtoo"
+   }
+  },
+  {
+   "chapter": 9,
+   "setId": "genesis-009",
+   "title_zh": "挪亞獻祭・彩虹",
+   "title": "Landscape with Noah's Thank-Offering (Landschaft mit dem Dankopfer Noahs)",
+   "artist": "Joseph Anton Koch",
+   "artist_zh": "科赫",
+   "year": "1803",
+   "source_year": "1803",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Joseph_Anton_Koch_006.jpg",
+   "commons": "File:Joseph Anton Koch 006.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-009": "a_whzslppbq0hr",
+    "genesis-009-esv": "a_w7ggu93fw33q"
+   }
+  },
+  {
+   "chapter": 10,
+   "setId": "genesis-010",
+   "title_zh": "世界地圖",
+   "title": "Typus Orbis Terrarum (world map)",
+   "artist": "Abraham Ortelius",
+   "artist_zh": "奧特里烏斯",
+   "year": "1570",
+   "source_year": "1570",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:1570_Typus_Ortelius_mr.jpg",
+   "commons": "File:1570 Typus Ortelius mr.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-010": "a_224q6n7xf0oc",
+    "genesis-010-esv": "a_9dgierqjzon5"
+   }
+  },
+  {
+   "chapter": 11,
+   "setId": "genesis-011",
+   "title_zh": "巴別塔",
+   "title": "The Tower of Babel",
+   "artist": "Pieter Bruegel the Elder",
+   "artist_zh": "布勒蓋爾",
+   "year": "1563",
+   "source_year": "1563",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg",
+   "commons": "File:Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-011": "a_w0ma3wj8eyui",
+    "genesis-011-esv": "a_uoj4y5abvzmq"
+   }
+  },
+  {
+   "chapter": 12,
+   "setId": "genesis-012",
+   "title_zh": "亞伯拉罕往迦南",
+   "title": "Abraham Journeying into the Land of Canaan",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1873",
+   "source_year": "1873",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Abraham_Journeying_into_the_Land_of_Canaan_(89393798).jpg",
+   "commons": "File:Abraham Journeying into the Land of Canaan (89393798).jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-012": "a_y46tbr04eckw",
+    "genesis-012-esv": "a_fk1m858xlqf5"
+   }
+  },
+  {
+   "chapter": 13,
+   "setId": "genesis-013",
+   "title_zh": "亞伯蘭與羅得分地",
+   "title": "Abraham and Lot Divide the Land",
+   "artist": "Claes Corneliszoon Moeyaert",
+   "artist_zh": "莫亞特",
+   "year": "1646",
+   "source_year": "1646",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Nicolaes_Moeyaert_-_Abraham_and_Lot_Divide_the_Land.jpg",
+   "commons": "File:Nicolaes Moeyaert - Abraham and Lot Divide the Land.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-013": "a_7m3sjy6g1gt6",
+    "genesis-013-esv": "a_m2dpuu63oq47"
+   }
+  },
+  {
+   "chapter": 14,
+   "setId": "genesis-014",
+   "title_zh": "亞伯拉罕與麥基洗德",
+   "title": "The Meeting of Abraham and Melchizedek (La rencontre d'Abraham et de Melchisédech)",
+   "artist": "Laurent de La Hyre",
+   "artist_zh": "拉伊爾",
+   "year": "1630",
+   "source_year": "1630",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Meeting_Abraham_Melchizedek_MBA_Rennes_73.47.1.jpg",
+   "commons": "File:Meeting Abraham Melchizedek MBA Rennes 73.47.1.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-014": "a_aqm5pe62gfpd",
+    "genesis-014-esv": "a_th4knapfu4fr"
+   }
+  },
+  {
+   "chapter": 15,
+   "setId": "genesis-015",
+   "title_zh": "隆河星夜",
+   "title": "Starry Night Over the Rhône",
+   "artist": "Vincent van Gogh",
+   "artist_zh": "梵谷",
+   "year": "1888",
+   "source_year": "1888",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Starry_Night_Over_the_Rhone.jpg",
+   "commons": "File:Starry Night Over the Rhone.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-015": "a_t36kz6gkjs96",
+    "genesis-015-esv": "a_qqit35ayd6rs"
+   }
+  },
+  {
+   "chapter": 16,
+   "setId": "genesis-016",
+   "title_zh": "曠野的夏甲",
+   "title": "Hagar in the Wilderness",
+   "artist": "Jean-Baptiste Camille Corot",
+   "artist_zh": "柯洛",
+   "year": "1835",
+   "source_year": "1835",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hagar_in_the_Wilderness_MET_DT2013.jpg",
+   "commons": "File:Hagar in the Wilderness MET DT2013.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-016": "a_u3gv3bxxvxdj",
+    "genesis-016-esv": "a_qr5iapqcy8r0"
+   }
+  },
+  {
+   "chapter": 17,
+   "setId": "genesis-017",
+   "title_zh": "神重申應許",
+   "title": "God Renews His Promises to Abraham (Genesis 17:19)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1899",
+   "source_year": "1899",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_033_God_renews_his_promises_to_Abraham_(Genesis_17_19)_for_Brunoff_033_Nouvelles_promesses_de_Dieu_%C3%A0_Abraham.jpg",
+   "commons": "File:Tissot Drawing 033 God renews his promises to Abraham (Genesis 17 19) for Brunoff 033 Nouvelles promesses de Dieu à Abraham.jpg",
+   "crop": "292,149,1731,2232",
+   "note": "",
+   "assetId": {
+    "genesis-017": "a_az9xagqj6abb",
+    "genesis-017-esv": "a_vp5gyngeuayb"
+   }
+  },
+  {
+   "chapter": 18,
+   "setId": "genesis-018",
+   "title_zh": "接待三天使",
+   "title": "Abraham Entertaining the Angels",
+   "artist": "Rembrandt",
+   "artist_zh": "林布蘭",
+   "year": "1656",
+   "source_year": "1656",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Abraham_Entertaining_the_Angels_LACMA_M.75.118.jpg",
+   "commons": "File:Abraham Entertaining the Angels LACMA M.75.118.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-018": "a_rfkrwku6jc0r",
+    "genesis-018-esv": "a_hvecdrrac0ym"
+   }
+  },
+  {
+   "chapter": 19,
+   "setId": "genesis-019",
+   "title_zh": "所多瑪的毀滅",
+   "title": "The Destruction Of Sodom And Gomorrah",
+   "artist": "John Martin",
+   "artist_zh": "馬丁",
+   "year": "1852",
+   "source_year": "1852",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Sodom_and_Gomorrah.jpg",
+   "commons": "File:John Martin - Sodom and Gomorrah.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-019": "a_4xirqw6gcjz3",
+    "genesis-019-esv": "a_9opptofcp53h"
+   }
+  },
+  {
+   "chapter": 20,
+   "setId": "genesis-020",
+   "title_zh": "撒拉",
+   "title": "Sarah (Genesis 20:2)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1899",
+   "source_year": "1899",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_042_Sarah_(Genesis_20_2)_for_Brunoff_039_Sara.jpg",
+   "commons": "File:Tissot Drawing 042 Sarah (Genesis 20 2) for Brunoff 039 Sara.jpg",
+   "crop": "306,142,1523,1968",
+   "note": "",
+   "assetId": {
+    "genesis-020": "a_rryzdclwb9y0",
+    "genesis-020-esv": "a_vhv1wy0qn1tj"
+   }
+  },
+  {
+   "chapter": 21,
+   "setId": "genesis-021",
+   "title_zh": "夏甲與以實瑪利辭別",
+   "title": "Hagar and Ishmael Taking Leave of Abraham",
+   "artist": "Barent Fabritius",
+   "artist_zh": "法布里蒂烏斯",
+   "year": "1650s",
+   "source_year": "1650",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Barent_Fabritius_-_Hagar_and_Ishmael_Taking_Leave_of_Abraham.jpg",
+   "commons": "File:Barent Fabritius - Hagar and Ishmael Taking Leave of Abraham.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-021": "a_bbvcgbmaxtca",
+    "genesis-021-esv": "a_xkyckv4hfvw4"
+   }
+  },
+  {
+   "chapter": 22,
+   "setId": "genesis-022",
+   "title_zh": "獻以撒",
+   "title": "The Sacrifice of Isaac",
+   "artist": "Rembrandt",
+   "artist_zh": "林布蘭",
+   "year": "1635",
+   "source_year": "1635",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_035.jpg",
+   "commons": "File:Rembrandt Harmensz. van Rijn 035.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-022": "a_zh2gaevpj2gj",
+    "genesis-022-esv": "a_r1okhkirly6b"
+   }
+  },
+  {
+   "chapter": 23,
+   "setId": "genesis-023",
+   "title_zh": "撒拉的埋葬",
+   "title": "The Burial of Sarah",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:017.The_Burial_of_Sarah.jpg",
+   "commons": "File:017.The Burial of Sarah.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-023": "a_utue87y5m4db",
+    "genesis-023-esv": "a_5hy1n1xlg5bp"
+   }
+  },
+  {
+   "chapter": 24,
+   "setId": "genesis-024",
+   "title_zh": "井旁的利百加",
+   "title": "Rebecca at the Well",
+   "artist": "Valerio Castello",
+   "artist_zh": "卡斯特洛",
+   "year": "1644",
+   "source_year": "1644",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Castello,_Valerio_-_Rebecca_at_the_Well_-_1644-1646.jpg",
+   "commons": "File:Castello, Valerio - Rebecca at the Well - 1644-1646.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-024": "a_f0cq9q5xo4tt",
+    "genesis-024-esv": "a_awvug3usv66j"
+   }
+  },
+  {
+   "chapter": 25,
+   "setId": "genesis-025",
+   "title_zh": "以掃與雅各",
+   "title": "Esau and Jacob",
+   "artist": "Matthias Stom",
+   "artist_zh": "斯托姆",
+   "year": "1640s",
+   "source_year": "1640",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Matthias_Stom_-_Esau_and_Jacob_-_WGA21805.jpg",
+   "commons": "File:Matthias Stom - Esau and Jacob - WGA21805.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-025": "a_vel7hfg4vt4a",
+    "genesis-025-esv": "a_t0vqunnj44yf"
+   }
+  },
+  {
+   "chapter": 26,
+   "setId": "genesis-026",
+   "title_zh": "播種者",
+   "title": "The Sower",
+   "artist": "Jean-François Millet",
+   "artist_zh": "米勒",
+   "year": "1850",
+   "source_year": "1850",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+   "commons": "File:Jean-François Millet - The Sower - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-026": "a_9gjwziczemnl",
+    "genesis-026-esv": "a_0vmk9ke6j6zz"
+   }
+  },
+  {
+   "chapter": 27,
+   "setId": "genesis-027",
+   "title_zh": "以撒祝福雅各",
+   "title": "Isaac Blessing Jacob",
+   "artist": "Govert Flinck",
+   "artist_zh": "弗林克",
+   "year": "1638",
+   "source_year": "1638",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Isaak_zegent_Jakob_Rijksmuseum_SK-A-110.jpeg",
+   "commons": "File:Isaak zegent Jakob Rijksmuseum SK-A-110.jpeg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-027": "a_qs2dk2920q6v",
+    "genesis-027-esv": "a_1xeea2lzd6f6"
+   }
+  },
+  {
+   "chapter": 28,
+   "setId": "genesis-028",
+   "title_zh": "雅各的夢",
+   "title": "Jacob's Dream",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:021.Jacob%27s_Dream.jpg",
+   "commons": "File:021.Jacob's Dream.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-028": "a_y9svrvs7t8rx",
+    "genesis-028-esv": "a_t6vq5zhnnc68"
+   }
+  },
+  {
+   "chapter": 29,
+   "setId": "genesis-029",
+   "title_zh": "井旁的雅各與拉結",
+   "title": "Jacob and Rachel at the Well",
+   "artist": "Spanish school (anonymous)",
+   "artist_zh": "西班牙畫派",
+   "year": "1680s",
+   "source_year": "1680",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Spanish_-_Jacob_and_Rachel_at_the_Well_-_Google_Art_Project.jpg",
+   "commons": "File:Spanish - Jacob and Rachel at the Well - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-029": "a_hu9o91ccio51",
+    "genesis-029-esv": "a_zop1scxbf9s7"
+   }
+  },
+  {
+   "chapter": 30,
+   "setId": "genesis-030",
+   "title_zh": "月光下的羊欄",
+   "title": "The Sheepfold, Moonlight",
+   "artist": "Jean-François Millet",
+   "artist_zh": "米勒",
+   "year": "1856",
+   "source_year": "1856",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_The_Sheepfold,_Moonlight_-_Google_Art_Project.jpg",
+   "commons": "File:Jean-François Millet - The Sheepfold, Moonlight - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-030": "a_44re6g2t5aj3",
+    "genesis-030-esv": "a_zdiw0qs7uo4i"
+   }
+  },
+  {
+   "chapter": 31,
+   "setId": "genesis-031",
+   "title_zh": "雅各離開拉班",
+   "title": "Jacob's Departure from Laban (Le départ de Jacob de chez Laban)",
+   "artist": "Luca Giordano",
+   "artist_zh": "喬爾達諾",
+   "year": "c.1690",
+   "source_year": "c.1690",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:(Albi)_Le_d%C3%A9part_de_Jacob_de_chez_Laban_-_Luca_Giordano_-_Mus%C3%A9e_Toulouse-Lautrec.jpg",
+   "commons": "File:(Albi) Le départ de Jacob de chez Laban - Luca Giordano - Musée Toulouse-Lautrec.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-031": "a_3m5hwgl5ulp9",
+    "genesis-031-esv": "a_ti5o1hk5fs1i"
+   }
+  },
+  {
+   "chapter": 32,
+   "setId": "genesis-032",
+   "title_zh": "與天使摔跤",
+   "title": "Jacob Wrestling with the Angel",
+   "artist": "Rembrandt",
+   "artist_zh": "林布蘭",
+   "year": "1659",
+   "source_year": "1659",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Jacob_Wrestling_with_the_Angel_-_Google_Art_Project.jpg",
+   "commons": "File:Rembrandt - Jacob Wrestling with the Angel - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-032": "a_c9qkde8r14xu",
+    "genesis-032-esv": "a_8gxswmaybteo"
+   }
+  },
+  {
+   "chapter": 33,
+   "setId": "genesis-033",
+   "title_zh": "雅各與以掃和好",
+   "title": "The Reconciliation of Jacob and Esau (De verzoening van Jacob en Ezau)",
+   "artist": "After Peter Paul Rubens",
+   "artist_zh": "仿魯本斯",
+   "year": "17th century",
+   "source_year": "17th century",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:De_verzoening_van_Jacob_en_Ezau_Rijksmuseum_SK-A-346.jpeg",
+   "commons": "File:De verzoening van Jacob en Ezau Rijksmuseum SK-A-346.jpeg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-033": "a_tx8gkzlgygwg",
+    "genesis-033-esv": "a_spjkfv5uumkj"
+   }
+  },
+  {
+   "chapter": 34,
+   "setId": "genesis-034",
+   "title_zh": "示劍的雅各井",
+   "title": "Jacob's Well at Shechem, April 17th 1839",
+   "artist": "David Roberts (lith. Louis Haghe)",
+   "artist_zh": "羅伯茨",
+   "year": "1839",
+   "source_year": "1842",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jacobs_Well_at_Shechem_April_17th_1839_LCCN2002717488.jpg",
+   "commons": "File:Jacobs Well at Shechem April 17th 1839 LCCN2002717488.jpg",
+   "crop": "148,159,1346,1004",
+   "note": "",
+   "assetId": {
+    "genesis-034": "a_fqmgohguodd6",
+    "genesis-034-esv": "a_ukkx4cgqhcje"
+   }
+  },
+  {
+   "chapter": 35,
+   "setId": "genesis-035",
+   "title_zh": "拉結之墓",
+   "title": "Rachel's Tomb, on the road between Bethlehem and Jerusalem Art.IWMART3842",
+   "artist": "James McBey",
+   "artist_zh": "麥克貝",
+   "year": "1917",
+   "source_year": "1918",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rachel%27s_Tomb,_on_the_road_between_Bethlehem_and_Jerusalem_Art.IWMART3842.jpg",
+   "commons": "File:Rachel's Tomb, on the road between Bethlehem and Jerusalem Art.IWMART3842.jpg",
+   "crop": "103,162,3357,1858",
+   "note": "",
+   "assetId": {
+    "genesis-035": "a_iewd2bisya21",
+    "genesis-035-esv": "a_cg3idmvigqhf"
+   }
+  },
+  {
+   "chapter": 36,
+   "setId": "genesis-036",
+   "title_zh": "以東的佩特拉",
+   "title": "El Deir, Petra (March 8, 1839)",
+   "artist": "David Roberts (lith. Louis Haghe)",
+   "artist_zh": "羅伯茨",
+   "year": "1839",
+   "source_year": "1839",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:David_Roberts-El_Deir,_Petra_(March_8_1839).jpg",
+   "commons": "File:David Roberts-El Deir, Petra (March 8 1839).jpg",
+   "crop": "139,54,3075,2101",
+   "note": "",
+   "assetId": {
+    "genesis-036": "a_y52bm5fhpdq5",
+    "genesis-036-esv": "a_p2aigf3eynsv"
+   }
+  },
+  {
+   "chapter": 37,
+   "setId": "genesis-037",
+   "title_zh": "約瑟的血衣",
+   "title": "Joseph's Bloody Coat Brought to Jacob (La túnica de José)",
+   "artist": "Diego Velázquez",
+   "artist_zh": "維拉斯蓋茲",
+   "year": "1630",
+   "source_year": "1630",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_065.jpg",
+   "commons": "File:Diego Velázquez 065.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-037": "a_5cdmdgyhybcb",
+    "genesis-037-esv": "a_lfjbr3fascbs"
+   }
+  },
+  {
+   "chapter": 38,
+   "setId": "genesis-038",
+   "title_zh": "猶大與他瑪",
+   "title": "Judah and Tamar (Judah en Thamar)",
+   "artist": "Arent de Gelder",
+   "artist_zh": "德赫爾德",
+   "year": "1700",
+   "source_year": "1700",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Aert_de_Gelder_008.jpg",
+   "commons": "File:Aert de Gelder 008.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-038": "a_4mpnukmwmbna",
+    "genesis-038-esv": "a_gtmrgw3eo77t"
+   }
+  },
+  {
+   "chapter": 39,
+   "setId": "genesis-039",
+   "title_zh": "約瑟與波提乏之妻",
+   "title": "Joseph and Potiphar's Wife",
+   "artist": "Guido Reni",
+   "artist_zh": "雷尼",
+   "year": "1630",
+   "source_year": "1630",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Guido_Reni_(Italian_-_Joseph_and_Potiphar%27s_Wife_-_Google_Art_Project.jpg",
+   "commons": "File:Guido Reni (Italian - Joseph and Potiphar's Wife - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-039": "a_qpbp0bflecj5",
+    "genesis-039-esv": "a_urtalugvxtxt"
+   }
+  },
+  {
+   "chapter": 40,
+   "setId": "genesis-040",
+   "title_zh": "獄中解夢",
+   "title": "Joseph Interprets the Dreams While in Prison",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "c.1896–1902",
+   "source_year": "c.1896–1902",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Joseph_Interprets_the_Dreams_While_in_Prison.jpg",
+   "commons": "File:Tissot Joseph Interprets the Dreams While in Prison.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-040": "a_dlfuypymn3jb",
+    "genesis-040-esv": "a_82yn9mi706pl"
+   }
+  },
+  {
+   "chapter": 41,
+   "setId": "genesis-041",
+   "title_zh": "為法老解夢",
+   "title": "Joseph Interprets Pharaoh's Dream",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:027.Joseph_Interprets_Pharaoh%27s_Dream.jpg",
+   "commons": "File:027.Joseph Interprets Pharaoh's Dream.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-041": "a_pkz6n234mvap",
+    "genesis-041-esv": "a_ob3bjypn1c0r"
+   }
+  },
+  {
+   "chapter": 42,
+   "setId": "genesis-042",
+   "title_zh": "約瑟糶糧",
+   "title": "Joseph selling grain in Egypt",
+   "artist": "Jacob Willemsz de Wet",
+   "artist_zh": "德韋特",
+   "year": "1660s",
+   "source_year": "1660",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jacob_Willemsz._de_Wet_I_-_Joseph_selling_grain_in_Egypt_-_M.Ob.554_-_National_Museum_in_Warsaw.jpg",
+   "commons": "File:Jacob Willemsz. de Wet I - Joseph selling grain in Egypt - M.Ob.554 - National Museum in Warsaw.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-042": "a_xcsf7qmej1lc",
+    "genesis-042-esv": "a_crc22mmjlpl4"
+   }
+  },
+  {
+   "chapter": 43,
+   "setId": "genesis-043",
+   "title_zh": "約瑟與便雅憫",
+   "title": "Joseph and Benjamin (Genesis 42:13)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1899",
+   "source_year": "1899",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_078_Joseph_and_Benjamin_(Genesis_42_13)_for_Brunoff_074_Joseph_et_Benjamin.jpg",
+   "commons": "File:Tissot Drawing 078 Joseph and Benjamin (Genesis 42 13) for Brunoff 074 Joseph et Benjamin.jpg",
+   "crop": "99,136,868,593",
+   "note": "",
+   "assetId": {
+    "genesis-043": "a_u2v4y17dyao6",
+    "genesis-043-esv": "a_xavn42jviw91"
+   }
+  },
+  {
+   "chapter": 44,
+   "setId": "genesis-044",
+   "title_zh": "找到銀杯",
+   "title": "The Discovery of Joseph's Silver Cup in Benjamin's Sack",
+   "artist": "Jacob Willemsz de Wet",
+   "artist_zh": "德韋特",
+   "year": "c.1650",
+   "source_year": "c.1650",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jacob_Willemsz_de_Wet_-_Discovery_of_the_Joseph%27s_Silver_Cup_in_Benjamin%27s_Sack_-_MNK_XII-A-258_-_National_Museum_Krak%C3%B3w.jpg",
+   "commons": "File:Jacob Willemsz de Wet - Discovery of the Joseph's Silver Cup in Benjamin's Sack - MNK XII-A-258 - National Museum Kraków.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-044": "a_4pa4c3r2g99a",
+    "genesis-044-esv": "a_5sv00yfsnnv5"
+   }
+  },
+  {
+   "chapter": 45,
+   "setId": "genesis-045",
+   "title_zh": "約瑟與兄弟相認",
+   "title": "Joseph Reveals Himself to His Brothers",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:028.Joseph_Reveals_Himself_to_His_Brothers.jpg",
+   "commons": "File:028.Joseph Reveals Himself to His Brothers.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-045": "a_hmyq37e93kz4",
+    "genesis-045-esv": "a_jejvntsjif3d"
+   }
+  },
+  {
+   "chapter": 46,
+   "setId": "genesis-046",
+   "title_zh": "雅各下埃及",
+   "title": "Jacob Goes to Egypt",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:029.Jacob_Goes_to_Egypt.jpg",
+   "commons": "File:029.Jacob Goes to Egypt.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-046": "a_wple2fz7mnc2",
+    "genesis-046-esv": "a_9ex2gwhqdqhe"
+   }
+  },
+  {
+   "chapter": 47,
+   "setId": "genesis-047",
+   "title_zh": "法老歡迎約瑟兄弟",
+   "title": "Joseph and His Brethren Welcomed by Pharaoh",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "c.1896–1902",
+   "source_year": "c.1896–1902",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Joseph_and_His_Brethren_Welcomed_by_Pharaoh.jpg",
+   "commons": "File:Tissot Joseph and His Brethren Welcomed by Pharaoh.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-047": "a_b09yes14ngzm",
+    "genesis-047-esv": "a_6du7rc1aka91"
+   }
+  },
+  {
+   "chapter": 48,
+   "setId": "genesis-048",
+   "title_zh": "祝福以法蓮瑪拿西",
+   "title": "Jacob Blessing the Children of Joseph",
+   "artist": "Rembrandt",
+   "artist_zh": "林布蘭",
+   "year": "1656",
+   "source_year": "1656",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Jacob_blessing_Ephraim_and_Manasseh_(Gem%C3%A4ldegalerie_Alte_Meister_Kassel).jpg",
+   "commons": "File:Rembrandt van Rijn - Jacob blessing Ephraim and Manasseh (Gemäldegalerie Alte Meister Kassel).jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "genesis-048": "a_g9vsblg99sv5",
+    "genesis-048-esv": "a_ugkzncx0l8ra"
+   }
+  },
+  {
+   "chapter": 49,
+   "setId": "genesis-049",
+   "title_zh": "雅各的最後時刻",
+   "title": "Jacob's Last Moments (Genesis 49:1)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_085_Jacob%27s_Last_Moments_(Genesis_49_1)_for_Brunoff_080_Les_derniers_moments_de_Jacob.jpg",
+   "commons": "File:Tissot Drawing 085 Jacob's Last Moments (Genesis 49 1) for Brunoff 080 Les derniers moments de Jacob.jpg",
+   "crop": "86,114,929,632",
+   "note": "",
+   "assetId": {
+    "genesis-049": "a_o3054l9msru9",
+    "genesis-049-esv": "a_k8yquxo89dd4"
+   }
+  },
+  {
+   "chapter": 50,
+   "setId": "genesis-050",
+   "title_zh": "雅各遺體運回迦南",
+   "title": "Jacob's Body Is Taken to Canaan (Genesis 50:9)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "1900",
+   "source_year": "1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_Drawing_099_Jacob%27s_body_Is_taken_to_Canaan_(Genesis_50_9)_for_Brunoff_092_Le_corps_de_Jacob_ramen%C3%A9_en_%C3%89gypte.jpg",
+   "commons": "File:Tissot Drawing 099 Jacob's body Is taken to Canaan (Genesis 50 9) for Brunoff 092 Le corps de Jacob ramené en Égypte.jpg",
+   "crop": "149,96,849,633",
+   "note": "",
+   "assetId": {
+    "genesis-050": "a_cml02y1jydru",
+    "genesis-050-esv": "a_j5gp5b5dutrq"
+   }
+  }
+ ]
+}

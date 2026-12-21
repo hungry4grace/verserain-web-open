@@ -1,0 +1,532 @@
+{
+ "book": "leviticus",
+ "generated": "scripts: 利未記配圖 tools (T7 經文雨配圖/候選/利未記/_tools)",
+ "note": "利未記每一章的背景圖：Wikimedia Commons 公共領域／CC0 的名畫與版畫，做成 900×1800 WebP 上傳到各章經文組（和合本 leviticus-NNN 與 ESV leviticus-NNN-esv 各一份）。書封面 preset:book-leviticus 另見 src/setBackgrounds.js。",
+ "cover": {
+  "title": "The Scapegoat",
+  "artist": "William Holman Hunt",
+  "year": "1854–1856",
+  "licence": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Scapegoat.jpg",
+  "commons": "File:William Holman Hunt - The Scapegoat.jpg",
+  "file": "leviticus.webp",
+  "thumb": "leviticus-thumb.webp",
+  "crop": "",
+  "thumb_crop": "1003,946,1598,1528"
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "setId": "leviticus-001",
+   "title_zh": "摩西學習獻祭之禮",
+   "title": "Moses Learns from God How the Israelites Must Sacrifice (Leviticus 1–7)",
+   "artist": "Hans Holbein the Younger (woodcut cut by Veit Rudolf Specklin)",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_leert_van_God_hoe_de_Isra%C3%ABlieten_moeten_offeren,_RP-P-OB-4511I(R).jpg",
+   "commons": "File:Mozes leert van God hoe de Israëlieten moeten offeren, RP-P-OB-4511I(R).jpg",
+   "crop": "365,340,3667,2597",
+   "note": "",
+   "assetId": {
+    "leviticus-001": "a_u8otmk33cerk",
+    "leviticus-001-esv": "a_gyl6akwo8tye"
+   }
+  },
+  {
+   "chapter": 2,
+   "setId": "leviticus-002",
+   "title_zh": "收割者（麥田）",
+   "title": "The Harvesters",
+   "artist": "Pieter Bruegel the Elder",
+   "artist_zh": "布勒哲爾",
+   "year": "1565",
+   "source_year": "1565",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+   "commons": "File:Pieter Bruegel the Elder- The Harvesters - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-002": "a_pw0sv0jdfm6m",
+    "leviticus-002-esv": "a_bfsqipij7egh"
+   }
+  },
+  {
+   "chapter": 3,
+   "setId": "leviticus-003",
+   "title_zh": "挪亞的獻祭",
+   "title": "The Sacrifice of Noah (Genesis 8:20)",
+   "artist": "Attributed to Antonio de Bellis",
+   "artist_zh": "貝利斯（傳）",
+   "year": "c.1650",
+   "source_year": "c.1650",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Attributed_to_Antonio_de_Bellis_-_The_Sacrifice_of_Noah_-_Google_Art_Project.jpg",
+   "commons": "File:Attributed to Antonio de Bellis - The Sacrifice of Noah - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-003": "a_w7va2bbv4rql",
+    "leviticus-003-esv": "a_a2gdndqau4gx"
+   }
+  },
+  {
+   "chapter": 4,
+   "setId": "leviticus-004",
+   "title_zh": "摩西獻贖罪祭",
+   "title": "Moses Consecrates Aaron and His Sons and Offers Their Sin Offering (Leviticus 8:15)",
+   "artist": "Gerard Hoet",
+   "artist_zh": "胡特",
+   "year": "1728",
+   "source_year": "1728",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moses_consecrates_Aaron_and_his_sons_and_offers_their_sin_offering_(5753044).jpg",
+   "commons": "File:Moses consecrates Aaron and his sons and offers their sin offering (5753044).jpg",
+   "crop": "124,187,2440,3671",
+   "note": "",
+   "assetId": {
+    "leviticus-004": "a_zpcwjc77vvzr",
+    "leviticus-004-esv": "a_rr5jea1m3h1q"
+   }
+  },
+  {
+   "chapter": 5,
+   "setId": "leviticus-005",
+   "title_zh": "猶大退還銀錢",
+   "title": "Judas Returning the Thirty Pieces of Silver (Matthew 27:3–5)",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1629",
+   "source_year": "1629",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Judas_returning_the_thirty_pieces_of_silver,_by_Rembrandt.jpg",
+   "commons": "File:Judas returning the thirty pieces of silver, by Rembrandt.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-005": "a_b74i90j20gnn",
+    "leviticus-005-esv": "a_884ap1c0saue"
+   }
+  },
+  {
+   "chapter": 6,
+   "setId": "leviticus-006",
+   "title_zh": "祭司在燃燒的壇前",
+   "title": "A Priest at the Burning Altar",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Priester_bij_een_brandend_altaar,_RP-P-OB-45.252.jpg",
+   "commons": "File:Priester bij een brandend altaar, RP-P-OB-45.252.jpg",
+   "crop": "303,361,3670,5777",
+   "note": "",
+   "assetId": {
+    "leviticus-006": "a_qw9b0dnjwkq1",
+    "leviticus-006-esv": "a_6972rowtj7sa"
+   }
+  },
+  {
+   "chapter": 7,
+   "setId": "leviticus-007",
+   "title_zh": "亞倫為祭牲祝福",
+   "title": "Aaron Blesses the Sacrificial Cattle (Leviticus 9:22)",
+   "artist": "Jan Luyken (pub. Pieter Mortier I)",
+   "artist_zh": "盧肯",
+   "year": "1703",
+   "source_year": "1703",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A%C3%A4ron_zegent_het_offervee,_RP-P-OB-45.055.jpg",
+   "commons": "File:Aäron zegent het offervee, RP-P-OB-45.055.jpg",
+   "crop": "192,185,3763,2533",
+   "note": "",
+   "assetId": {
+    "leviticus-007": "a_nwo05iiw1sob",
+    "leviticus-007-esv": "a_qgai6yqf3mmn"
+   }
+  },
+  {
+   "chapter": 8,
+   "setId": "leviticus-008",
+   "title_zh": "摩西受膏立祭司之命",
+   "title": "Moses Receives the Instructions for the Priestly Ordination (Leviticus 8:1–5)",
+   "artist": "Hans Holbein the Younger (woodcut cut by Veit Rudolf Specklin)",
+   "artist_zh": "霍爾拜因",
+   "year": "1538",
+   "source_year": "1538",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_ontvangt_voorschriften_voor_de_priesterwijding,_RP-P-OB-4511I(V).jpg",
+   "commons": "File:Mozes ontvangt voorschriften voor de priesterwijding, RP-P-OB-4511I(V).jpg",
+   "crop": "442,922,3437,2798",
+   "note": "",
+   "assetId": {
+    "leviticus-008": "a_pwebdh4w855i",
+    "leviticus-008-esv": "a_nws3m2w79ti4"
+   }
+  },
+  {
+   "chapter": 9,
+   "setId": "leviticus-009",
+   "title_zh": "亞倫首次獻祭",
+   "title": "Aaron's First Offering (Leviticus 9)",
+   "artist": "Gérard Jollain",
+   "artist_zh": "若蘭",
+   "year": "1670",
+   "source_year": "1670",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jollain_Aaron%27s_first_offering.jpg",
+   "commons": "File:Jollain Aaron's first offering.jpg",
+   "crop": "72,58,1792,1269",
+   "note": "",
+   "assetId": {
+    "leviticus-009": "a_u0yi5snyh97n",
+    "leviticus-009-esv": "a_4pe0zzdegng1"
+   }
+  },
+  {
+   "chapter": 10,
+   "setId": "leviticus-010",
+   "title_zh": "兩個祭司被滅",
+   "title": "The Two Priests Are Destroyed (Leviticus 10:2)",
+   "artist": "James Tissot",
+   "artist_zh": "提索",
+   "year": "c.1896–1900",
+   "source_year": "c.1896–1900",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tissot_The_Two_Priests_Are_Destroyed.jpg",
+   "commons": "File:Tissot The Two Priests Are Destroyed.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-010": "a_k3p2rggu65yw",
+    "leviticus-010-esv": "a_h1lfaov0ztt0"
+   }
+  },
+  {
+   "chapter": 11,
+   "setId": "leviticus-011",
+   "title_zh": "動物進入方舟",
+   "title": "The Entry of the Animals into Noah’s Ark (Genesis 7)",
+   "artist": "Jan Brueghel the Elder",
+   "artist_zh": "布勒蓋爾（揚）",
+   "year": "1613",
+   "source_year": "1613",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_The_Entry_of_the_Animals_into_Noah%27s_Ark_-_Google_Art_Project.jpg",
+   "commons": "File:Jan Brueghel the Elder - The Entry of the Animals into Noah's Ark - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-011": "a_3my932vwav2p",
+    "leviticus-011-esv": "a_9290sh7fs57c"
+   }
+  },
+  {
+   "chapter": 12,
+   "setId": "leviticus-012",
+   "title_zh": "西面的頌歌",
+   "title": "Simeon's Song of Praise (The Presentation in the Temple, Luke 2)",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1631",
+   "source_year": "1631",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Het_loflied_van_Simeon,_Rembrandt_van_Rijn,_1631,_Mauritshuis,_The_Hague.jpg",
+   "commons": "File:Het loflied van Simeon, Rembrandt van Rijn, 1631, Mauritshuis, The Hague.jpg",
+   "crop": "46,44,3786,4859",
+   "note": "",
+   "assetId": {
+    "leviticus-012": "a_ecz9x0cb2cih",
+    "leviticus-012-esv": "a_xiwvkuypqvem"
+   }
+  },
+  {
+   "chapter": 13,
+   "setId": "leviticus-013",
+   "title_zh": "患痲瘋的烏西雅王",
+   "title": "A Man in Oriental Costume (King Uzziah Stricken with Leprosy, 2 Chronicles 26)",
+   "artist": "Rembrandt van Rijn (drawing, Devonshire Collection, Chatsworth; photo Daderot)",
+   "artist_zh": "林布蘭",
+   "year": "17th century",
+   "source_year": "17th century",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_man_in_oriental_costume_(King_Uzziah_stricken_by_leprosy),_by_Rembrandt_van_Rijn_-_Old_Master_Drawings_Cabinet,_Chatsworth_House_-_Derbyshire,_England_-_DSC03254.jpg",
+   "commons": "File:A man in oriental costume (King Uzziah stricken by leprosy), by Rembrandt van Rijn - Old Master Drawings Cabinet, Chatsworth House - Derbyshire, England - DSC03254.jpg",
+   "crop": "1021,985,2991,4268",
+   "note": "",
+   "assetId": {
+    "leviticus-013": "a_tg52w8lqka8x",
+    "leviticus-013-esv": "a_2lrbky88zwg1"
+   }
+  },
+  {
+   "chapter": 14,
+   "setId": "leviticus-014",
+   "title_zh": "乃縵得醫治",
+   "title": "Naaman Is Cured of Leprosy (2 Kings 5:14)",
+   "artist": "Augustin Hirschvogel",
+   "artist_zh": "希爾施福格爾",
+   "year": "1547",
+   "source_year": "1547",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Augustin_Hirschvogel,_Naaman_is_Cured_of_Leprosy,_1547,_NGA_39365.jpg",
+   "commons": "File:Augustin Hirschvogel, Naaman is Cured of Leprosy, 1547, NGA 39365.jpg",
+   "crop": "168,103,3287,2720",
+   "note": "",
+   "assetId": {
+    "leviticus-014": "a_5kfo74qfuenm",
+    "leviticus-014-esv": "a_thdqlom6cw2y"
+   }
+  },
+  {
+   "chapter": 15,
+   "setId": "leviticus-015",
+   "title_zh": "患血漏的婦人",
+   "title": "Christ and the Woman Issuing Blood, from Das Plenarium (Matthew 9 / Mark 5)",
+   "artist": "Hans Leonhard Schäufelein (pub. Adam Petri)",
+   "artist_zh": "謝弗萊因",
+   "year": "1517",
+   "source_year": "1517",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Christ_and_the_Woman_Issuing_Blood,_from_Das_Plenarium_MET_DP849913.jpg",
+   "commons": "File:Christ and the Woman Issuing Blood, from Das Plenarium MET DP849913.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-015": "a_1wmmnxz7s9je",
+    "leviticus-015-esv": "a_frdfznu15dim"
+   }
+  },
+  {
+   "chapter": 16,
+   "setId": "leviticus-016",
+   "title_zh": "代罪羔羊",
+   "title": "The Scapegoat (Leviticus 16)",
+   "artist": "William Holman Hunt",
+   "artist_zh": "霍爾曼・亨特",
+   "year": "1854–1856",
+   "source_year": "1854–1856",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Scapegoat.jpg",
+   "commons": "File:William Holman Hunt - The Scapegoat.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-016": "a_mu5rarljdmst",
+    "leviticus-016-esv": "a_8ur446y72x4u"
+   }
+  },
+  {
+   "chapter": 17,
+   "setId": "leviticus-017",
+   "title_zh": "該隱與亞伯獻祭",
+   "title": "Cain and Abel Offer Their Sacrifices (Genesis 4:3–5)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:004.Cain_and_Abel_Offer_Their_Sacrifices.jpg",
+   "commons": "File:004.Cain and Abel Offer Their Sacrifices.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-017": "a_z8ix0bl4m4cm",
+    "leviticus-017-esv": "a_pznyqi0x5iro"
+   }
+  },
+  {
+   "chapter": 18,
+   "setId": "leviticus-018",
+   "title_zh": "聖家庭",
+   "title": "The Holy Family with Angels",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1645",
+   "source_year": "1645",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_The_Holy_Family.jpg",
+   "commons": "File:Rembrandt Harmensz. van Rijn - The Holy Family.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-018": "a_xyuph485h46b",
+    "leviticus-018-esv": "a_0brr83iqx5ho"
+   }
+  },
+  {
+   "chapter": 19,
+   "setId": "leviticus-019",
+   "title_zh": "好撒瑪利亞人的風景",
+   "title": "Landscape with the Good Samaritan (Luke 10)",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1638",
+   "source_year": "1638",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Landscape_with_the_Good_Samaritan_-_Rembrandt.jpg",
+   "commons": "File:Landscape with the Good Samaritan - Rembrandt.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-019": "a_c2k0v6m7fkpu",
+    "leviticus-019-esv": "a_47cersekrs84"
+   }
+  },
+  {
+   "chapter": 20,
+   "setId": "leviticus-020",
+   "title_zh": "雪中獵人",
+   "title": "The Hunters in the Snow (January)",
+   "artist": "Pieter Bruegel the Elder",
+   "artist_zh": "布勒哲爾",
+   "year": "1565",
+   "source_year": "1565",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+   "commons": "File:Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-020": "a_z2pixrr0xwtt",
+    "leviticus-020-esv": "a_xdowkb6r5b47"
+   }
+  },
+  {
+   "chapter": 21,
+   "setId": "leviticus-021",
+   "title_zh": "大祭司亞倫",
+   "title": "The High Priest Aaron",
+   "artist": "Juan de Juanes (Juan Macip)",
+   "artist_zh": "胡安尼斯",
+   "year": "c.1545–1550",
+   "source_year": "c.1545–1550",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:El_sumo_sacerdote_Aar%C3%B3n_(Museo_del_Prado).jpg",
+   "commons": "File:El sumo sacerdote Aarón (Museo del Prado).jpg",
+   "crop": "92,106,1015,2657",
+   "note": "",
+   "assetId": {
+    "leviticus-021": "a_fhlhsntl0nu0",
+    "leviticus-021-esv": "a_6yyjcpzz107x"
+   }
+  },
+  {
+   "chapter": 22,
+   "setId": "leviticus-022",
+   "title_zh": "公牛",
+   "title": "The Bull",
+   "artist": "Paulus Potter",
+   "artist_zh": "保羅・波特",
+   "year": "1647",
+   "source_year": "1647",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Paulus_Potter_-_The_Bull_-_136_-_Mauritshuis.jpg",
+   "commons": "File:Paulus Potter - The Bull - 136 - Mauritshuis.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-022": "a_yig5d8wa0art",
+    "leviticus-022-esv": "a_kitmiuyw93fw"
+   }
+  },
+  {
+   "chapter": 23,
+   "setId": "leviticus-023",
+   "title_zh": "住棚節",
+   "title": "Sukkot (Feast of Tabernacles)",
+   "artist": "Moritz Daniel Oppenheim",
+   "artist_zh": "奧本海姆",
+   "year": "1867",
+   "source_year": "1867",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sukkot_(Feast_of_Tabernacles)_(Das_Laubh%C3%BCtten-Fest)_-_Google_Art_Project.jpg",
+   "commons": "File:Moritz Daniel Oppenheim - Sukkot (Feast of Tabernacles) (Das Laubhütten-Fest) - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-023": "a_f1lepym2asd9",
+    "leviticus-023-esv": "a_80oo7ju204gm"
+   }
+  },
+  {
+   "chapter": 24,
+   "setId": "leviticus-024",
+   "title_zh": "金燈臺與陳設餅桌",
+   "title": "The Seven-Branched Candlestick and the Table of Showbread (hand-coloured woodcut)",
+   "artist": "Workshop of Lucas Cranach the Elder",
+   "artist_zh": "克拉納赫工坊",
+   "year": "c.1523–1526",
+   "source_year": "c.1523–1526",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zevenarmige_kandelaar_en_tafel_met_het_toonbrood,_RP-P-1915-1465.jpg",
+   "commons": "File:Zevenarmige kandelaar en tafel met het toonbrood, RP-P-1915-1465.jpg",
+   "crop": "422,528,3686,5628",
+   "note": "",
+   "assetId": {
+    "leviticus-024": "a_91bpid97dhuo",
+    "leviticus-024-esv": "a_uf92a7yd7lnk"
+   }
+  },
+  {
+   "chapter": 25,
+   "setId": "leviticus-025",
+   "title_zh": "麥田風景",
+   "title": "Landscape with a Wheatfield",
+   "artist": "Jacob van Ruisdael",
+   "artist_zh": "雷斯達爾",
+   "year": "c.1660",
+   "source_year": "c.1660",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jacob_van_Ruisdael_-_Landscape_with_a_Wheatfield_-_83.PA.278_-_J._Paul_Getty_Museum.jpg",
+   "commons": "File:Jacob van Ruisdael - Landscape with a Wheatfield - 83.PA.278 - J. Paul Getty Museum.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-025": "a_m8jt3a3t2ttf",
+    "leviticus-025-esv": "a_06wxtppm8pyr"
+   }
+  },
+  {
+   "chapter": 26,
+   "setId": "leviticus-026",
+   "title_zh": "彩虹風景",
+   "title": "Landscape with a Rainbow",
+   "artist": "Peter Paul Rubens",
+   "artist_zh": "魯本斯",
+   "year": "c.1630–1635",
+   "source_year": "c.1630–1635",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rubens_Peter_Paul_-_Landscape_with_a_Rainbow.jpg",
+   "commons": "File:Rubens Peter Paul - Landscape with a Rainbow.jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-026": "a_6zj4feddgueu",
+    "leviticus-026-esv": "a_wcv1f1azn3iw"
+   }
+  },
+  {
+   "chapter": 27,
+   "setId": "leviticus-027",
+   "title_zh": "亞伯蘭與麥基洗德",
+   "title": "Abraham and Melchizedek (Genesis 14:18–20)",
+   "artist": "Konrad Witz",
+   "artist_zh": "維茨",
+   "year": "c.1435",
+   "source_year": "c.1435",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Konrad_Witz_-_Abraham_et_Melchis%C3%A9dech_(c._1435).jpg",
+   "commons": "File:Konrad Witz - Abraham et Melchisédech (c. 1435).jpg",
+   "crop": "",
+   "note": "",
+   "assetId": {
+    "leviticus-027": "a_hsfenuqxx59s",
+    "leviticus-027-esv": "a_shn3lxrnno6s"
+   }
+  }
+ ]
+}

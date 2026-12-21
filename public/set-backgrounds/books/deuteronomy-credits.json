@@ -1,0 +1,699 @@
+{
+ "book": "deuteronomy",
+ "generated": "scripts: 申命記配圖 tools (T7 經文雨配圖/候選/申命記/_tools)",
+ "note": "申命記每一章的背景圖：Wikimedia Commons 公共領域／CC0 的名畫與版畫，做成 900×1800 WebP 上傳到各章經文組（和合本 deuteronomy-NNN 與 ESV deuteronomy-NNN-esv 各一份）。書封面 preset:book-deuteronomy 另見 src/setBackgrounds.js。",
+ "cover": {
+  "title": "Moses Views the Promised Land (Dalziels' Bible Gallery, after Frederic Leighton)",
+  "artist": "Brothers Dalziel (after Frederic Leighton)",
+  "year": "1862",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Moses_Views_the_Promised_Land_(Dalziels%27_Bible_Gallery)_MET_DP835886.jpg",
+  "commons": "File:Moses Views the Promised Land (Dalziels' Bible Gallery) MET DP835886.jpg",
+  "file": "deuteronomy.webp",
+  "thumb": "deuteronomy-thumb.webp",
+  "crop": "877,815,2055,2771",
+  "thumb_crop": "1150,978,1782,1612"
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "setId": "deuteronomy-001",
+   "title_zh": "摩西向以色列人講話",
+   "title": "Moses Speaks to the Children of Israel",
+   "artist": "Augustin Hirschvogel",
+   "artist_zh": "希爾施福格爾",
+   "year": "1548",
+   "source_year": "1548",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Augustin_Hirschvogel,_Moses_Speaks_to_the_Children_of_Israel,_1548,_NGA_39343.jpg",
+   "commons": "File:Augustin Hirschvogel, Moses Speaks to the Children of Israel, 1548, NGA 39343.jpg",
+   "crop": "139,237,3396,2608",
+   "note": "",
+   "category": "直接對應／古籍版畫",
+   "assetId": {
+    "deuteronomy-001": "a_x6rhw2jwnw6c",
+    "deuteronomy-001-esv": "a_l4gry5br6ly1"
+   }
+  },
+  {
+   "chapter": 2,
+   "setId": "deuteronomy-002",
+   "title_zh": "往那不勒斯的山路",
+   "title": "Mountain Landscape with Road to Naples",
+   "artist": "Jean-Charles-Joseph Rémond",
+   "artist_zh": "雷蒙",
+   "year": "1821–1825",
+   "source_year": "1821–1825",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean-Charles-Joseph_R%C3%A9mond_(French_-_Mountain_Landscape_with_Road_to_Naples_-_Google_Art_Project.jpg",
+   "commons": "File:Jean-Charles-Joseph Rémond (French - Mountain Landscape with Road to Naples - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-002": "a_x62rzgvvkoyb",
+    "deuteronomy-002-esv": "a_anl6tq863ri0"
+   }
+  },
+  {
+   "chapter": 3,
+   "setId": "deuteronomy-003",
+   "title_zh": "巴珊遐想",
+   "title": "Bashan Fantasy (drawing)",
+   "artist": "Frederic Edwin Church",
+   "artist_zh": "邱吉",
+   "year": "1869",
+   "source_year": "1869",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Drawing,_Bashan_Fantasy,_April_1869_(CH_18199137-3).jpg",
+   "commons": "File:Drawing, Bashan Fantasy, April 1869 (CH 18199137-3).jpg",
+   "crop": "0,88,3802,2476",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-003": "a_m66cmws769kh",
+    "deuteronomy-003-esv": "a_vclhaexdduvt"
+   }
+  },
+  {
+   "chapter": 4,
+   "setId": "deuteronomy-004",
+   "title_zh": "摩西在西乃山領受法版",
+   "title": "Moses Receives the Tablets of the Law on Mount Sinai (Loggia of Raphael, Vatican)",
+   "artist": "Raphael (Raffaello Sanzio) and workshop",
+   "artist_zh": "拉斐爾",
+   "year": "1519",
+   "source_year": "1519",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Loggia_di_raffaello,_09,_01.jpg",
+   "commons": "File:Loggia di raffaello, 09, 01.jpg",
+   "crop": "",
+   "note": "",
+   "category": "圖名標別卷（出 24／31）",
+   "assetId": {
+    "deuteronomy-004": "a_nyowx26zf5ol",
+    "deuteronomy-004-esv": "a_7k7qkjffsds8"
+   }
+  },
+  {
+   "chapter": 5,
+   "setId": "deuteronomy-005",
+   "title_zh": "摩西與十誡法版",
+   "title": "Moses with the Tablets of the Law",
+   "artist": "Rembrandt van Rijn",
+   "artist_zh": "林布蘭",
+   "year": "1659",
+   "source_year": "1659",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+   "commons": "File:Rembrandt - Moses with the Ten Commandments - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "直接對應",
+   "assetId": {
+    "deuteronomy-005": "a_ffqalcv8e2j7",
+    "deuteronomy-005-esv": "a_izhlaomlxze5"
+   }
+  },
+  {
+   "chapter": 6,
+   "setId": "deuteronomy-006",
+   "title_zh": "安息日的安息",
+   "title": "Sabbath Rest on the Lane (Sabbath-Ruhe auf der Gasse)",
+   "artist": "Moritz Daniel Oppenheim",
+   "artist_zh": "奧本海姆",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Sabbath_Rest_(Sabbath-Ruhe_auf_der_Gasse)_-_Google_Art_Project.jpg",
+   "commons": "File:Moritz Daniel Oppenheim - Sabbath Rest (Sabbath-Ruhe auf der Gasse) - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-006": "a_ww7pxelho19i",
+    "deuteronomy-006-esv": "a_f0sfojstv2dw"
+   }
+  },
+  {
+   "chapter": 7,
+   "setId": "deuteronomy-007",
+   "title_zh": "基甸等人拆毀巴力祭壇",
+   "title": "Gideon and His Men Destroying the Altar of Baal (Judges 6:26–27)",
+   "artist": "Maerten van Heemskerck",
+   "artist_zh": "海姆斯克",
+   "year": "1561",
+   "source_year": "1561",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gideon_and_His_Men_Destroying_the_Altar_of_Baal_LACMA_M.88.91.429b.jpg",
+   "commons": "File:Gideon and His Men Destroying the Altar of Baal LACMA M.88.91.429b.jpg",
+   "crop": "10,43,2100,1527",
+   "note": "",
+   "category": "圖名標別卷（士 6）／古籍版畫",
+   "assetId": {
+    "deuteronomy-007": "a_wbbp1s3xw2b3",
+    "deuteronomy-007-esv": "a_hrjlctf6qjks"
+   }
+  },
+  {
+   "chapter": 8,
+   "setId": "deuteronomy-008",
+   "title_zh": "收取嗎哪",
+   "title": "The Gathering of the Manna (Exodus 16)",
+   "artist": "Francesco Bacchiacca (Francesco Ubertini)",
+   "artist_zh": "巴基亞卡",
+   "year": "c.1540–1555",
+   "source_year": "c.1540–1555",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Gathering_of_Manna-1540_1555-Bacchiacca.jpg",
+   "commons": "File:The Gathering of Manna-1540 1555-Bacchiacca.jpg",
+   "crop": "",
+   "note": "",
+   "category": "圖名標別卷（出 16）",
+   "assetId": {
+    "deuteronomy-008": "a_qfyqtsjnar3j",
+    "deuteronomy-008-esv": "a_qati3a2j9tbg"
+   }
+  },
+  {
+   "chapter": 9,
+   "setId": "deuteronomy-009",
+   "title_zh": "摩西摔碎石版",
+   "title": "Moses Breaks the Tables of the Law (Deuteronomy 9:17)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:041A.Moses_Breaks_the_Tables_of_the_Law.jpg",
+   "commons": "File:041A.Moses Breaks the Tables of the Law.jpg",
+   "crop": "93,88,2334,2872",
+   "note": "",
+   "category": "直接對應",
+   "assetId": {
+    "deuteronomy-009": "a_itszftkns95l",
+    "deuteronomy-009-esv": "a_6go8c4hloen9"
+   }
+  },
+  {
+   "chapter": 10,
+   "setId": "deuteronomy-010",
+   "title_zh": "摩西領受法版",
+   "title": "Moses Receiving the Tablets of the Law (oil study)",
+   "artist": "Benjamin West",
+   "artist_zh": "衛斯特",
+   "year": "after 1777",
+   "source_year": "after 1777",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moses_Receiving_the_Tablets_of_the_Law_by_Benjamin_West.JPG",
+   "commons": "File:Moses Receiving the Tablets of the Law by Benjamin West.JPG",
+   "crop": "0,0,1690,4184",
+   "note": "",
+   "category": "直接對應",
+   "assetId": {
+    "deuteronomy-010": "a_kft5m4t202qe",
+    "deuteronomy-010-esv": "a_yaotyisr1f5k"
+   }
+  },
+  {
+   "chapter": 11,
+   "setId": "deuteronomy-011",
+   "title_zh": "奧維爾的雨景",
+   "title": "Landscape at Auvers in the Rain",
+   "artist": "Vincent van Gogh",
+   "artist_zh": "梵谷",
+   "year": "1890",
+   "source_year": "1890",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Landschaft_bei_Auvers_im_Regen.jpeg",
+   "commons": "File:Van Gogh - Landschaft bei Auvers im Regen.jpeg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-011": "a_q4alpyqk0zud",
+    "deuteronomy-011-esv": "a_ewvmojd7p6la"
+   }
+  },
+  {
+   "chapter": 12,
+   "setId": "deuteronomy-012",
+   "title_zh": "摩西與亞倫站在祭壇後",
+   "title": "Moses and Aaron Standing behind an Altar",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1705",
+   "source_year": "1705",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_en_Aaron_staand_achter_een_altaar,_RP-P-OB-45.239.jpg",
+   "commons": "File:Mozes en Aaron staand achter een altaar, RP-P-OB-45.239.jpg",
+   "crop": "422,424,3610,5761",
+   "note": "",
+   "category": "意境畫／古籍版畫",
+   "assetId": {
+    "deuteronomy-012": "a_7rilpv4e1mfe",
+    "deuteronomy-012-esv": "a_2emi9i5bxy8x"
+   }
+  },
+  {
+   "chapter": 13,
+   "setId": "deuteronomy-013",
+   "title_zh": "巴力先知被殺",
+   "title": "The Prophets of Baal Are Slaughtered (1 Kings 18:40)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:090.The_Prophets_of_Baal_Are_Slaughtered.jpg",
+   "commons": "File:090.The Prophets of Baal Are Slaughtered.jpg",
+   "crop": "68,58,2210,2861",
+   "note": "",
+   "category": "圖名標別卷（王上 18）",
+   "assetId": {
+    "deuteronomy-013": "a_okj8ussmta2g",
+    "deuteronomy-013-esv": "a_nhr11m294vjv"
+   }
+  },
+  {
+   "chapter": 14,
+   "setId": "deuteronomy-014",
+   "title_zh": "馬市",
+   "title": "The Horse Fair",
+   "artist": "Rosa Bonheur",
+   "artist_zh": "羅莎・博納爾",
+   "year": "1852–1855",
+   "source_year": "1852–1855",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur,_The_Horse_Fair,_1852%E2%80%9355.jpg",
+   "commons": "File:Rosa Bonheur, The Horse Fair, 1852–55.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫（動物畫）",
+   "assetId": {
+    "deuteronomy-014": "a_w2y3qgzy06ak",
+    "deuteronomy-014-esv": "a_yidpsyija7oz"
+   }
+  },
+  {
+   "chapter": 15,
+   "setId": "deuteronomy-015",
+   "title_zh": "七件慈善事",
+   "title": "The Seven Works of Mercy",
+   "artist": "Caravaggio (Michelangelo Merisi)",
+   "artist_zh": "卡拉瓦喬",
+   "year": "1607",
+   "source_year": "1607",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Seven_Works_of_Mercy_-_Google_Art_Project.jpg",
+   "commons": "File:Caravaggio - The Seven Works of Mercy - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-015": "a_q1hekkzykymx",
+    "deuteronomy-015-esv": "a_8pdfi3ymiqt6"
+   }
+  },
+  {
+   "chapter": 16,
+   "setId": "deuteronomy-016",
+   "title_zh": "逾越節晚餐",
+   "title": "Seder (The Passover Meal)",
+   "artist": "Moritz Daniel Oppenheim",
+   "artist_zh": "奧本海姆",
+   "year": "c.1867",
+   "source_year": "c.1867",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Moritz_Daniel_Oppenheim_-_Seder_(The_Passover_Meal)_(Der_Oster-Abend)_-_Google_Art_Project.jpg",
+   "commons": "File:Moritz Daniel Oppenheim - Seder (The Passover Meal) (Der Oster-Abend) - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "直接對應",
+   "assetId": {
+    "deuteronomy-016": "a_3yvigshqwuo0",
+    "deuteronomy-016-esv": "a_0nslekc1wf7l"
+   }
+  },
+  {
+   "chapter": 17,
+   "setId": "deuteronomy-017",
+   "title_zh": "所羅門的審判",
+   "title": "The Judgment of Solomon (1 Kings 3:16–28)",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "普桑",
+   "year": "1649",
+   "source_year": "1649",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin_-_Louvre_-_INV_7277_;_MR_2316_(2).jpg",
+   "commons": "File:Le Jugement de Salomon - 1649 - Nicolas Poussin - Louvre - INV 7277 ; MR 2316 (2).jpg",
+   "crop": "",
+   "note": "",
+   "category": "圖名標別卷（王上 3）",
+   "assetId": {
+    "deuteronomy-017": "a_ac5fwiqv72rp",
+    "deuteronomy-017-esv": "a_hvz3bi7pj2j8"
+   }
+  },
+  {
+   "chapter": 18,
+   "setId": "deuteronomy-018",
+   "title_zh": "掃羅與隱多珥的女巫",
+   "title": "Saul and the Witch of Endor (1 Samuel 28)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:075.Saul_and_the_Witch_of_Endor.jpg",
+   "commons": "File:075.Saul and the Witch of Endor.jpg",
+   "crop": "231,58,2310,2866",
+   "note": "",
+   "category": "圖名標別卷（撒上 28）",
+   "assetId": {
+    "deuteronomy-018": "a_mbmk4pyfnk61",
+    "deuteronomy-018-esv": "a_1rhhakc1heux"
+   }
+  },
+  {
+   "chapter": 19,
+   "setId": "deuteronomy-019",
+   "title_zh": "米德爾哈尼斯的林蔭道",
+   "title": "The Avenue at Middelharnis",
+   "artist": "Meindert Hobbema",
+   "artist_zh": "霍貝瑪",
+   "year": "1689",
+   "source_year": "1689",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_001.jpg",
+   "commons": "File:Meindert Hobbema 001.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-019": "a_9uvd5cbl3n9w",
+    "deuteronomy-019-esv": "a_3roo6draiqnm"
+   }
+  },
+  {
+   "chapter": 20,
+   "setId": "deuteronomy-020",
+   "title_zh": "亞摩利人軍隊被毀",
+   "title": "Destruction of the Army of the Amorites (Joshua 10:11)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Destruction_of_the_Army_of_the_Amorites.jpg",
+   "commons": "File:Gustave Doré - Destruction of the Army of the Amorites.jpg",
+   "crop": "31,39,1538,1900",
+   "note": "",
+   "category": "圖名標別卷（書 10）",
+   "assetId": {
+    "deuteronomy-020": "a_uqcfwvltvklx",
+    "deuteronomy-020-esv": "a_vmku93zojfla"
+   }
+  },
+  {
+   "chapter": 21,
+   "setId": "deuteronomy-021",
+   "title_zh": "被擄的一家",
+   "title": "A Captive Family",
+   "artist": "Robert Blyth after John Hamilton Mortimer",
+   "artist_zh": "莫蒂默（傳）",
+   "year": "c.1783",
+   "source_year": "c.1783",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Captive_Family_MET_DP828466.jpg",
+   "commons": "File:A Captive Family MET DP828466.jpg",
+   "crop": "136,215,2558,3265",
+   "note": "",
+   "category": "意境畫／古籍版畫",
+   "assetId": {
+    "deuteronomy-021": "a_56a42aqej0tr",
+    "deuteronomy-021-esv": "a_hywmhprmt8ow"
+   }
+  },
+  {
+   "chapter": 22,
+   "setId": "deuteronomy-022",
+   "title_zh": "鳥巢",
+   "title": "The Bird's Nest",
+   "artist": "George Clausen",
+   "artist_zh": "克勞森",
+   "year": "1901",
+   "source_year": "1901",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:George_Clausen_-_The_Bird%27s_Nest_(1901).jpg",
+   "commons": "File:George Clausen - The Bird's Nest (1901).jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-022": "a_1joxxotnr4vu",
+    "deuteronomy-022-esv": "a_m940hrv1plr8"
+   }
+  },
+  {
+   "chapter": 23,
+   "setId": "deuteronomy-023",
+   "title_zh": "耶弗他的女兒迎接父親",
+   "title": "Jephthah's Daughter Comes to Meet Her Father (Judges 11:34)",
+   "artist": "Gustave Doré",
+   "artist_zh": "多雷",
+   "year": "1866",
+   "source_year": "1866",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:058.Jephthah%27s_Daughter_Comes_to_Meet_Her_Father.jpg",
+   "commons": "File:058.Jephthah's Daughter Comes to Meet Her Father.jpg",
+   "crop": "70,59,2316,2926",
+   "note": "",
+   "category": "圖名標別卷（士 11）",
+   "assetId": {
+    "deuteronomy-023": "a_3r1cjaps83ft",
+    "deuteronomy-023-esv": "a_z9drnjk845vy"
+   }
+  },
+  {
+   "chapter": 24,
+   "setId": "deuteronomy-024",
+   "title_zh": "支付收割工錢",
+   "title": "Paying the Harvesters (La paye des moissonneurs)",
+   "artist": "Léon Augustin Lhermitte",
+   "artist_zh": "勒爾米特",
+   "year": "1882",
+   "source_year": "1882",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:La_paye_des_moissonneurs_L%C3%A9on_Augustin_Lhermitte.jpg",
+   "commons": "File:La paye des moissonneurs Léon Augustin Lhermitte.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-024": "a_i7060qzbuxx6",
+    "deuteronomy-024-esv": "a_n2r36puwfdly"
+   }
+  },
+  {
+   "chapter": 25,
+   "setId": "deuteronomy-025",
+   "title_zh": "踹穀的公牛",
+   "title": "Threshing Oxen, Civita d'Antino (Tærskende okser)",
+   "artist": "Peter Hansen",
+   "artist_zh": "漢森",
+   "year": "1904",
+   "source_year": "1904",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Peter_Hansen,_T%C3%A6rskende_okser,_Civita_d%27Antino,_1904,_63_WH,_Ordrupgaard.jpg",
+   "commons": "File:Peter Hansen, Tærskende okser, Civita d'Antino, 1904, 63 WH, Ordrupgaard.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫（動物畫）",
+   "assetId": {
+    "deuteronomy-025": "a_a05ovl74ejad",
+    "deuteronomy-025-esv": "a_tsdbigpcn5wg"
+   }
+  },
+  {
+   "chapter": 26,
+   "setId": "deuteronomy-026",
+   "title_zh": "水果籃",
+   "title": "Basket of Fruit",
+   "artist": "Caravaggio (Michelangelo Merisi)",
+   "artist_zh": "卡拉瓦喬",
+   "year": "c.1597–1600",
+   "source_year": "c.1597–1600",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Basket_of_Fruit-Caravaggio_(c.1595).jpg",
+   "commons": "File:Basket of Fruit-Caravaggio (c.1595).jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-026": "a_hg2z9kfsz9oq",
+    "deuteronomy-026-esv": "a_kkl79e8vcyl4"
+   }
+  },
+  {
+   "chapter": 27,
+   "setId": "deuteronomy-027",
+   "title_zh": "以色列人在以巴路山與基利心山獻祭",
+   "title": "The Israelites Bring Burnt and Peace Offerings on Mounts Ebal and Gerizim",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1683",
+   "source_year": "1683",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Isra%C3%ABlieten_brengen_brand-_en_vredeoffers_op_de_bergen_Ebal_en_Gerizim_Inwij-ing_der_Hebreeuwse_Republyk_door_den_Zegen_en_Vloek_by_de_bergen_Ebal_en_Gerizim_(titel_op_object),_RP-P-1896-A-19368-334.jpg",
+   "commons": "File:Israëlieten brengen brand- en vredeoffers op de bergen Ebal en Gerizim Inwij-ing der Hebreeuwse Republyk door den Zegen en Vloek by de bergen Ebal en Gerizim (titel op object), RP-P-1896-A-19368-334.jpg",
+   "crop": "115,321,3725,1585",
+   "note": "",
+   "category": "直接對應／古籍版畫",
+   "assetId": {
+    "deuteronomy-027": "a_nvuu2xbaphbl",
+    "deuteronomy-027-esv": "a_k3pw7s79dx9j"
+   }
+  },
+  {
+   "chapter": 28,
+   "setId": "deuteronomy-028",
+   "title_zh": "耶路撒冷被圍困毀滅",
+   "title": "The Siege and Destruction of Jerusalem by the Romans under the Command of Titus, A.D. 70",
+   "artist": "David Roberts",
+   "artist_zh": "羅伯茨",
+   "year": "1850",
+   "source_year": "1850",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Siege_and_Destruction_of_Jerusalem_by_the_Romans_Under_the_Command_of_Titus,_A.D._70.jpg",
+   "commons": "File:David Roberts - The Siege and Destruction of Jerusalem by the Romans Under the Command of Titus, A.D. 70.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-028": "a_91lrqnm1kxjr",
+    "deuteronomy-028-esv": "a_84iu0x3xksag"
+   }
+  },
+  {
+   "chapter": 29,
+   "setId": "deuteronomy-029",
+   "title_zh": "摩西與長老看見神",
+   "title": "Moses and the Elders See God (Exodus 24:9–11)",
+   "artist": "Jacopo Amigoni",
+   "artist_zh": "阿米戈尼",
+   "year": "before 1753",
+   "source_year": "before 1753",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Amiconi_Moses_and_the_Elders_See_God.jpg",
+   "commons": "File:Amiconi Moses and the Elders See God.jpg",
+   "crop": "",
+   "note": "",
+   "category": "圖名標別卷（出 24）／偏軟",
+   "assetId": {
+    "deuteronomy-029": "a_v0gxifbyxupp",
+    "deuteronomy-029-esv": "a_fz4pw1qqjqpe"
+   }
+  },
+  {
+   "chapter": 30,
+   "setId": "deuteronomy-030",
+   "title_zh": "清晨",
+   "title": "Morning (Der Morgen)",
+   "artist": "Karl Friedrich Schinkel",
+   "artist_zh": "申克爾",
+   "year": "1813",
+   "source_year": "1813",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Karl_Friedrich_Schinkel_-_Der_Morgen_-_Google_Art_Project.jpg",
+   "commons": "File:Karl Friedrich Schinkel - Der Morgen - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-030": "a_jcrb9nys46do",
+    "deuteronomy-030-esv": "a_bgym0jxfqv4m"
+   }
+  },
+  {
+   "chapter": 31,
+   "setId": "deuteronomy-031",
+   "title_zh": "摩西向以利亞撒和約書亞告別",
+   "title": "Moses Takes Leave of Eleazar and Joshua",
+   "artist": "Jan Luyken",
+   "artist_zh": "盧肯",
+   "year": "1704",
+   "source_year": "1704",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mozes_neemt_afscheid_van_Eleazar_en_Jozua,_RP-P-OB-45.143.jpg",
+   "commons": "File:Mozes neemt afscheid van Eleazar en Jozua, RP-P-OB-45.143.jpg",
+   "crop": "1500,120,3300,2642",
+   "note": "",
+   "category": "直接對應／古籍版畫",
+   "assetId": {
+    "deuteronomy-031": "a_oyzfrr1ge79e",
+    "deuteronomy-031-esv": "a_iqdp8hyyvixy"
+   }
+  },
+  {
+   "chapter": 32,
+   "setId": "deuteronomy-032",
+   "title_zh": "湖畔的金鵰",
+   "title": "Golden Eagle by a Lake",
+   "artist": "Ferdinand von Wright",
+   "artist_zh": "費迪南德・馮・賴特",
+   "year": "1897",
+   "source_year": "1897",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Ferdinand_von_Wright_-_Golden_Eagle_by_a_Lake_-_A-2002-614_-_Finnish_National_Gallery.jpg",
+   "commons": "File:Ferdinand von Wright - Golden Eagle by a Lake - A-2002-614 - Finnish National Gallery.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫（動物畫）",
+   "assetId": {
+    "deuteronomy-032": "a_bsd9t9qekoob",
+    "deuteronomy-032-esv": "a_in3fsl4rzfuq"
+   }
+  },
+  {
+   "chapter": 33,
+   "setId": "deuteronomy-033",
+   "title_zh": "豐收",
+   "title": "The Harvest (De oogst)",
+   "artist": "Vincent van Gogh",
+   "artist_zh": "梵谷",
+   "year": "1888",
+   "source_year": "1888",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_oogst_-_Google_Art_Project.jpg",
+   "commons": "File:Vincent van Gogh - De oogst - Google Art Project.jpg",
+   "crop": "",
+   "note": "",
+   "category": "意境畫",
+   "assetId": {
+    "deuteronomy-033": "a_ezhdm5m4beqz",
+    "deuteronomy-033-esv": "a_y3zwzbcyvuat"
+   }
+  },
+  {
+   "chapter": 34,
+   "setId": "deuteronomy-034",
+   "title_zh": "摩西之死",
+   "title": "The Death of Moses",
+   "artist": "Alexandre Cabanel",
+   "artist_zh": "卡巴內爾",
+   "year": "1850",
+   "source_year": "1850",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_-_Death_of_Moses.jpeg",
+   "commons": "File:Alexandre Cabanel - Death of Moses.jpeg",
+   "crop": "",
+   "note": "",
+   "category": "直接對應",
+   "assetId": {
+    "deuteronomy-034": "a_hctxm01xk6bt",
+    "deuteronomy-034-esv": "a_6qy2zripav7i"
+   }
+  }
+ ]
+}
